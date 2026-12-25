@@ -1,0 +1,1481 @@
+{
+  "kilogram": {
+    "aliases": [
+      "кг",
+      "kg",
+      "кілограм",
+      "кілограма",
+      "кілограму",
+      "кілограмом",
+      "кілограмі",
+      "кілограми",
+      "кілограмів",
+      "кілограмам",
+      "кілограмами",
+      "кілограмах"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кілограм",
+        "genitive": "кілограма",
+        "dative": "кілограму",
+        "accusative": "кілограм",
+        "instrumental": "кілограмом",
+        "locative": "кілограмі"
+      },
+      "plural": {
+        "nominative": "кілограми",
+        "genitive": "кілограмів",
+        "dative": "кілограмам",
+        "accusative": "кілограми",
+        "instrumental": "кілограмами",
+        "locative": "кілограмах"
+      }
+    }
+  },
+  "gram": {
+    "aliases": [
+      "г",
+      "g",
+      "грам",
+      "грама",
+      "граму",
+      "грамом",
+      "грамі",
+      "грами",
+      "грамів",
+      "грамам",
+      "грамами",
+      "грамах"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "грам",
+        "genitive": "грама",
+        "dative": "граму",
+        "accusative": "грам",
+        "instrumental": "грамом",
+        "locative": "грамі"
+      },
+      "plural": {
+        "nominative": "грами",
+        "genitive": "грамів",
+        "dative": "грамам",
+        "accusative": "грами",
+        "instrumental": "грамами",
+        "locative": "грамах"
+      }
+    }
+  },
+  "meter": {
+    "aliases": [
+      "м",
+      "m",
+      "метр",
+      "метра",
+      "метру",
+      "метром",
+      "метрі",
+      "метри",
+      "метрів",
+      "метрам",
+      "метрами",
+      "метрах"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "метр",
+        "genitive": "метра",
+        "dative": "метру",
+        "accusative": "метр",
+        "instrumental": "метром",
+        "locative": "метрі"
+      },
+      "plural": {
+        "nominative": "метри",
+        "genitive": "метрів",
+        "dative": "метрам",
+        "accusative": "метри",
+        "instrumental": "метрами",
+        "locative": "метрах"
+      }
+    }
+  },
+  "liter": {
+    "aliases": [
+      "л",
+      "l",
+      "L",
+      "літр",
+      "літра",
+      "літру",
+      "літром",
+      "літрі",
+      "літри",
+      "літрів",
+      "літрам",
+      "літрами",
+      "літрах"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "літр",
+        "genitive": "літра",
+        "dative": "літру",
+        "accusative": "літр",
+        "instrumental": "літром",
+        "locative": "літрі"
+      },
+      "plural": {
+        "nominative": "літри",
+        "genitive": "літрів",
+        "dative": "літрам",
+        "accusative": "літри",
+        "instrumental": "літрами",
+        "locative": "літрах"
+      }
+    }
+  },
+  "second": {
+    "aliases": [
+      "с",
+      "s"
+    ],
+    "gender": "f",
+    "category": "temporal",
+    "paradigm": {
+      "singular": {
+        "nominative": "секунда",
+        "genitive": "секунди",
+        "dative": "секунді",
+        "accusative": "секунду",
+        "instrumental": "секундою",
+        "locative": "секунді"
+      },
+      "plural": {
+        "nominative": "секунди",
+        "genitive": "секунд",
+        "dative": "секундам",
+        "accusative": "секунди",
+        "instrumental": "секундами",
+        "locative": "секундах"
+      }
+    }
+  },
+  "percent": {
+    "aliases": [
+      "%",
+      "відсоток",
+      "відсотка",
+      "відсотку",
+      "відсотком",
+      "відсотки",
+      "відсотків",
+      "відсоткам",
+      "відсотками",
+      "відсотках"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "відсоток",
+        "genitive": "відсотка",
+        "dative": "відсотку",
+        "accusative": "відсоток",
+        "instrumental": "відсотком",
+        "locative": "відсотку"
+      },
+      "plural": {
+        "nominative": "відсотки",
+        "genitive": "відсотків",
+        "dative": "відсоткам",
+        "accusative": "відсотки",
+        "instrumental": "відсотками",
+        "locative": "відсотках"
+      }
+    }
+  },
+  "kilometer": {
+    "aliases": [
+      "км",
+      "km",
+      "кілометр",
+      "кілометра",
+      "кілометру",
+      "кілометром",
+      "кілометрі",
+      "кілометри",
+      "кілометрів",
+      "кілометрам",
+      "кілометрами",
+      "кілометрах"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кілометр",
+        "genitive": "кілометра",
+        "dative": "кілометру",
+        "accusative": "кілометр",
+        "instrumental": "кілометром",
+        "locative": "кілометрі"
+      },
+      "plural": {
+        "nominative": "кілометри",
+        "genitive": "кілометрів",
+        "dative": "кілометрам",
+        "accusative": "кілометри",
+        "instrumental": "кілометрами",
+        "locative": "кілометрах"
+      }
+    }
+  },
+  "centimeter": {
+    "aliases": [
+      "см",
+      "cm",
+      "сантиметр",
+      "сантиметра",
+      "сантиметру",
+      "сантиметром",
+      "сантиметрі",
+      "сантиметри",
+      "сантиметрів",
+      "сантиметрам",
+      "сантиметрами",
+      "сантиметрах"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "сантиметр",
+        "genitive": "сантиметра",
+        "dative": "сантиметру",
+        "accusative": "сантиметр",
+        "instrumental": "сантиметром",
+        "locative": "сантиметрі"
+      },
+      "plural": {
+        "nominative": "сантиметри",
+        "genitive": "сантиметрів",
+        "dative": "сантиметрам",
+        "accusative": "сантиметри",
+        "instrumental": "сантиметрами",
+        "locative": "сантиметрах"
+      }
+    }
+  },
+  "watt": {
+    "aliases": [
+      "Вт",
+      "W"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "ват",
+        "genitive": "вата",
+        "dative": "вату",
+        "accusative": "ват",
+        "instrumental": "ватом",
+        "locative": "ваті"
+      },
+      "plural": {
+        "nominative": "вати",
+        "genitive": "ватів",
+        "dative": "ватам",
+        "accusative": "вати",
+        "instrumental": "ватами",
+        "locative": "ватах"
+      }
+    }
+  },
+  "milliwatt": {
+    "aliases": [
+      "мВт",
+      "mW"
+    ],
+    "gender": "m",
+    "coverage": "extension_candidate",
+    "paradigm": {
+      "singular": {
+        "nominative": "міліват",
+        "genitive": "мілівата",
+        "dative": "мілівату",
+        "accusative": "міліват",
+        "instrumental": "міліватом",
+        "locative": "міліваті"
+      },
+      "plural": {
+        "nominative": "мілівати",
+        "genitive": "міліватів",
+        "dative": "міліватам",
+        "accusative": "мілівати",
+        "instrumental": "міліватами",
+        "locative": "міліватах"
+      }
+    }
+  },
+  "megawatt": {
+    "aliases": [
+      "МВт",
+      "MW"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "мегават",
+        "genitive": "мегавата",
+        "dative": "мегавату",
+        "accusative": "мегават",
+        "instrumental": "мегаватом",
+        "locative": "мегаваті"
+      },
+      "plural": {
+        "nominative": "мегавати",
+        "genitive": "мегаватів",
+        "dative": "мегаватам",
+        "accusative": "мегавати",
+        "instrumental": "мегаватами",
+        "locative": "мегаватах"
+      }
+    }
+  },
+  "permille": {
+    "aliases": [
+      "‰"
+    ],
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "проміле",
+        "genitive": "проміле",
+        "dative": "проміле",
+        "accusative": "проміле",
+        "instrumental": "проміле",
+        "locative": "проміле"
+      },
+      "plural": {
+        "nominative": "проміле",
+        "genitive": "проміле",
+        "dative": "проміле",
+        "accusative": "проміле",
+        "instrumental": "проміле",
+        "locative": "проміле"
+      }
+    }
+  },
+  "celsius": {
+    "aliases": [
+      "°C"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "градус Цельсія",
+        "genitive": "градуса Цельсія",
+        "dative": "градусу Цельсія",
+        "accusative": "градус Цельсія",
+        "instrumental": "градусом Цельсія",
+        "locative": "градусі Цельсія"
+      },
+      "plural": {
+        "nominative": "градуси Цельсія",
+        "genitive": "градусів Цельсія",
+        "dative": "градусам Цельсія",
+        "accusative": "градуси Цельсія",
+        "instrumental": "градусами Цельсія",
+        "locative": "градусах Цельсія"
+      }
+    }
+  },
+  "fahrenheit": {
+    "aliases": [
+      "°F"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "градус Фаренгейта",
+        "genitive": "градуса Фаренгейта",
+        "dative": "градусу Фаренгейта",
+        "accusative": "градус Фаренгейта",
+        "instrumental": "градусом Фаренгейта",
+        "locative": "градусі Фаренгейта"
+      },
+      "plural": {
+        "nominative": "градуси Фаренгейта",
+        "genitive": "градусів Фаренгейта",
+        "dative": "градусам Фаренгейта",
+        "accusative": "градуси Фаренгейта",
+        "instrumental": "градусами Фаренгейта",
+        "locative": "градусах Фаренгейта"
+      }
+    }
+  },
+  "degree": {
+    "aliases": [
+      "°"
+    ],
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "градус",
+        "genitive": "градуса",
+        "dative": "градусу",
+        "accusative": "градус",
+        "instrumental": "градусом",
+        "locative": "градусі"
+      },
+      "plural": {
+        "nominative": "градуси",
+        "genitive": "градусів",
+        "dative": "градусам",
+        "accusative": "градуси",
+        "instrumental": "градусами",
+        "locative": "градусах"
+      }
+    }
+  },
+  "tonne": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "тонна",
+        "genitive": "тонни",
+        "dative": "тонні",
+        "accusative": "тонну",
+        "instrumental": "тонною",
+        "locative": "тонні"
+      },
+      "plural": {
+        "nominative": "тонни",
+        "genitive": "тонн",
+        "dative": "тоннам",
+        "accusative": "тонни",
+        "instrumental": "тоннами",
+        "locative": "тоннах"
+      }
+    },
+    "aliases": [
+      "т",
+      "t",
+      "тонна",
+      "тонни",
+      "тонн",
+      "тонні",
+      "тонну",
+      "тонною",
+      "тоннам",
+      "тоннами",
+      "тоннах"
+    ]
+  },
+  "millimeter": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "міліметр",
+        "genitive": "міліметра",
+        "dative": "міліметру",
+        "accusative": "міліметр",
+        "instrumental": "міліметром",
+        "locative": "міліметрі"
+      },
+      "plural": {
+        "nominative": "міліметри",
+        "genitive": "міліметрів",
+        "dative": "міліметрам",
+        "accusative": "міліметри",
+        "instrumental": "міліметрами",
+        "locative": "міліметрах"
+      }
+    },
+    "aliases": [
+      "мм",
+      "mm",
+      "міліметр",
+      "міліметра",
+      "міліметру",
+      "міліметром",
+      "міліметрі",
+      "міліметри",
+      "міліметрів",
+      "міліметрам",
+      "міліметрами",
+      "міліметрах"
+    ]
+  },
+  "decimeter": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "дециметр",
+        "genitive": "дециметра",
+        "dative": "дециметру",
+        "accusative": "дециметр",
+        "instrumental": "дециметром",
+        "locative": "дециметрі"
+      },
+      "plural": {
+        "nominative": "дециметри",
+        "genitive": "дециметрів",
+        "dative": "дециметрам",
+        "accusative": "дециметри",
+        "instrumental": "дециметрами",
+        "locative": "дециметрах"
+      }
+    },
+    "aliases": [
+      "дм",
+      "dm"
+    ]
+  },
+  "milligram": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "міліграм",
+        "genitive": "міліграма",
+        "dative": "міліграму",
+        "accusative": "міліграм",
+        "instrumental": "міліграмом",
+        "locative": "міліграмі"
+      },
+      "plural": {
+        "nominative": "міліграми",
+        "genitive": "міліграмів",
+        "dative": "міліграмам",
+        "accusative": "міліграми",
+        "instrumental": "міліграмами",
+        "locative": "міліграмах"
+      }
+    },
+    "aliases": [
+      "мг",
+      "mg"
+    ]
+  },
+  "milliliter": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "мілілітр",
+        "genitive": "мілілітра",
+        "dative": "мілілітру",
+        "accusative": "мілілітр",
+        "instrumental": "мілілітром",
+        "locative": "мілілітрі"
+      },
+      "plural": {
+        "nominative": "мілілітри",
+        "genitive": "мілілітрів",
+        "dative": "мілілітрам",
+        "accusative": "мілілітри",
+        "instrumental": "мілілітрами",
+        "locative": "мілілітрах"
+      }
+    },
+    "aliases": [
+      "мл",
+      "mL"
+    ]
+  },
+  "kilowatt": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кіловат",
+        "genitive": "кіловата",
+        "dative": "кіловату",
+        "accusative": "кіловат",
+        "instrumental": "кіловатом",
+        "locative": "кіловаті"
+      },
+      "plural": {
+        "nominative": "кіловати",
+        "genitive": "кіловатів",
+        "dative": "кіловатам",
+        "accusative": "кіловати",
+        "instrumental": "кіловатами",
+        "locative": "кіловатах"
+      }
+    },
+    "aliases": [
+      "кВт",
+      "kW"
+    ]
+  },
+  "square_meter": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "квадратний метр",
+        "genitive": "квадратного метра",
+        "dative": "квадратному метру",
+        "accusative": "квадратний метр",
+        "instrumental": "квадратним метром",
+        "locative": "квадратному метрі"
+      },
+      "plural": {
+        "nominative": "квадратні метри",
+        "genitive": "квадратних метрів",
+        "dative": "квадратним метрам",
+        "accusative": "квадратні метри",
+        "instrumental": "квадратними метрами",
+        "locative": "квадратних метрах"
+      }
+    },
+    "aliases": [
+      "м²",
+      "m²"
+    ]
+  },
+  "square_kilometer": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "квадратний кілометр",
+        "genitive": "квадратного кілометра",
+        "dative": "квадратному кілометру",
+        "accusative": "квадратний кілометр",
+        "instrumental": "квадратним кілометром",
+        "locative": "квадратному кілометрі"
+      },
+      "plural": {
+        "nominative": "квадратні кілометри",
+        "genitive": "квадратних кілометрів",
+        "dative": "квадратним кілометрам",
+        "accusative": "квадратні кілометри",
+        "instrumental": "квадратними кілометрами",
+        "locative": "квадратних кілометрах"
+      }
+    },
+    "aliases": [
+      "км²",
+      "km²"
+    ]
+  },
+  "cubic_meter": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кубічний метр",
+        "genitive": "кубічного метра",
+        "dative": "кубічному метру",
+        "accusative": "кубічний метр",
+        "instrumental": "кубічним метром",
+        "locative": "кубічному метрі"
+      },
+      "plural": {
+        "nominative": "кубічні метри",
+        "genitive": "кубічних метрів",
+        "dative": "кубічним метрам",
+        "accusative": "кубічні метри",
+        "instrumental": "кубічними метрами",
+        "locative": "кубічних метрах"
+      }
+    },
+    "aliases": [
+      "м³",
+      "m³"
+    ]
+  },
+  "cubic_centimeter": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кубічний сантиметр",
+        "genitive": "кубічного сантиметра",
+        "dative": "кубічному сантиметру",
+        "accusative": "кубічний сантиметр",
+        "instrumental": "кубічним сантиметром",
+        "locative": "кубічному сантиметрі"
+      },
+      "plural": {
+        "nominative": "кубічні сантиметри",
+        "genitive": "кубічних сантиметрів",
+        "dative": "кубічним сантиметрам",
+        "accusative": "кубічні сантиметри",
+        "instrumental": "кубічними сантиметрами",
+        "locative": "кубічних сантиметрах"
+      }
+    },
+    "aliases": [
+      "см³",
+      "cm³"
+    ]
+  },
+  "meter_per_second": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "метр за секунду",
+        "genitive": "метра за секунду",
+        "dative": "метру за секунду",
+        "accusative": "метр за секунду",
+        "instrumental": "метром за секунду",
+        "locative": "метрі за секунду"
+      },
+      "plural": {
+        "nominative": "метри за секунду",
+        "genitive": "метрів за секунду",
+        "dative": "метрам за секунду",
+        "accusative": "метри за секунду",
+        "instrumental": "метрами за секунду",
+        "locative": "метрах за секунду"
+      }
+    },
+    "aliases": [
+      "м/с",
+      "m/s"
+    ]
+  },
+  "kilometer_per_hour": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кілометр за годину",
+        "genitive": "кілометра за годину",
+        "dative": "кілометру за годину",
+        "accusative": "кілометр за годину",
+        "instrumental": "кілометром за годину",
+        "locative": "кілометрі за годину"
+      },
+      "plural": {
+        "nominative": "кілометри за годину",
+        "genitive": "кілометрів за годину",
+        "dative": "кілометрам за годину",
+        "accusative": "кілометри за годину",
+        "instrumental": "кілометрами за годину",
+        "locative": "кілометрах за годину"
+      }
+    },
+    "aliases": [
+      "км/год",
+      "km/h"
+    ]
+  },
+  "kilowatt_hour": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "кіловат-година",
+        "genitive": "кіловат-години",
+        "dative": "кіловат-годині",
+        "accusative": "кіловат-годину",
+        "instrumental": "кіловат-годиною",
+        "locative": "кіловат-годині"
+      },
+      "plural": {
+        "nominative": "кіловат-години",
+        "genitive": "кіловат-годин",
+        "dative": "кіловат-годинам",
+        "accusative": "кіловат-години",
+        "instrumental": "кіловат-годинами",
+        "locative": "кіловат-годинах"
+      }
+    },
+    "aliases": [
+      "кВт·год",
+      "кВт⋅год",
+      "kWh"
+    ]
+  },
+  "hectare": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "гектар",
+        "genitive": "гектара",
+        "dative": "гектару",
+        "accusative": "гектар",
+        "instrumental": "гектаром",
+        "locative": "гектарі"
+      },
+      "plural": {
+        "nominative": "гектари",
+        "genitive": "гектарів",
+        "dative": "гектарам",
+        "accusative": "гектари",
+        "instrumental": "гектарами",
+        "locative": "гектарах"
+      }
+    },
+    "aliases": [
+      "га",
+      "ha"
+    ]
+  },
+  "kelvin": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кельвін",
+        "genitive": "кельвіна",
+        "dative": "кельвіну",
+        "accusative": "кельвін",
+        "instrumental": "кельвіном",
+        "locative": "кельвіні"
+      },
+      "plural": {
+        "nominative": "кельвіни",
+        "genitive": "кельвінів",
+        "dative": "кельвінам",
+        "accusative": "кельвіни",
+        "instrumental": "кельвінами",
+        "locative": "кельвінах"
+      }
+    },
+    "aliases": [
+      "К",
+      "K"
+    ]
+  },
+  "joule": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "джоуль",
+        "genitive": "джоуля",
+        "dative": "джоулю",
+        "accusative": "джоуль",
+        "instrumental": "джоулем",
+        "locative": "джоулі"
+      },
+      "plural": {
+        "nominative": "джоулі",
+        "genitive": "джоулів",
+        "dative": "джоулям",
+        "accusative": "джоулі",
+        "instrumental": "джоулями",
+        "locative": "джоулях"
+      }
+    },
+    "aliases": [
+      "Дж",
+      "J"
+    ]
+  },
+  "volt": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "вольт",
+        "genitive": "вольта",
+        "dative": "вольту",
+        "accusative": "вольт",
+        "instrumental": "вольтом",
+        "locative": "вольті"
+      },
+      "plural": {
+        "nominative": "вольти",
+        "genitive": "вольтів",
+        "dative": "вольтам",
+        "accusative": "вольти",
+        "instrumental": "вольтами",
+        "locative": "вольтах"
+      }
+    },
+    "aliases": [
+      "В",
+      "V"
+    ]
+  },
+  "ampere": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "ампер",
+        "genitive": "ампера",
+        "dative": "амперу",
+        "accusative": "ампер",
+        "instrumental": "ампером",
+        "locative": "ампері"
+      },
+      "plural": {
+        "nominative": "ампери",
+        "genitive": "амперів",
+        "dative": "амперам",
+        "accusative": "ампери",
+        "instrumental": "амперами",
+        "locative": "амперах"
+      }
+    },
+    "aliases": [
+      "А",
+      "A"
+    ]
+  },
+  "hertz": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "герц",
+        "genitive": "герца",
+        "dative": "герцу",
+        "accusative": "герц",
+        "instrumental": "герцом",
+        "locative": "герці"
+      },
+      "plural": {
+        "nominative": "герци",
+        "genitive": "герців",
+        "dative": "герцам",
+        "accusative": "герци",
+        "instrumental": "герцами",
+        "locative": "герцах"
+      }
+    },
+    "aliases": [
+      "Гц",
+      "Hz"
+    ]
+  },
+  "pascal": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "паскаль",
+        "genitive": "паскаля",
+        "dative": "паскалю",
+        "accusative": "паскаль",
+        "instrumental": "паскалем",
+        "locative": "паскалі"
+      },
+      "plural": {
+        "nominative": "паскалі",
+        "genitive": "паскалів",
+        "dative": "паскалям",
+        "accusative": "паскалі",
+        "instrumental": "паскалями",
+        "locative": "паскалях"
+      }
+    },
+    "aliases": [
+      "Па",
+      "Pa"
+    ]
+  },
+  "bit": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "біт",
+        "genitive": "біта",
+        "dative": "біту",
+        "accusative": "біт",
+        "instrumental": "бітом",
+        "locative": "біті"
+      },
+      "plural": {
+        "nominative": "біти",
+        "genitive": "бітів",
+        "dative": "бітам",
+        "accusative": "біти",
+        "instrumental": "бітами",
+        "locative": "бітах"
+      }
+    },
+    "aliases": [
+      "біт",
+      "bit"
+    ]
+  },
+  "byte": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "байт",
+        "genitive": "байта",
+        "dative": "байту",
+        "accusative": "байт",
+        "instrumental": "байтом",
+        "locative": "байті"
+      },
+      "plural": {
+        "nominative": "байти",
+        "genitive": "байтів",
+        "dative": "байтам",
+        "accusative": "байти",
+        "instrumental": "байтами",
+        "locative": "байтах"
+      }
+    },
+    "aliases": [
+      "Б",
+      "B"
+    ]
+  },
+  "inch": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "дюйм",
+        "genitive": "дюйма",
+        "dative": "дюйму",
+        "accusative": "дюйм",
+        "instrumental": "дюймом",
+        "locative": "дюймі"
+      },
+      "plural": {
+        "nominative": "дюйми",
+        "genitive": "дюймів",
+        "dative": "дюймам",
+        "accusative": "дюйми",
+        "instrumental": "дюймами",
+        "locative": "дюймах"
+      }
+    },
+    "aliases": [
+      "in"
+    ]
+  },
+  "foot": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "фут",
+        "genitive": "фута",
+        "dative": "футу",
+        "accusative": "фут",
+        "instrumental": "футом",
+        "locative": "футі"
+      },
+      "plural": {
+        "nominative": "фути",
+        "genitive": "футів",
+        "dative": "футам",
+        "accusative": "фути",
+        "instrumental": "футами",
+        "locative": "футах"
+      }
+    },
+    "aliases": [
+      "ft"
+    ]
+  },
+  "yard": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "ярд",
+        "genitive": "ярда",
+        "dative": "ярду",
+        "accusative": "ярд",
+        "instrumental": "ярдом",
+        "locative": "ярді"
+      },
+      "plural": {
+        "nominative": "ярди",
+        "genitive": "ярдів",
+        "dative": "ярдам",
+        "accusative": "ярди",
+        "instrumental": "ярдами",
+        "locative": "ярдах"
+      }
+    },
+    "aliases": [
+      "yd"
+    ]
+  },
+  "mile": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "миля",
+        "genitive": "милі",
+        "dative": "милі",
+        "accusative": "милю",
+        "instrumental": "милею",
+        "locative": "милі"
+      },
+      "plural": {
+        "nominative": "милі",
+        "genitive": "миль",
+        "dative": "милям",
+        "accusative": "милі",
+        "instrumental": "милями",
+        "locative": "милях"
+      }
+    },
+    "aliases": [
+      "mi"
+    ]
+  },
+  "ounce": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "унція",
+        "genitive": "унції",
+        "dative": "унції",
+        "accusative": "унцію",
+        "instrumental": "унцією",
+        "locative": "унції"
+      },
+      "plural": {
+        "nominative": "унції",
+        "genitive": "унцій",
+        "dative": "унціям",
+        "accusative": "унції",
+        "instrumental": "унціями",
+        "locative": "унціях"
+      }
+    },
+    "aliases": [
+      "oz"
+    ]
+  },
+  "pound": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "фунт",
+        "genitive": "фунта",
+        "dative": "фунту",
+        "accusative": "фунт",
+        "instrumental": "фунтом",
+        "locative": "фунті"
+      },
+      "plural": {
+        "nominative": "фунти",
+        "genitive": "фунтів",
+        "dative": "фунтам",
+        "accusative": "фунти",
+        "instrumental": "фунтами",
+        "locative": "фунтах"
+      }
+    },
+    "aliases": [
+      "lb"
+    ]
+  },
+  "gallon": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "галон",
+        "genitive": "галона",
+        "dative": "галону",
+        "accusative": "галон",
+        "instrumental": "галоном",
+        "locative": "галоні"
+      },
+      "plural": {
+        "nominative": "галони",
+        "genitive": "галонів",
+        "dative": "галонам",
+        "accusative": "галони",
+        "instrumental": "галонами",
+        "locative": "галонах"
+      }
+    },
+    "aliases": [
+      "gal"
+    ]
+  },
+  "kilovolt": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кіловольт",
+        "genitive": "кіловольта",
+        "dative": "кіловольту",
+        "accusative": "кіловольт",
+        "instrumental": "кіловольтом",
+        "locative": "кіловольті"
+      },
+      "plural": {
+        "nominative": "кіловольти",
+        "genitive": "кіловольтів",
+        "dative": "кіловольтам",
+        "accusative": "кіловольти",
+        "instrumental": "кіловольтами",
+        "locative": "кіловольтах"
+      }
+    },
+    "aliases": [
+      "кВ",
+      "kV"
+    ]
+  },
+  "milliampere": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "міліампер",
+        "genitive": "міліампера",
+        "dative": "міліамперу",
+        "accusative": "міліампер",
+        "instrumental": "міліампером",
+        "locative": "міліампері"
+      },
+      "plural": {
+        "nominative": "міліампери",
+        "genitive": "міліамперів",
+        "dative": "міліамперам",
+        "accusative": "міліампери",
+        "instrumental": "міліамперами",
+        "locative": "міліамперах"
+      }
+    },
+    "aliases": [
+      "мА",
+      "mA"
+    ]
+  },
+  "kilohertz": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кілогерц",
+        "genitive": "кілогерца",
+        "dative": "кілогерцу",
+        "accusative": "кілогерц",
+        "instrumental": "кілогерцом",
+        "locative": "кілогерці"
+      },
+      "plural": {
+        "nominative": "кілогерци",
+        "genitive": "кілогерців",
+        "dative": "кілогерцам",
+        "accusative": "кілогерци",
+        "instrumental": "кілогерцами",
+        "locative": "кілогерцах"
+      }
+    },
+    "aliases": [
+      "кГц",
+      "kHz"
+    ]
+  },
+  "megahertz": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "мегагерц",
+        "genitive": "мегагерца",
+        "dative": "мегагерцу",
+        "accusative": "мегагерц",
+        "instrumental": "мегагерцом",
+        "locative": "мегагерці"
+      },
+      "plural": {
+        "nominative": "мегагерци",
+        "genitive": "мегагерців",
+        "dative": "мегагерцам",
+        "accusative": "мегагерци",
+        "instrumental": "мегагерцами",
+        "locative": "мегагерцах"
+      }
+    },
+    "aliases": [
+      "МГц",
+      "MHz"
+    ]
+  },
+  "gigahertz": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "гігагерц",
+        "genitive": "гігагерца",
+        "dative": "гігагерцу",
+        "accusative": "гігагерц",
+        "instrumental": "гігагерцом",
+        "locative": "гігагерці"
+      },
+      "plural": {
+        "nominative": "гігагерци",
+        "genitive": "гігагерців",
+        "dative": "гігагерцам",
+        "accusative": "гігагерци",
+        "instrumental": "гігагерцами",
+        "locative": "гігагерцах"
+      }
+    },
+    "aliases": [
+      "ГГц",
+      "GHz"
+    ]
+  },
+  "kilopascal": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кілопаскаль",
+        "genitive": "кілопаскаля",
+        "dative": "кілопаскалю",
+        "accusative": "кілопаскаль",
+        "instrumental": "кілопаскалем",
+        "locative": "кілопаскалі"
+      },
+      "plural": {
+        "nominative": "кілопаскалі",
+        "genitive": "кілопаскалів",
+        "dative": "кілопаскалям",
+        "accusative": "кілопаскалі",
+        "instrumental": "кілопаскалями",
+        "locative": "кілопаскалях"
+      }
+    },
+    "aliases": [
+      "кПа",
+      "kPa"
+    ]
+  },
+  "hectopascal": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "гектопаскаль",
+        "genitive": "гектопаскаля",
+        "dative": "гектопаскалю",
+        "accusative": "гектопаскаль",
+        "instrumental": "гектопаскалем",
+        "locative": "гектопаскалі"
+      },
+      "plural": {
+        "nominative": "гектопаскалі",
+        "genitive": "гектопаскалів",
+        "dative": "гектопаскалям",
+        "accusative": "гектопаскалі",
+        "instrumental": "гектопаскалями",
+        "locative": "гектопаскалях"
+      }
+    },
+    "aliases": [
+      "гПа",
+      "hPa"
+    ]
+  },
+  "kilobyte": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кілобайт",
+        "genitive": "кілобайта",
+        "dative": "кілобайту",
+        "accusative": "кілобайт",
+        "instrumental": "кілобайтом",
+        "locative": "кілобайті"
+      },
+      "plural": {
+        "nominative": "кілобайти",
+        "genitive": "кілобайтів",
+        "dative": "кілобайтам",
+        "accusative": "кілобайти",
+        "instrumental": "кілобайтами",
+        "locative": "кілобайтах"
+      }
+    },
+    "aliases": [
+      "кБ",
+      "kB"
+    ]
+  },
+  "megabyte": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "мегабайт",
+        "genitive": "мегабайта",
+        "dative": "мегабайту",
+        "accusative": "мегабайт",
+        "instrumental": "мегабайтом",
+        "locative": "мегабайті"
+      },
+      "plural": {
+        "nominative": "мегабайти",
+        "genitive": "мегабайтів",
+        "dative": "мегабайтам",
+        "accusative": "мегабайти",
+        "instrumental": "мегабайтами",
+        "locative": "мегабайтах"
+      }
+    },
+    "aliases": [
+      "МБ",
+      "MB"
+    ]
+  },
+  "gigabyte": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "гігабайт",
+        "genitive": "гігабайта",
+        "dative": "гігабайту",
+        "accusative": "гігабайт",
+        "instrumental": "гігабайтом",
+        "locative": "гігабайті"
+      },
+      "plural": {
+        "nominative": "гігабайти",
+        "genitive": "гігабайтів",
+        "dative": "гігабайтам",
+        "accusative": "гігабайти",
+        "instrumental": "гігабайтами",
+        "locative": "гігабайтах"
+      }
+    },
+    "aliases": [
+      "ГБ",
+      "GB"
+    ]
+  },
+  "terabyte": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "терабайт",
+        "genitive": "терабайта",
+        "dative": "терабайту",
+        "accusative": "терабайт",
+        "instrumental": "терабайтом",
+        "locative": "терабайті"
+      },
+      "plural": {
+        "nominative": "терабайти",
+        "genitive": "терабайтів",
+        "dative": "терабайтам",
+        "accusative": "терабайти",
+        "instrumental": "терабайтами",
+        "locative": "терабайтах"
+      }
+    },
+    "aliases": [
+      "ТБ",
+      "TB"
+    ]
+  },
+  "mile_per_hour": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "миля за годину",
+        "genitive": "милі за годину",
+        "dative": "милі за годину",
+        "accusative": "милю за годину",
+        "instrumental": "милею за годину",
+        "locative": "милі за годину"
+      },
+      "plural": {
+        "nominative": "милі за годину",
+        "genitive": "миль за годину",
+        "dative": "милям за годину",
+        "accusative": "милі за годину",
+        "instrumental": "милями за годину",
+        "locative": "милях за годину"
+      }
+    },
+    "aliases": [
+      "mph"
+    ]
+  }
+}

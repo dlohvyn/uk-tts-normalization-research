@@ -1,0 +1,227 @@
+{
+  "schema": "tn-exposure-extraction-plan-1",
+  "repositories": {
+    "nemo": {
+      "project": "nlp-research2/nemo-uk",
+      "revision": "9e6cae02e7ee401e9f6477ff6e00de207f644dcf",
+      "files": [
+        {
+          "role": "nemo",
+          "adapter": "text",
+          "path": "data/arch04-dev.jsonl"
+        },
+        {
+          "role": "nemo",
+          "adapter": "text",
+          "path": "data/cardinal-morph-dev.jsonl"
+        },
+        {
+          "role": "nemo",
+          "adapter": "text",
+          "path": "data/core-balanced-dev-v01.jsonl"
+        },
+        {
+          "role": "nemo",
+          "adapter": "text",
+          "path": "data/core-balanced-dev-v02.jsonl"
+        },
+        {
+          "role": "nemo",
+          "adapter": "text",
+          "path": "data/core-context-dev-v01.jsonl"
+        },
+        {
+          "role": "nemo",
+          "adapter": "text",
+          "path": "data/core-context-dev-v02.jsonl"
+        },
+        {
+          "role": "nemo",
+          "adapter": "text",
+          "path": "data/lm-dev.jsonl"
+        },
+        {
+          "role": "nemo",
+          "adapter": "text",
+          "path": "data/protection-context-dev-v01.jsonl"
+        },
+        {
+          "role": "nemo",
+          "adapter": "text",
+          "path": "data/protection-context-dev-v02.jsonl"
+        }
+      ]
+    },
+    "dissertation": {
+      "project": "nlp-research2/dissertation-research",
+      "revision": "5c440b896050c1d8c5ff24cdd0d162d2636644dd",
+      "files": [
+        {
+          "role": "canonical_dev",
+          "adapter": "text",
+          "path": "datasets/TN_RESEARCH_BASELINE_v1.0/data/core/TN-CORE-DEV-v1.0.jsonl"
+        },
+        {
+          "role": "canonical_dev",
+          "adapter": "text",
+          "path": "datasets/TN_RESEARCH_BASELINE_v1.0/data/synthetic/TN-SYNTHETIC-DEV-PRESERVE-v1.0.0.jsonl"
+        },
+        {
+          "role": "canonical_dev",
+          "adapter": "text",
+          "path": "datasets/TN_RESEARCH_BASELINE_v1.0/data/candidates/TN-SYNTHETIC-DEV-GAPS-v0.10.1.jsonl"
+        },
+        {
+          "role": "canonical_dev",
+          "adapter": "text",
+          "path": "datasets/TN_RESEARCH_BASELINE_v1.0/data/pilot/TN-PILOT-DEV-v1.0.jsonl"
+        },
+        {
+          "role": "legacy",
+          "adapter": "legacy",
+          "path": "datasets/uktn/uktn-dev-v1.0/dev-uktn-approved-v1.0.jsonl"
+        },
+        {
+          "role": "legacy",
+          "adapter": "legacy",
+          "path": "datasets/uktn/uktn-dev-v1.0/dev-uktn-draft-v1.0.jsonl"
+        },
+        {
+          "role": "legacy",
+          "adapter": "legacy",
+          "path": "datasets/uktn/uktn-validation-1000-v1.0/records.jsonl"
+        },
+        {
+          "role": "legacy",
+          "adapter": "legacy",
+          "path": "datasets/uktn/uktn-validation-1000-v1.0/supplementary-records.jsonl"
+        },
+        {
+          "role": "legacy",
+          "adapter": "legacy",
+          "path": "datasets/uktn/uktn-validation-1000-v1.0/components/challenge/history/v0.1/records.jsonl"
+        },
+        {
+          "role": "historical_corpus",
+          "adapter": "reserve",
+          "path": "datasets/balanced-raw-corpus-v1.0/development-reserve.jsonl"
+        },
+        {
+          "role": "historical_corpus",
+          "adapter": "reserve",
+          "path": "datasets/balanced-raw-corpus-v1.0/validation-reserve.jsonl"
+        },
+        {
+          "role": "historical_corpus",
+          "adapter": "reserve",
+          "path": "datasets/balanced-raw-corpus-v2.0/development-reserve.jsonl"
+        },
+        {
+          "role": "historical_corpus",
+          "adapter": "reserve",
+          "path": "datasets/balanced-raw-corpus-v2.0/validation-reserve.jsonl"
+        },
+        {
+          "role": "historical_corpus",
+          "adapter": "text",
+          "path": "datasets/uk-tn-corpus-v1/tn-combined.jsonl"
+        },
+        {
+          "role": "rule_based",
+          "adapter": "text",
+          "path": "experiments/span-detection/input.jsonl"
+        },
+        {
+          "role": "rule_based",
+          "adapter": "probe",
+          "path": "project/tn-arch-01/probes.jsonl",
+          "expected_records": 17
+        }
+      ]
+    },
+    "neural": {
+      "project": "nlp-research2/neural-tn-multistage",
+      "revision": "b0f289d3c71468f3a3e72b370619fdc93b790d32",
+      "files": [
+        {
+          "role": "neural",
+          "adapter": "text",
+          "path": "research/span-rich/b01/core.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "text",
+          "path": "research/span-rich/b04/core.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "text",
+          "path": "research/span-rich/b05/core.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "text",
+          "path": "research/tn-own-11/examples.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "text",
+          "path": "research/tn-own-12/pilot/source.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "source",
+          "path": "research/span-rich/b02/guarded.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "source",
+          "path": "research/span-rich/b02/neural.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "source",
+          "path": "research/span-rich/b02/rules.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "source",
+          "path": "research/span-rich/b02/stress-guarded.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "source",
+          "path": "research/span-rich/b02/stress-neural.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "source",
+          "path": "research/span-rich/b02/stress-rules.jsonl"
+        },
+        {
+          "role": "neural",
+          "adapter": "parts",
+          "path": "research/tn-own-15/fallback/format-only.jsonl"
+        }
+      ]
+    }
+  },
+  "generated": [
+    {
+      "script": "generate_context_dev.py",
+      "records": 334
+    },
+    {
+      "script": "generate_context_dev_v02.py",
+      "records": 210
+    }
+  ],
+  "missing": [
+    "Historical usage inputs in CORE-TEST-EXPOSURE-INVENTORY.json not covered by tracked files, including local silver corpora and legacy exports",
+    "Legacy drafts, exclusions, validation component histories, and experiment inputs beyond allowlist",
+    "Generator qualification archives and neural training/calibration/validation/qualification/rejected batches, including later branches",
+    "Complete NeMo and independent rule-based code fixtures, regression CSV and local experiment inputs",
+    "Later local exposures and document/group alias mapping",
+    "Short-passage/semantic review and post-annotation masked skeleton checks"
+  ]
+}

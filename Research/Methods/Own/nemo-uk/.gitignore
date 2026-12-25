@@ -1,0 +1,63 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+NeMo-text-processing
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+
+# uv and application caches
+.uv-cache/
+.cache/
+
+# WFST compiled grammars
+*.far
+*.fst
+
+# Testing and code quality
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+tmp/
+temp/
+
+# Local experimental outputs
+outputs/
+artifacts/
+checkpoints/

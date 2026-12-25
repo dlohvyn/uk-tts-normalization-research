@@ -1,0 +1,37 @@
+{
+  "split": "core_text_only",
+  "inputs_sha256": "bed5c3f5264d25d934f01916845dad88c730a8e49f13bf91e3369feff2221497",
+  "record_count": 1100,
+  "configs": {
+    "nemo_uk_deterministic_routed": {
+      "source_run_dir": "Research/Experiments/runs/exp02_core_text_only_full_20261223_233911",
+      "predictions_sha256": "7450d483190cda0eebf1d948ce7facd7882b6c305f8f9ffce793c31205b763f4",
+      "warmup_passes": 1,
+      "measured_passes": 5
+    },
+    "nemo_uk_hybrid_pll": {
+      "source_run_dir": "Research/Experiments/runs/exp02_core_text_only_full_20261223_233911",
+      "predictions_sha256": "154809f20312e0bfab389511e53f9b2f5fdf2e17b2e6c5474f8fef68b89416a0",
+      "warmup_passes": 1,
+      "measured_passes": 5
+    },
+    "nemo_uk_hybrid_spacy_pll": {
+      "source_run_dir": "Research/Experiments/runs/exp02_core_text_only_full_20261223_233911",
+      "predictions_sha256": "6652d4589a04c57fe1fbda4401397deab356b393669e599ce135e210744d9a65",
+      "warmup_passes": 1,
+      "measured_passes": 5
+    },
+    "nemo_uk_hybrid_spacy_pll_none": {
+      "source_run_dir": "Research/Experiments/runs/exp03_core_spacy_none",
+      "predictions_sha256": "efc19baab9affbe1537c808e71eb7f100732be883ed9892ef18468a1e7d35702",
+      "warmup_passes": 1,
+      "measured_passes": 5
+    },
+    "nemo_uk_rules": {
+      "source_run_dir": "Research/Experiments/runs/exp02_core_text_only_full_20261223_233911",
+      "predictions_sha256": "776f491292d3c7274794f9571daa2a4656aaceab987db36685ad234b9734a1d7",
+      "warmup_passes": 1,
+      "measured_passes": 5
+    }
+  }
+}

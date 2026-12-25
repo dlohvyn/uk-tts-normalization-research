@@ -1,0 +1,685 @@
+{
+  "schema": "tn-core-test-exposure-inventory-draft-1",
+  "status": "incomplete_requires_custodian_verification",
+  "purpose": "Inventory of previously exposed material; not an exposure certificate. Do not include reserved TEST contents in development.",
+  "sources": [
+    {
+      "repository": "nlp-research2/dissertation-research",
+      "revision": "5c440b896050c1d8c5ff24cdd0d162d2636644dd",
+      "role": "canonical development data",
+      "paths": [
+        "datasets/TN_RESEARCH_BASELINE_v1.0/data/core/TN-CORE-DEV-v1.0.jsonl",
+        "datasets/TN_RESEARCH_BASELINE_v1.0/data/synthetic/TN-SYNTHETIC-DEV-PRESERVE-v1.0.0.jsonl",
+        "datasets/TN_RESEARCH_BASELINE_v1.0/data/candidates/TN-SYNTHETIC-DEV-GAPS-v0.10.1.jsonl"
+      ],
+      "notes": "Pilot included in Core; union contains same inputs as preserve derivative."
+    },
+    {
+      "repository": "nlp-research2/dissertation-research",
+      "revision": "5c440b896050c1d8c5ff24cdd0d162d2636644dd",
+      "role": "legacy development and validation",
+      "paths": [
+        "datasets/uktn/uktn-dev-v1.0/dev-uktn-approved-v1.0.jsonl",
+        "datasets/uktn/uktn-dev-v1.0/dev-uktn-draft-v1.0.jsonl",
+        "datasets/uktn/uktn-validation-1000-v1.0/records.jsonl",
+        "datasets/balanced-raw-corpus-v2.0/development-reserve.jsonl",
+        "datasets/balanced-raw-corpus-v2.0/validation-reserve.jsonl"
+      ],
+      "notes": "Screen all prior inputs regardless of legacy label, approval, or evaluation hold."
+    },
+    {
+      "repository": "nlp-research2/dissertation-research",
+      "revision": "5c440b896050c1d8c5ff24cdd0d162d2636644dd",
+      "role": "historical corpus usage",
+      "paths": [
+        "datasets/balanced-raw-corpus-v2.0/manifest.json"
+      ],
+      "notes": "Expand checks.usage_inputs and missing_usage_inputs, plus later usage. Do not assume all original local files are tracked."
+    },
+    {
+      "repository": "nlp-research2/nemo-uk",
+      "revision": "8bac2f2b671ae822eceb8c9a53f19074dda22ac1",
+      "role": "NeMo development and validation",
+      "paths": [
+        "data/arch04-dev.jsonl",
+        "data/cardinal-morph-dev.jsonl",
+        "data/lm-dev.jsonl",
+        "data/core-balanced-dev-v01.jsonl",
+        "data/core-balanced-dev-v02.jsonl",
+        "data/core-context-dev-v01.jsonl",
+        "data/core-context-dev-v02.jsonl",
+        "data/protection-context-dev-v01.jsonl",
+        "data/protection-context-dev-v02.jsonl"
+      ],
+      "notes": "v01/v02 share source IDs and inputs. Deduplicate by source but retain version provenance. Add generated v01/v02 context datasets, full regression input CSV and any local exposure files."
+    },
+    {
+      "repository": "nlp-research2/neural-tn-multistage",
+      "revision": "7236bc76c4c156afcde69d0b15efc11480f6462a",
+      "role": "neural development sources",
+      "paths": [
+        "research/span-rich/b01/core.jsonl",
+        "research/span-rich/b04/core.jsonl",
+        "research/tn-own-11/examples.jsonl",
+        "research/tn-own-12/pilot/source.jsonl",
+        "research/tn-own-15/fallback/format-only.jsonl"
+      ],
+      "notes": "Known tracked source files only; other JSON and experiment files may contain additional inputs. Expand to all prior train/calibration/validation/candidate/rejected examples and local archives, including subsequent branches."
+    },
+    {
+      "repository": "nlp-research2/dissertation-research",
+      "revision": "5c440b896050c1d8c5ff24cdd0d162d2636644dd",
+      "role": "rule baseline",
+      "paths": [],
+      "notes": "Export all code/rule_based_tn, code/multistage_tn and relevant TTS Frontend regression and experiment inputs as one exposure ledger. Pin actual method revisions before inference."
+    },
+    {
+      "repository": "nlp-research2/dissertation-research",
+      "revision": "5c440b896050c1d8c5ff24cdd0d162d2636644dd",
+      "role": "additional known exposure candidates",
+      "paths": [
+        "datasets/balanced-raw-corpus-v1.0/development-reserve.jsonl",
+        "datasets/balanced-raw-corpus-v1.0/validation-reserve.jsonl",
+        "datasets/uk-tn-corpus-v1/tn-combined.jsonl",
+        "experiments/exp-02/details1.jsonl",
+        "experiments/span-detection/input.jsonl",
+        "project/tn-arch-01/probes.jsonl",
+        "datasets/uktn/uktn-validation-1000-v1.0/supplementary-records.jsonl",
+        "datasets/uktn/uktn-validation-1000-v1.0/components/challenge/history/v0.1/records.jsonl",
+        "datasets/TN_RESEARCH_BASELINE_v1.0/releases/TN-GEN-24-25-QUALIFICATION-v1.0.0.zip"
+      ],
+      "notes": "Review all validation component histories, drafts, exclusions, audit logs, generator qualification outputs and code fixtures; these paths are candidates, not a complete ledger."
+    },
+    {
+      "repository": "nlp-research2/neural-tn-multistage",
+      "revision": "research/tn-own-15-family-spec (observed branch; pin SHA locally)",
+      "role": "additional neural exposure candidates",
+      "paths": [
+        "research/span-rich/b05/core.jsonl",
+        "research/span-rich/b02/guarded.jsonl",
+        "research/span-rich/b02/neural.jsonl",
+        "research/span-rich/b02/rules.jsonl",
+        "research/span-rich/b02/stress-guarded.jsonl",
+        "research/span-rich/b02/stress-neural.jsonl",
+        "research/span-rich/b02/stress-rules.jsonl",
+        "multistage_tn/fixtures.py",
+        "assets/TN-OWN-15C-01-Priority-A/datasets/TN_RESEARCH_BASELINE_v1.0/releases/TN-GEN-24-25-QUALIFICATION-v1.0.0.zip"
+      ],
+      "notes": "Extract original inputs only; inspect all branch history and untracked experiment/training artifacts. Never ingest a reserved TEST archive."
+    }
+  ],
+  "required_missing": [
+    "Complete neural training and validation exposure ledger including generator inputs and locally produced candidates",
+    "All deterministic/regex regression and experiment inputs",
+    "Later usage after balanced raw corpus v2.0 audit, including other branches and local data",
+    "Known source-group aliases and template-family membership across repositories",
+    "Custodian decisions for near-duplicate matches and independent linguistic review",
+    "Complete source-specific extraction and proof of coverage of the expanded historical usage inventory",
+    "Independent short-template/semantic review; masked skeleton screening after annotation"
+  ],
+  "audit_policy": {
+    "exact": "NFC + casefold + collapse whitespace",
+    "document_group": "Exact IDs plus known aliases",
+    "passage": "12 consecutive normalized tokens",
+    "shingle": "5-token containment >= 0.85 with at least four shared shingles",
+    "template": "Exact masked skeleton when gold offsets exist",
+    "short_text": "Manual review of short-template and semantic similarities",
+    "scope": "Historical checks are not rerun here; all sources require local byte hash, counts and coverage verification."
+  },
+  "historical_usage_inputs": [
+    {
+      "path": "datasets/uk-tn-corpus-v1/annotated/tn-v1-agent-merge-pass9/tn-agent-validation-log-v1.jsonl",
+      "records": 2532,
+      "sha256": "aa214c2b325e9952a89fef56393cb45a34d0df5219e8699bad30530a0c2d89f7",
+      "scope": "Reviewed silver IDs"
+    },
+    {
+      "path": "datasets/uk-tn-corpus-v1/annotated/tn-v1-agent-merge-pass9/tn-silver-v1.jsonl",
+      "records": 117497,
+      "sha256": "9e9743ae375b57559707ef8d1e4e86f1e275eac9177e6a45f708bc0cc9bfa983",
+      "scope": "Document IDs and excerpt checks, plus full comparison for reviewed IDs"
+    },
+    {
+      "path": "datasets/uk-tn-corpus-v1/annotated/tn-v1-agent-merge-pass9/tn-silver-outside-review-v1.jsonl",
+      "records": 78658,
+      "sha256": "ea8ed5172d0053805c5f97cc8e857c6ad345efe198e96480e7f0e3283ff831ff",
+      "scope": "Document IDs and excerpt checks, plus full comparison for reviewed IDs"
+    },
+    {
+      "path": "datasets/uk-tn-corpus-v1/annotated/tn-v1-agent-merge-pass9/tn-agent-manual-review-v1.jsonl",
+      "records": 2171,
+      "sha256": "a1179e1d1fc2c06adb6e34579b57b54e84d53c77e44343360b3e963854eede56",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "datasets/uk-tn-corpus-v1/annotated/tn-v1-agent-merge-pass9/tn-review-queue-v1.jsonl",
+      "records": 38842,
+      "sha256": "134e2ceaf2ea4408586336dbf65179688a91a73df91a295ec2762cf5bd7080bf",
+      "scope": "Document IDs and excerpt checks, plus full comparison for reviewed IDs"
+    },
+    {
+      "path": "datasets/uk-tn-corpus-v1/tn-combined.jsonl",
+      "records": 2461,
+      "sha256": "98b6ce2223beda56abe1c86e6500931848bcd03c162453a040a6e43a94220516",
+      "scope": "Document and excerpt checks",
+      "split_counts": {
+        "work": 26
+      }
+    },
+    {
+      "path": "experiments/span-detection/input.jsonl",
+      "records": 240,
+      "sha256": "16a8e517e6c9083b2505cd905882306ab42e38adf566953c3ed3344831e4d1e7",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/finalized/data/dev-uktn-approved-v1.0.jsonl",
+      "records": 3076,
+      "sha256": "75fb9f8093de880863380f0a5f4bd4d578cce568cff607ff3eec873dd4c7bbb9",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/finalized/data/dev-uktn-draft-v1.0.jsonl",
+      "records": 5,
+      "sha256": "919adb2d28ab3f94acdeb446c75099995ceb7501dfac369e05f17d17da888614",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/experiments/interpret/fixed-candidate-classifier/v001/cases.jsonl",
+      "records": 210,
+      "sha256": "fa2565f481775107a5d123154c38e6246409aa8f6c091f523cbca6258aba329e",
+      "scope": "Document and excerpt checks",
+      "split_counts": {
+        "train": 180,
+        "test": 30
+      }
+    },
+    {
+      "path": "../text-normalization-dataset/experiments/interpret/fixed-candidate-classifier/v002/cases.jsonl",
+      "records": 200,
+      "sha256": "be613c83cbedc8c33b0f4146813eb3b5a6583a8d7527832fe09932bfe0f2a784",
+      "scope": "Document and excerpt checks",
+      "split_counts": {
+        "train": 170,
+        "test": 30
+      }
+    },
+    {
+      "path": "../text-normalization-dataset/experiments/interpret/fixed-candidate-classifier/v003/cases.jsonl",
+      "records": 59,
+      "sha256": "5b96a61d99649ba80cbf5fb5555bed985ee4e220f841abdee06bee5fe12c2161",
+      "scope": "Document and excerpt checks",
+      "split_counts": {
+        "train": 43,
+        "test": 16
+      }
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/calibration/v001/records.jsonl",
+      "records": 450,
+      "sha256": "e8063323df3b30ac113156e1b12edfb1717cd11560b5c936b126cd509b88dadf",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/experiments/pipeline/integer-prototype/v001/cases.jsonl",
+      "records": 36,
+      "sha256": "4ad5581d1348fdc144203b75ec259e9a9842a0ca1edb34963d79fddb3eef308b",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/experiments/propose/compositional-candidates/v001/data/source-records.jsonl",
+      "records": 60,
+      "sha256": "0fa501ad966becd4cf2f2f20f8d465c8acd981451d3ac5a0538ca91ab27e31af",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-abbreviation-approved-v0.2.jsonl",
+      "records": 123,
+      "sha256": "3bc73ebc78585187f02c376a4fe376b963afb60f59d79c256aef99dfe14751c5",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-abbreviation-draft-v0.2.jsonl",
+      "records": 39,
+      "sha256": "17c6dc79620a2f1d34710c80222a87ee88537044cc823f2e63fddfe64121b49f",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-address-approved-v0.2.jsonl",
+      "records": 163,
+      "sha256": "e1c4049cec01ec52a8bd7f42c715a482ba0b4117b36ffcd7709f6f60a7722dd7",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-address-draft-v0.2.jsonl",
+      "records": 12,
+      "sha256": "8651d2dbf56ac22705283e14c4fdc997a7c7a3400bdfbfb1449090133d38f159",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-cardinal-approved-v0.1.jsonl",
+      "records": 53,
+      "sha256": "7d25eb8d4d87d5dd1538b46556a786f180b61e8a190fed4ea6e6a5b8be355054",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-cardinal-draft-v0.1.jsonl",
+      "records": 5,
+      "sha256": "726a7e08f87cfba228d925d04efd4873b4914c5fb607a0db2d895c1033c25513",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-date-approved-v0.1-expanded.jsonl",
+      "records": 106,
+      "sha256": "391f81ea853605439b7e9af430aad7c8995f3a5edef6f625d860156583af5a5d",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-date-draft-v0.1-expanded.jsonl",
+      "records": 33,
+      "sha256": "45115142ad63815a655943e36e4d17fd4cac0b550a1041ab38d7b86c3ccbf87b",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-decimal-v0.1.jsonl",
+      "records": 75,
+      "sha256": "4a67ea83cbb93fa60b429d41cf9e021c1cd0df4a38a032d9b47ff42e2ff44e24",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-digit-v0.1.jsonl",
+      "records": 40,
+      "sha256": "9f7eaf541083b15d02b128033d5f419e341115ca33c5ee103e0c86692a7ce78a",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-duration-approved-v0.1.jsonl",
+      "records": 128,
+      "sha256": "daf37a2e4874be07b17f83e2ab5566890211f00fd67b19dcb7a4abf4ee82f5c5",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-duration-draft-v0.1.jsonl",
+      "records": 31,
+      "sha256": "48f6c2c115dc3007a60bc2c4caf72bbd2e5c5ddf5bf9728a97c4cdbf78d36438",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-electronic-approved-v0.2-expanded.jsonl",
+      "records": 268,
+      "sha256": "534e9ebb240a848782e15b3c10d54514a8a034111a8b3da594e799fbbbb297a5",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-electronic-draft-v0.2-expanded.jsonl",
+      "records": 5,
+      "sha256": "f9eca6d4cfe6cabc3400391a83f26a43363e5d979ea9e30acb30e23ba62d1eae",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-fraction-approved-v0.1-final.jsonl",
+      "records": 103,
+      "sha256": "4539052a049a9efe784b00e3a12b405351cd1b01786f74bf63f6ea269dcf0cb2",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-fraction-draft-v0.1-final.jsonl",
+      "records": 21,
+      "sha256": "da5579de3f9b0214e95c42078f7a81143b040f2501fe768dbec223da259bb804",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-identifier-approved-v0.2-expanded.jsonl",
+      "records": 288,
+      "sha256": "37897ee5b5e22967bfee2980290242389e95330ee292b9786ed400ba1b2e703f",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-identifier-draft-v0.2-expanded.jsonl",
+      "records": 11,
+      "sha256": "e20e5e90671358b3b515aa5d97dd8d7107f21cdf1ab313a792745c5884ba8fcd",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-letters-approved-v0.2.jsonl",
+      "records": 164,
+      "sha256": "3c6d034141e46eeb9d2940015291cb7aa4269de24b224d4c94f2cfe95c8bb347",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-letters-draft-v0.2.jsonl",
+      "records": 26,
+      "sha256": "a158dc9087bb28407b6d9becb57f80e050c8ea36acae3dfe1330fbd66b93de33",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-math-approved-v0.2-rechecked.jsonl",
+      "records": 295,
+      "sha256": "14eaf52de1d585ba540413e430d82d1973b1c00a174096980990330a126b6afc",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-math-draft-v0.2-rechecked.jsonl",
+      "records": 5,
+      "sha256": "afc8d3c7aa2ec9f08fa7b5d75c21b2b1ee7bd359e9aee949a219cd4da84114cd",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-measure-approved-v0.2.jsonl",
+      "records": 155,
+      "sha256": "ff8c79d4c0c15c110d396fa4d8aed4172d9b50b70c3a338950338feb661d4aac",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-measure-draft-v0.2.jsonl",
+      "records": 35,
+      "sha256": "1f1757c1a1e05b567d7a7341283bfd554545dc59338ab995c66b2fe4b06781ca",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-money-approved-v0.2.jsonl",
+      "records": 166,
+      "sha256": "8f9e7379387fbd0ef991650f0426d2338066acf227e7a59570bf823d5394dd61",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-money-draft-v0.2.jsonl",
+      "records": 33,
+      "sha256": "c940a65211421353f2a3273cf96d2b5522aaf248b6a391213adbc5fe701d0c56",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-ordinal-v0.1.jsonl",
+      "records": 40,
+      "sha256": "7cd44c89c488ffdb4b8122e2adaf5aefaaab3f02370bf953c0d1a7a31f272ebe",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-telephone-approved-v0.2.jsonl",
+      "records": 135,
+      "sha256": "06884bf0d68d87831a4241c7cb74ae623108692f35a97811b8e678f68745df16",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-telephone-draft-v0.2.jsonl",
+      "records": 18,
+      "sha256": "33a7faa0f9cb83bf970fb69cd7d3f6966eead306bc41e0caf76d53e677b22f15",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-time-approved-v0.1.jsonl",
+      "records": 103,
+      "sha256": "a008ecf81991cb4b2a6803c77dc6f33724f5d421c3a273e127e588b763ee2bdd",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-time-draft-v0.1.jsonl",
+      "records": 28,
+      "sha256": "9ddd588f2eea07f4c5c41c1251c0ed013d80472abc748213539bb1e315bd6514",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-verbatim-approved-v0.2.jsonl",
+      "records": 355,
+      "sha256": "7593ce244eb05744dd1c3dd805b6f76b56c275d7ae886cf6dd40f98b493a1477",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/dev-verbatim-draft-v0.2.jsonl",
+      "records": 10,
+      "sha256": "3a0eed1eb7faacf326fb4c7751034bfadb760b5ebcaa68585871d5d77f006b7e",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/draft-digit-v0.1.jsonl",
+      "records": 5,
+      "sha256": "526aa8ec42bbb6b6661e82623c0e5f6411fd346cab98abc5d2bcee523139b52f",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "project/dataset-formation/dev/draft-ordinal-v0.1.jsonl",
+      "records": 5,
+      "sha256": "975c8dbfaa147ba0868b67beafc272825fa842c124a4ccc0b2f77a3bd73ef0d6",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/releases/legacy-exports/exports/v1/records.jsonl",
+      "records": 1259,
+      "sha256": "cc967dffbe620d42e82995c3d63fcc2ba4e3590654594a08d4586ffdecbd5b38",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/releases/legacy-exports/exports/v2/source/records.jsonl",
+      "records": 1259,
+      "sha256": "cc967dffbe620d42e82995c3d63fcc2ba4e3590654594a08d4586ffdecbd5b38",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/releases/legacy-exports/exports/v2/validate/records.jsonl",
+      "records": 962,
+      "sha256": "dcee6aea9f5b117129e358ebc01d242e48dda0a4a20e23c5fd6a5ad0287c5180",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/deferred/MIXED/records.jsonl",
+      "records": 2,
+      "sha256": "9dae194a3644ca276c841c3492d57c98d979cc795ae994a73b7cd1fbf5acfbe7",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/ABBREVIATION/records.jsonl",
+      "records": 108,
+      "sha256": "9be64bccdb09ab359578566f308b43801620c550fb45f6a09427d7e5f43b2161",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/ADDRESS/records.jsonl",
+      "records": 61,
+      "sha256": "8cc33778ce95c9b1103783994cd0b78f54cec59dab3bce885ea0bafd9104b053",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/CARDINAL/records.jsonl",
+      "records": 95,
+      "sha256": "53c4bfb2e1a9c3a4c27648f437f2a63b20cc4866e8c7e212a58ee3e5fb8c6612",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/DATE/records.jsonl",
+      "records": 90,
+      "sha256": "5f941d5e5f059019ba3bb5b53beacd8b8f87c5ed9f9a26ebccae12299167a4dd",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/DECIMAL/records.jsonl",
+      "records": 31,
+      "sha256": "5dd4f4b62a285cdf9268d16d6c0be5ab61bcbe5ef3a70fa8614ef2e4031e0799",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/ELECTRONIC/records.jsonl",
+      "records": 27,
+      "sha256": "270351c4133418c87282407b2a93d4506570a0fba4ea72bd30c2d3147dc62e17",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/FRACTION/records.jsonl",
+      "records": 50,
+      "sha256": "ec1d95f1b03efe187f155fd986667046a9b9841ffbc8fa25fc160cd3a9ab4b35",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/IDENTIFIER/records.jsonl",
+      "records": 90,
+      "sha256": "09c60d9c5075d1cc026cf482577ea587bbb9651b5a31904dfdc9f4498a0f692a",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/MATH/records.jsonl",
+      "records": 113,
+      "sha256": "d225eac63826701f78f01d18817e1fcfbf989e0aee5986a8afb47056e896e370",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/MEASURE/records.jsonl",
+      "records": 80,
+      "sha256": "96d25d33854b33c9ca63d34be5502c3ebde9d884d9cc059f4749e582e453a62e",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/MEASURE/ukrlm-wiki-candidates-001-20261020.jsonl",
+      "records": 12,
+      "sha256": "0b639b6b86012bc1904983f42fe49e65670d91dbf524ce9745528649bbe66d4e",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/MIXED/records.jsonl",
+      "records": 259,
+      "sha256": "1740ce4213eb2cdfae4cfec8b3c47a8da39033675b1a80cd0a8bdf8f00bb9dbc",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/MONEY/records.jsonl",
+      "records": 30,
+      "sha256": "546d2e737b04b546feb738cb6f6017f6e5dcec45da16c368539cf09f61953e8a",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/NEGATIVE/records.jsonl",
+      "records": 51,
+      "sha256": "3acb8bd5e67fdb666377e31331106e7964fa7b61a2cdc6565db32fda17a39ceb",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/ORDINAL/records.jsonl",
+      "records": 44,
+      "sha256": "dbd7208438cdb4a5b5010062a0eed6f9170b50e63c6ab0c3118ff99825e9f94a",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/SYMBOL/records.jsonl",
+      "records": 80,
+      "sha256": "2eb6029d5f2e38fc7f26f8ac22e1133caf708c438566ba776cf0f82ff1d2bd03",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/TELEPHONE/records.jsonl",
+      "records": 25,
+      "sha256": "1bb34df643854b4d3d0c963e98c03d31e95f9313c7d230d948c8a33c72730de7",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/gold/TIME/records.jsonl",
+      "records": 13,
+      "sha256": "ea2d8e9166dbcdafa616b03ca9b515cea8c46f7ee9e8f18ef21ada988b1ee507",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/ABBREVIATION/records.jsonl",
+      "records": 18,
+      "sha256": "23a92b86765504c4670ed1756d4f50ed7e2f37836e77f591d672fd4d65080bff",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/ADDRESS/records.jsonl",
+      "records": 16,
+      "sha256": "fd061a7492a8410ae9c3359763e60f6269d26a6e85af66963847f6ff41e16cf5",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/CARDINAL/records.jsonl",
+      "records": 9,
+      "sha256": "e11ff068758b0b8f28e9f8cebfd99452cf89267a9e832b3ccb6c944b87e298b2",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/DATE/records.jsonl",
+      "records": 96,
+      "sha256": "931b37d6d917dd055a58e5d2ff0a4377a36a5f36437f07fce937fc9c6f0062f4",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/DECIMAL/records.jsonl",
+      "records": 29,
+      "sha256": "f30464fc3887cb8d2de9c89736080ce658c12344c0c97309365ca69138a6f90a",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/ELECTRONIC/records.jsonl",
+      "records": 6,
+      "sha256": "cefd1247e89417c5b0f8f18ae962b716af93b021e69b1d6e90038b3f3b4da5f6",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/FRACTION/records.jsonl",
+      "records": 31,
+      "sha256": "50b94ff5cdba57148671ed825a15f1d7d4d8f6162b19c57ece24d0f13203709e",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/IDENTIFIER/records.jsonl",
+      "records": 23,
+      "sha256": "8815bbb749e7a4f4b5882ff610122d03eb4cc103772e60ebda2a7353a983045b",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/MATH/records.jsonl",
+      "records": 3,
+      "sha256": "bbaa869080b903738a6307433ed274ac1443199da101e6b601cbd95341b5aecb",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/MEASURE/records.jsonl",
+      "records": 64,
+      "sha256": "3e9865d8dfda6054beadd936a50b50249a33cc62b6af266bedcbde75a7db88da",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/MIXED/records.jsonl",
+      "records": 591,
+      "sha256": "db0cb37289811092c00e52d541a95a7c764f6badce8ac1e35e3344226f51ceb5",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/MONEY/records.jsonl",
+      "records": 7,
+      "sha256": "e59521cf83af43d293d015c2f5c394c64af6f997ca5631008bdfa66a658c5cb0",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/NEGATIVE/records.jsonl",
+      "records": 2,
+      "sha256": "37725c25e92b17200d1ccb9fef6bbff991a120fa3a1c167808b7372fecec8ba2",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/ORDINAL/records.jsonl",
+      "records": 11,
+      "sha256": "c843f506880625f5801dbe52a93ab6b9ea2eadba724c7e2fb43b23b1b7f898da",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/SYMBOL/records.jsonl",
+      "records": 14,
+      "sha256": "15170da03b74f477a30c3139e7d0ef23dc3a67960dfd07fffed07281c73bc596",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/TELEPHONE/records.jsonl",
+      "records": 38,
+      "sha256": "25177deee83f594db2a5203054670b0ffb7c3fa3257df7ee795ac18e5d815714",
+      "scope": "Document and excerpt checks"
+    },
+    {
+      "path": "../text-normalization-dataset/datasets/workbench/validate/TIME/records.jsonl",
+      "records": 4,
+      "sha256": "e81333265c55499e72f23ff5ef3e7b8fd3f169ca41f923f2bc700cf70fb712cb",
+      "scope": "Document and excerpt checks"
+    }
+  ],
+  "historical_unverified": [
+    "Historical development inputs and exact training-run inputs outside the listed local files.",
+    "Original document boundaries and copy relationships absent from the UberText TXT dumps.",
+    "Near duplicates outside the scanned candidate frame or below the documented thresholds."
+  ]
+}

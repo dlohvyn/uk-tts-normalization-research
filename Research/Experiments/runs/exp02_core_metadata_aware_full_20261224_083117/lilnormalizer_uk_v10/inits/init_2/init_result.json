@@ -1,0 +1,62 @@
+{
+  "config_id": "lilnormalizer_uk_v10",
+  "action": "init_only",
+  "init_seconds": 0.19557625000015832,
+  "init_peak_rss_mib": 127.6875,
+  "init_children_peak_rss_mib": null,
+  "engine_meta": {
+    "adapter": "tts_frontend.LilNormalizerAdapter",
+    "source_revision": "f3a087391779db9773f5b2e8683123e28dd6ab01",
+    "revision_source": "git_cli",
+    "model_dir": "/Volumes/External/research/dissertation/Code/tts_frontend/.models/lilnormalizer-uk/onnx",
+    "threads": 1,
+    "provider": "CPUExecutionProvider",
+    "init_metadata": {
+      "model_id": "skypro1111/lilnormalizer-uk",
+      "revision": "fa5345a614b4890d93d2b7f4baccee70e0c00fa0",
+      "source_revision": "f3a087391779db9773f5b2e8683123e28dd6ab01",
+      "model_hashes": {
+        "config.json": "8bca21bebd766f279b5edb1691bc248bb3a0ef31bf1b3f1ad99cd8155efa7f37",
+        "encoder.onnx": "ce64438b278cc0bb745a3e7294ddb5daf6236dbc891527edfc6a0e325e173225",
+        "spans.onnx": "447a027a4ffcc0cc4ba1e1eb218550be28d2ebab964037d6a6fba1082d6f31d3",
+        "decoder_step.onnx": "5c4f856b6ab6d6bb4f9ee4df46366349b077bbdbc254fb11fd18a910dd7658ea"
+      },
+      "threads": 1,
+      "provider": "CPUExecutionProvider",
+      "decoding": {
+        "beam_size": 1
+      },
+      "runtime": {
+        "onnxruntime": "1.32.0",
+        "lilnormalizer": "1.0.0"
+      }
+    }
+  },
+  "env": {
+    "python": "3.13.12",
+    "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "cpu_count_logical": 8,
+    "threads_requested": 1,
+    "device_requested": "cpu",
+    "offline_env": {
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    },
+    "thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": null
+    },
+    "packages": {
+      "regex": "2026.9.3",
+      "numpy": "2.5.5",
+      "onnxruntime": "1.32.0",
+      "llama-cpp-python": "0.3.38",
+      "torch": "2.15.0",
+      "tts-frontend-toolkit": "0.2.0"
+    }
+  }
+}

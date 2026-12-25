@@ -1,0 +1,149 @@
+{
+  "chain_id": "cascade_dict_ukr",
+  "label": "Stanza → CustomCascade → UkrWordStress → UkrPhonemizer",
+  "has_child_worker": false,
+  "records_per_pass": 1100,
+  "warmup_records": 22,
+  "measured_passes": 1,
+  "total_observations": 1100,
+  "total_input_chars": 101014,
+  "avg_chars_per_record": 91.83090909090909,
+  "construct_ms": 106.731,
+  "cold_first_call_ms": 3276.084,
+  "cold_total_startup_ms": 3382.815,
+  "cold_stage_ms": {
+    "preprocessing": 0.165,
+    "analysis": 3055.008,
+    "normalization": 192.12,
+    "stress_marking": 27.99,
+    "phonemization": 0.754
+  },
+  "warm_wall_seconds": 28.938,
+  "warm_throughput_rec_per_s": 38.01274495432548,
+  "warm_throughput_char_per_s": 3490.7449261965758,
+  "warm_total_latency": {
+    "count": 1100,
+    "mean_ms": 26.29836503912388,
+    "median_ms": 23.08254149829736,
+    "p95_ms": 55.319600301299936,
+    "min_ms": 3.7460419989656657,
+    "max_ms": 134.62024999898858
+  },
+  "warm_stages": {
+    "preprocessing": {
+      "count": 1100,
+      "mean_ms": 0.257287600047262,
+      "median_ms": 0.19262500427430496,
+      "p95_ms": 0.6130038498668,
+      "min_ms": 0.076374999480322,
+      "max_ms": 1.2942920002387837,
+      "share_of_mean_pct": 0.9783406674312154
+    },
+    "analysis": {
+      "count": 1100,
+      "mean_ms": 5.9528120662633395,
+      "median_ms": 4.606145503203152,
+      "p95_ms": 13.241256547917144,
+      "min_ms": 2.4217919999500737,
+      "max_ms": 57.89733300480293,
+      "share_of_mean_pct": 22.635673576693403
+    },
+    "normalization": {
+      "count": 1100,
+      "mean_ms": 17.99697281816572,
+      "median_ms": 14.87945850021788,
+      "p95_ms": 45.84003990130434,
+      "min_ms": 0.1425829977961257,
+      "max_ms": 127.88329199975124,
+      "share_of_mean_pct": 68.4338086850333
+    },
+    "stress_marking": {
+      "count": 1100,
+      "mean_ms": 1.1848922690246995,
+      "median_ms": 1.2120419996790588,
+      "p95_ms": 2.3166964492702387,
+      "min_ms": 0.0,
+      "max_ms": 9.305875006248243,
+      "share_of_mean_pct": 4.505573891235992
+    },
+    "phonemization": {
+      "count": 1100,
+      "mean_ms": 0.8641276445202741,
+      "median_ms": 0.7865835032134783,
+      "p95_ms": 2.0269878023100314,
+      "min_ms": 0.0,
+      "max_ms": 4.169125000771601,
+      "share_of_mean_pct": 3.2858607112446645
+    }
+  },
+  "norm_statuses": {
+    "success": 910
+  },
+  "stress_statuses": {
+    "success": 910
+  },
+  "g2p_statuses": {
+    "partial": 407,
+    "success": 503
+  },
+  "errors": 190,
+  "error_types": {
+    "NormalizationPipelineError": 189,
+    "NormalizationCompatibilityError (UNSUPPORTED_LANGUAGE)": 1
+  },
+  "peak_rss_main_mib": 345.734375,
+  "peak_rss_child_mib": 0.0,
+  "traces": [
+    {
+      "scenario": "literary_measure",
+      "input": "Вона купила 2 книжки і 5 кг яблук. Ціна замовлення — 145 грн.",
+      "normalized": "Вона купила два книжки і п’ять кілограмів яблук. Ціна замовлення — сто сорок п’ять гривень.",
+      "norm_status": "success",
+      "stressed": "Вона́ купи́ла два книжки і п’ять кілогра́мів я́блук. Ціна́ замо́влення — сто сорок п’ять гри́вень.",
+      "stress_status": "success",
+      "g2p_rendered": "won'ɑ kup'ɪɫɑ dvɑ knɪʒkɪ i pjɑtʲ kʲiɫoɦr'ɑmʲiw j'ɑbɫuk.ʦʲin'ɑ zɑm'owɫɛnʲnʲɑ — sto sorok pjɑtʲ ɦr'ɪvɛnʲ.",
+      "g2p_unit_types": {
+        "PHONEMES": 2
+      },
+      "g2p_unit_count": 2,
+      "g2p_status": "success",
+      "g2p_warnings": [],
+      "elapsed_ms": 50.257,
+      "stage_ms": {
+        "preprocessing": 0.177,
+        "analysis": 4.551,
+        "normalization": 42.843,
+        "stress_marking": 1.353,
+        "phonemization": 1.29
+      },
+      "error": null
+    },
+    {
+      "scenario": "protected_code",
+      "input": "На кабелі видно напис 42, а кількість становить 5 шт.",
+      "normalized": "На кабелі видно напис 42, а кількість становить п’ять шт.",
+      "norm_status": "success",
+      "stressed": "На ка́белі ви́дно на́пис 42, а кі́лькість стано́вить п’ять шт.",
+      "stress_status": "success",
+      "g2p_rendered": "nɑ k'ɑbɛlʲi v'ɪdno n'ɑpɪs 42, ɑ kʲ'ilʲkʲisʲtʲ stɑn'ovɪtʲ pjɑtʲ ʃt.",
+      "g2p_unit_types": {
+        "PHONEMES": 2,
+        "RAW_TEXT": 1
+      },
+      "g2p_unit_count": 3,
+      "g2p_status": "partial",
+      "g2p_warnings": [
+        "NO_PROCESS"
+      ],
+      "elapsed_ms": 16.039,
+      "stage_ms": {
+        "preprocessing": 0.161,
+        "analysis": 3.83,
+        "normalization": 9.499,
+        "stress_marking": 1.525,
+        "phonemization": 0.915
+      },
+      "error": null
+    }
+  ]
+}

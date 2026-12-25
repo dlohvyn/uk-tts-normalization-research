@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uk-rule-based-tn"
+version = "0.6.0"
+description = "Deterministic Ukrainian Standard Core text normalization"
+requires-python = ">=3.13"
+
+[tool.setuptools.packages.find]
+include = ["rule_based", "rule_based.*"]
+
+[tool.setuptools.package-data]
+"rule_based.resources" = ["*.json"]

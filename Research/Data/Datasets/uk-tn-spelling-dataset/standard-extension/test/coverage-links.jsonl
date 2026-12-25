@@ -1,0 +1,122 @@
+{"record_id":"tn-ext-test-draft-contrast-001","scenario_id":"EXT-ADDRESS-002","kind":"contrast","reason":"Цифри позначають реєстраційний код, а не поштовий індекс."}
+{"record_id":"tn-ext-test-draft-contrast-002","scenario_id":"EXT-ADDRESS-004","kind":"contrast","reason":"Число позначає кількість предметів без маркера квартири."}
+{"record_id":"tn-ext-test-draft-contrast-003","scenario_id":"EXT-CARDINAL-001","kind":"contrast","reason":"Кількість без постфіксної ознаки нижньої межі."}
+{"record_id":"tn-ext-test-draft-contrast-004","scenario_id":"EXT-CARDINAL-003","kind":"contrast","reason":"Є одне від’ємне значення без другої межі."}
+{"record_id":"tn-ext-test-draft-contrast-005","scenario_id":"EXT-CARDINAL-005","kind":"contrast","reason":"Контекст множення задає математичний вираз."}
+{"record_id":"tn-ext-test-draft-contrast-006","scenario_id":"EXT-DATE-001","kind":"contrast","reason":"Римська цифра нумерує секцію, а не календарний період."}
+{"record_id":"tn-ext-test-draft-contrast-007","scenario_id":"EXT-DATE-003","kind":"contrast","reason":"Та сама форма є умовним кодом, а не фінансовим роком."}
+{"record_id":"tn-ext-test-draft-contrast-008","scenario_id":"EXT-DECIMAL-001","kind":"contrast","reason":"Форма виступає добутком у математичній вправі."}
+{"record_id":"tn-ext-test-draft-contrast-009","scenario_id":"EXT-DECIMAL-004","kind":"contrast","reason":"Одиниця вимірювання визначає клас величини."}
+{"record_id":"tn-ext-test-draft-contrast-010","scenario_id":"EXT-DURATION-001","kind":"contrast","reason":"Час доби не задає тривалості."}
+{"record_id":"tn-ext-test-draft-contrast-011","scenario_id":"EXT-DURATION-002","kind":"contrast","reason":"Задано частоту сигналу, а не часову затримку."}
+{"record_id":"tn-ext-test-draft-contrast-012","scenario_id":"EXT-DURATION-003","kind":"contrast","reason":"Позиційна форма позначає час доби."}
+{"record_id":"tn-ext-test-draft-contrast-013","scenario_id":"EXT-ELECTRONIC-001","kind":"contrast","reason":"Нікнейм не має структури поштової скриньки."}
+{"record_id":"tn-ext-test-draft-contrast-014","scenario_id":"EXT-ELECTRONIC-004","kind":"contrast","reason":"Поштова адреса має домен і локальну частину."}
+{"record_id":"tn-ext-test-draft-contrast-015","scenario_id":"EXT-ELECTRONIC-005","kind":"contrast","reason":"Префікс версії та контекст визначають ідентифікатор."}
+{"record_id":"tn-ext-test-draft-contrast-016","scenario_id":"EXT-FRACTION-001","kind":"contrast","reason":"У вправі запис позначає операцію ділення."}
+{"record_id":"tn-ext-test-draft-contrast-017","scenario_id":"EXT-IDENTIFIER-003","kind":"contrast","reason":"Десяткове значення не є версією програми."}
+{"record_id":"tn-ext-test-draft-contrast-018","scenario_id":"EXT-IDENTIFIER-007","kind":"contrast","reason":"Число позначає кількість деталей."}
+{"record_id":"tn-ext-test-draft-contrast-019","scenario_id":"EXT-LETTERS-001","kind":"contrast","reason":"Грецька літера входить до математичного виразу."}
+{"record_id":"tn-ext-test-draft-contrast-020","scenario_id":"EXT-MATH-001","kind":"contrast","reason":"Знак між числами позначає розміри з одиницею."}
+{"record_id":"tn-ext-test-draft-contrast-021","scenario_id":"EXT-MATH-003","kind":"contrast","reason":"Показник степеня належить одиниці площі."}
+{"record_id":"tn-ext-test-draft-contrast-022","scenario_id":"EXT-MEASURE-005","kind":"contrast","reason":"У контексті добутку запис є множенням."}
+{"record_id":"tn-ext-test-draft-contrast-023","scenario_id":"EXT-MEASURE-006","kind":"contrast","reason":"Двокрапка розділяє години та хвилини часу доби."}
+{"record_id":"tn-ext-test-draft-contrast-024","scenario_id":"EXT-MONEY-003","kind":"contrast","reason":"Наближена кількість не містить валюти."}
+{"record_id":"tn-ext-test-draft-contrast-025","scenario_id":"EXT-TELEPHONE-005","kind":"contrast","reason":"Три цифри позначають кількість яблук."}
+{"record_id":"tn-ext-test-draft-contrast-026","scenario_id":"EXT-TELEPHONE-007","kind":"contrast","reason":"Цифри є кодом деталі без телефонного маркера."}
+{"record_id":"tn-ext-test-draft-contrast-027","scenario_id":"EXT-TIME-002","kind":"contrast","reason":"Позиційна форма позначає тривалість."}
+{"record_id":"tn-ext-test-draft-negative-001","scenario_id":"EXT-ADDRESS-002","kind":"negative","reason":"Індекс згадано без читабельного значення."}
+{"record_id":"tn-ext-test-draft-negative-002","scenario_id":"EXT-ADDRESS-004","kind":"negative","reason":"Номер квартири відсутній."}
+{"record_id":"tn-ext-test-draft-negative-003","scenario_id":"EXT-CARDINAL-002","kind":"negative","reason":"Кількість згадано без числового значення."}
+{"record_id":"tn-ext-test-draft-negative-004","scenario_id":"EXT-DATE-003","kind":"negative","reason":"Фінансовий період не зазначено."}
+{"record_id":"tn-ext-test-draft-negative-005","scenario_id":"EXT-DECIMAL-003","kind":"negative","reason":"Допуск згадано без значення."}
+{"record_id":"tn-ext-test-draft-negative-006","scenario_id":"EXT-DURATION-003","kind":"negative","reason":"Тривалість не визначено."}
+{"record_id":"tn-ext-test-draft-negative-007","scenario_id":"EXT-ELECTRONIC-001","kind":"negative","reason":"Поштової адреси у фрагменті немає."}
+{"record_id":"tn-ext-test-draft-negative-008","scenario_id":"EXT-ELECTRONIC-003","kind":"negative","reason":"Адресу згадано без URL."}
+{"record_id":"tn-ext-test-draft-negative-009","scenario_id":"EXT-ELECTRONIC-006","kind":"negative","reason":"Назву файлу втрачено."}
+{"record_id":"tn-ext-test-draft-negative-010","scenario_id":"EXT-IDENTIFIER-003","kind":"negative","reason":"Версію не вказано."}
+{"record_id":"tn-ext-test-draft-negative-011","scenario_id":"EXT-IDENTIFIER-007","kind":"negative","reason":"Код не присвоєно."}
+{"record_id":"tn-ext-test-draft-negative-012","scenario_id":"EXT-LETTERS-001","kind":"negative","reason":"Є згадка про літери без їхніх позначень."}
+{"record_id":"tn-ext-test-draft-negative-013","scenario_id":"EXT-MATH-005","kind":"negative","reason":"Є згадка про дужки без виразу."}
+{"record_id":"tn-ext-test-draft-negative-014","scenario_id":"EXT-MEASURE-006","kind":"negative","reason":"Співвідношення згадано без значення."}
+{"record_id":"tn-ext-test-draft-negative-015","scenario_id":"EXT-MONEY-004","kind":"negative","reason":"Ціну згадано без суми й валютних позначень."}
+{"record_id":"tn-ext-test-draft-negative-016","scenario_id":"EXT-TELEPHONE-007","kind":"negative","reason":"Внутрішній номер не записано."}
+{"record_id":"tn-ext-test-draft-negative-017","scenario_id":"EXT-TIME-001","kind":"negative","reason":"Час початку не вказано."}
+{"record_id":"tn-ext-test-draft-contrast-028","scenario_id":"EXT-ADDRESS-001","kind":"contrast","reason":"Є назва типу вулиці без номера будинку."}
+{"record_id":"tn-ext-test-draft-contrast-029","scenario_id":"EXT-ADDRESS-003","kind":"contrast","reason":"Літера позначає одиницю довжини."}
+{"record_id":"tn-ext-test-draft-contrast-030","scenario_id":"EXT-CARDINAL-002","kind":"contrast","reason":"Знак порівняння пов’язує змінну й число."}
+{"record_id":"tn-ext-test-draft-contrast-031","scenario_id":"EXT-DATE-002","kind":"contrast","reason":"Цифри є кодом звіту, а не номером календарного тижня."}
+{"record_id":"tn-ext-test-draft-contrast-032","scenario_id":"EXT-DECIMAL-002","kind":"contrast","reason":"Крапки розділяють компоненти версії."}
+{"record_id":"tn-ext-test-draft-contrast-033","scenario_id":"EXT-DECIMAL-003","kind":"contrast","reason":"Одиниця визначає вимірювану величину з допуском."}
+{"record_id":"tn-ext-test-draft-contrast-034","scenario_id":"EXT-DECIMAL-005","kind":"contrast","reason":"Спільна одиниця робить інтервал виміром."}
+{"record_id":"tn-ext-test-draft-contrast-035","scenario_id":"EXT-DURATION-004","kind":"contrast","reason":"Час початку позначає момент доби."}
+{"record_id":"tn-ext-test-draft-contrast-036","scenario_id":"EXT-ELECTRONIC-002","kind":"contrast","reason":"Запис має функцію версії програми."}
+{"record_id":"tn-ext-test-draft-contrast-037","scenario_id":"EXT-ELECTRONIC-003","kind":"contrast","reason":"Домен не містить запиту чи фрагмента URL."}
+{"record_id":"tn-ext-test-draft-contrast-038","scenario_id":"EXT-ELECTRONIC-006","kind":"contrast","reason":"Запис є URL, а не назвою файлу."}
+{"record_id":"tn-ext-test-draft-contrast-039","scenario_id":"EXT-FRACTION-002","kind":"contrast","reason":"Скісна риска позначає ділення у вправі."}
+{"record_id":"tn-ext-test-draft-contrast-040","scenario_id":"EXT-IDENTIFIER-001","kind":"contrast","reason":"Цифри мають поштову функцію."}
+{"record_id":"tn-ext-test-draft-contrast-041","scenario_id":"EXT-IDENTIFIER-002","kind":"contrast","reason":"Число з одиницею задає довжину, а не модель."}
+{"record_id":"tn-ext-test-draft-contrast-042","scenario_id":"EXT-IDENTIFIER-004","kind":"contrast","reason":"Версія програми не є позначенням стандарту."}
+{"record_id":"tn-ext-test-draft-contrast-043","scenario_id":"EXT-IDENTIFIER-005","kind":"contrast","reason":"Повний DOI URL належить до електронних адрес."}
+{"record_id":"tn-ext-test-draft-contrast-044","scenario_id":"EXT-IDENTIFIER-006","kind":"contrast","reason":"Літерна назва не має суфікса роз’єму."}
+{"record_id":"tn-ext-test-draft-contrast-045","scenario_id":"EXT-MATH-002","kind":"contrast","reason":"Знак межі належить до вимірюваної величини."}
+{"record_id":"tn-ext-test-draft-contrast-046","scenario_id":"EXT-MATH-004","kind":"contrast","reason":"Знак наведено самостійно, без підкореневого операнда."}
+{"record_id":"tn-ext-test-draft-contrast-047","scenario_id":"EXT-MATH-005","kind":"contrast","reason":"Спільна одиниця задає розміри."}
+{"record_id":"tn-ext-test-draft-contrast-048","scenario_id":"EXT-MATH-006","kind":"contrast","reason":"Контекст визначає роздільну здатність."}
+{"record_id":"tn-ext-test-draft-contrast-049","scenario_id":"EXT-MEASURE-001","kind":"contrast","reason":"Позначено десяткову одиницю, відмінну від KiB, MiB і GiB."}
+{"record_id":"tn-ext-test-draft-contrast-050","scenario_id":"EXT-MEASURE-004","kind":"contrast","reason":"Запис є добутком без одиниці розміру."}
+{"record_id":"tn-ext-test-draft-contrast-051","scenario_id":"EXT-MEASURE-007","kind":"contrast","reason":"Допуск задано для безрозмірного числа."}
+{"record_id":"tn-ext-test-draft-contrast-052","scenario_id":"EXT-MEASURE-008","kind":"contrast","reason":"Коефіцієнт не має одиниці вимірювання."}
+{"record_id":"tn-ext-test-draft-contrast-053","scenario_id":"EXT-MEASURE-009","kind":"contrast","reason":"У діапазоні немає температурної одиниці."}
+{"record_id":"tn-ext-test-draft-contrast-054","scenario_id":"EXT-MEASURE-010","kind":"contrast","reason":"Межі виражають тривалість."}
+{"record_id":"tn-ext-test-draft-contrast-055","scenario_id":"EXT-MEASURE-011","kind":"contrast","reason":"Чисельник є ціною за одиницю маси."}
+{"record_id":"tn-ext-test-draft-contrast-056","scenario_id":"EXT-MONEY-001","kind":"contrast","reason":"Валюта належить до базового набору."}
+{"record_id":"tn-ext-test-draft-contrast-057","scenario_id":"EXT-MONEY-002","kind":"contrast","reason":"Величина на одиницю відстані не є ціною."}
+{"record_id":"tn-ext-test-draft-contrast-058","scenario_id":"EXT-MONEY-004","kind":"contrast","reason":"Є одна сума без другої валютної межі."}
+{"record_id":"tn-ext-test-draft-contrast-059","scenario_id":"EXT-MONEY-005","kind":"contrast","reason":"Спільною є одиниця маси."}
+{"record_id":"tn-ext-test-draft-contrast-060","scenario_id":"EXT-TELEPHONE-003","kind":"contrast","reason":"Схожу форму вжито як код деталей, а не телефон."}
+{"record_id":"tn-ext-test-draft-contrast-061","scenario_id":"EXT-TIME-001","kind":"contrast","reason":"Задано тривалість без часового поясу."}
+{"record_id":"tn-ext-test-draft-negative-018","scenario_id":"EXT-ADDRESS-001","kind":"negative","reason":"Адреса вже записана словами."}
+{"record_id":"tn-ext-test-draft-negative-019","scenario_id":"EXT-CARDINAL-001","kind":"negative","reason":"Вікову межу записано словами."}
+{"record_id":"tn-ext-test-draft-negative-020","scenario_id":"EXT-DATE-001","kind":"negative","reason":"Період названо словами."}
+{"record_id":"tn-ext-test-draft-negative-021","scenario_id":"EXT-DECIMAL-001","kind":"negative","reason":"Формула у фрагменті відсутня."}
+{"record_id":"tn-ext-test-draft-negative-022","scenario_id":"EXT-DURATION-001","kind":"negative","reason":"Тривалість уже розгорнуто."}
+{"record_id":"tn-ext-test-draft-negative-023","scenario_id":"EXT-ELECTRONIC-002","kind":"negative","reason":"Назва сторінки не містить домену."}
+{"record_id":"tn-ext-test-draft-negative-024","scenario_id":"EXT-IDENTIFIER-004","kind":"negative","reason":"Позначення стандарту відсутнє."}
+{"record_id":"tn-ext-test-draft-negative-025","scenario_id":"EXT-MATH-006","kind":"negative","reason":"Послідовність дій описано без математичного виразу."}
+{"record_id":"tn-ext-test-draft-negative-026","scenario_id":"EXT-MEASURE-007","kind":"negative","reason":"Назву знака записано словами."}
+{"record_id":"tn-ext-test-draft-negative-027","scenario_id":"EXT-MONEY-002","kind":"negative","reason":"Ціну за одиницю описано словами."}
+{"record_id":"tn-ext-test-draft-negative-028","scenario_id":"EXT-ADDRESS-003","kind":"negative","reason":"Назву міста подано без скороченого маркера."}
+{"record_id":"tn-ext-test-draft-negative-029","scenario_id":"EXT-CARDINAL-003","kind":"negative","reason":"Обидві межі вже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-030","scenario_id":"EXT-CARDINAL-005","kind":"negative","reason":"Наукову форму записано словами без числової нотації."}
+{"record_id":"tn-ext-test-draft-negative-031","scenario_id":"EXT-DATE-002","kind":"negative","reason":"Номер тижня вже подано словами."}
+{"record_id":"tn-ext-test-draft-negative-032","scenario_id":"EXT-DECIMAL-002","kind":"negative","reason":"Мантису й показник уже вербалізовано."}
+{"record_id":"tn-ext-test-draft-negative-033","scenario_id":"EXT-DURATION-002","kind":"negative","reason":"Кількість і одиницю вже розгорнуто словами."}
+{"record_id":"tn-ext-test-draft-negative-034","scenario_id":"EXT-DURATION-004","kind":"negative","reason":"Обидві межі тривалості записано словами."}
+{"record_id":"tn-ext-test-draft-negative-035","scenario_id":"EXT-ELECTRONIC-004","kind":"negative","reason":"Нікнейм подано словами без електронного написання."}
+{"record_id":"tn-ext-test-draft-negative-036","scenario_id":"EXT-ELECTRONIC-005","kind":"negative","reason":"Компоненти мережевої адреси вже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-037","scenario_id":"EXT-FRACTION-001","kind":"negative","reason":"Дробові межі вже вербалізовано."}
+{"record_id":"tn-ext-test-draft-negative-038","scenario_id":"EXT-FRACTION-002","kind":"negative","reason":"Дріб подано словами."}
+{"record_id":"tn-ext-test-draft-negative-039","scenario_id":"EXT-IDENTIFIER-001","kind":"negative","reason":"Код уже вербалізовано."}
+{"record_id":"tn-ext-test-draft-negative-040","scenario_id":"EXT-IDENTIFIER-002","kind":"negative","reason":"Цифрового позначення моделі немає."}
+{"record_id":"tn-ext-test-draft-negative-041","scenario_id":"EXT-IDENTIFIER-006","kind":"negative","reason":"Літерного позначення роз’єму немає."}
+{"record_id":"tn-ext-test-draft-negative-042","scenario_id":"EXT-MATH-002","kind":"negative","reason":"Порівняння вже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-043","scenario_id":"EXT-MATH-004","kind":"negative","reason":"Корінь уже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-044","scenario_id":"EXT-MEASURE-009","kind":"negative","reason":"Температурний діапазон вербалізовано."}
+{"record_id":"tn-ext-test-draft-negative-045","scenario_id":"EXT-MEASURE-011","kind":"negative","reason":"Складену одиницю та кількість записано словами."}
+{"record_id":"tn-ext-test-draft-negative-046","scenario_id":"EXT-MONEY-005","kind":"negative","reason":"Суму зі знаком уже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-047","scenario_id":"EXT-TIME-002","kind":"negative","reason":"Час із часткою секунди вже вербалізовано."}
+{"record_id":"tn-ext-test-draft-negative-048","scenario_id":"EXT-DECIMAL-004","kind":"negative","reason":"Межу десяткового значення записано словами."}
+{"record_id":"tn-ext-test-draft-negative-049","scenario_id":"EXT-DECIMAL-005","kind":"negative","reason":"Знаки й межі діапазону вже вербалізовано."}
+{"record_id":"tn-ext-test-draft-negative-050","scenario_id":"EXT-IDENTIFIER-005","kind":"negative","reason":"Цифрового книжкового ідентифікатора у фрагменті немає."}
+{"record_id":"tn-ext-test-draft-negative-051","scenario_id":"EXT-MATH-001","kind":"negative","reason":"Арифметичні дії та числа вже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-052","scenario_id":"EXT-MATH-003","kind":"negative","reason":"Степінь і змінну подано словами."}
+{"record_id":"tn-ext-test-draft-negative-053","scenario_id":"EXT-MEASURE-001","kind":"negative","reason":"Двійкову одиницю й кількість уже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-054","scenario_id":"EXT-MEASURE-004","kind":"negative","reason":"Розміри та одиницю вже вербалізовано."}
+{"record_id":"tn-ext-test-draft-negative-055","scenario_id":"EXT-MEASURE-005","kind":"negative","reason":"Компоненти роздільної здатності вже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-056","scenario_id":"EXT-MEASURE-008","kind":"negative","reason":"Межу й одиницю вже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-057","scenario_id":"EXT-MEASURE-010","kind":"negative","reason":"Обидві межі й одиниці вже вербалізовано."}
+{"record_id":"tn-ext-test-draft-negative-058","scenario_id":"EXT-MONEY-001","kind":"negative","reason":"Суму та валюту вже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-059","scenario_id":"EXT-MONEY-003","kind":"negative","reason":"Наближену суму вже вербалізовано."}
+{"record_id":"tn-ext-test-draft-negative-060","scenario_id":"EXT-TELEPHONE-003","kind":"negative","reason":"Групи телефонного номера вже записано словами."}
+{"record_id":"tn-ext-test-draft-negative-061","scenario_id":"EXT-TELEPHONE-005","kind":"negative","reason":"Короткий номер уже вербалізовано."}

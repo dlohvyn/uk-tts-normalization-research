@@ -1,0 +1,146 @@
+{
+  "chain_id": "nemo_h2e_lil_ukr",
+  "label": "Stanza → NeMo-UK (h2e) → LilStressor v17 → UkrPhonemizer",
+  "has_child_worker": true,
+  "records_per_pass": 1100,
+  "warmup_records": 22,
+  "measured_passes": 1,
+  "total_observations": 1100,
+  "total_input_chars": 101014,
+  "avg_chars_per_record": 91.83090909090909,
+  "construct_ms": 67.423,
+  "cold_first_call_ms": 5096.164,
+  "cold_total_startup_ms": 5163.587,
+  "cold_stage_ms": {
+    "preprocessing": 0.167,
+    "analysis": 1964.815,
+    "normalization": 2522.512,
+    "stress_marking": 607.551,
+    "phonemization": 1.018
+  },
+  "warm_wall_seconds": 49.188,
+  "warm_throughput_rec_per_s": 22.36312765885144,
+  "warm_throughput_char_per_s": 2053.626343028381,
+  "warm_total_latency": {
+    "count": 1100,
+    "mean_ms": 44.70996892538096,
+    "median_ms": 27.125520497065736,
+    "p95_ms": 132.2739857008853,
+    "min_ms": 3.8544159979210235,
+    "max_ms": 1356.102458004898
+  },
+  "warm_stages": {
+    "preprocessing": {
+      "count": 1100,
+      "mean_ms": 0.26450284449145495,
+      "median_ms": 0.198042002011789,
+      "p95_ms": 0.6416711501515238,
+      "min_ms": 0.07808400550857186,
+      "max_ms": 2.284249996591825,
+      "share_of_mean_pct": 0.5915970215342778
+    },
+    "analysis": {
+      "count": 1100,
+      "mean_ms": 6.18383598001277,
+      "median_ms": 4.778458001965191,
+      "p95_ms": 14.001417000326908,
+      "min_ms": 2.5427500004298054,
+      "max_ms": 99.27400000015041,
+      "share_of_mean_pct": 13.83100039799475
+    },
+    "normalization": {
+      "count": 1100,
+      "mean_ms": 19.184037224523227,
+      "median_ms": 5.052000000432599,
+      "p95_ms": 66.0985958562377,
+      "min_ms": 0.13258300168672577,
+      "max_ms": 1344.1609169967705,
+      "share_of_mean_pct": 42.90774000881228
+    },
+    "stress_marking": {
+      "count": 1100,
+      "mean_ms": 17.889892397189133,
+      "median_ms": 14.223978996596998,
+      "p95_ms": 39.31074614702081,
+      "min_ms": 0.0,
+      "max_ms": 84.20604200364323,
+      "share_of_mean_pct": 40.01320695848973
+    },
+    "phonemization": {
+      "count": 1100,
+      "mean_ms": 1.12572697176471,
+      "median_ms": 0.9130204998655245,
+      "p95_ms": 2.305796153814298,
+      "min_ms": 0.0,
+      "max_ms": 5.5191249994095415,
+      "share_of_mean_pct": 2.517843332979051
+    }
+  },
+  "norm_statuses": {
+    "success": 1024,
+    "partial": 75
+  },
+  "stress_statuses": {
+    "success": 1099
+  },
+  "g2p_statuses": {
+    "partial": 407,
+    "success": 692
+  },
+  "errors": 1,
+  "error_types": {
+    "NormalizationCompatibilityError (UNSUPPORTED_LANGUAGE)": 1
+  },
+  "peak_rss_main_mib": 466.4375,
+  "peak_rss_child_mib": 1436.15625,
+  "traces": [
+    {
+      "scenario": "literary_measure",
+      "input": "Вона купила 2 книжки і 5 кг яблук. Ціна замовлення — 145 грн.",
+      "normalized": "Вона купила дві книжки і п’ять кілограмів яблук. Ціна замовлення — сто сорок п’ять гривень.",
+      "norm_status": "success",
+      "stressed": "Вона́ купи́ла дві кни́жки і п’ять кілогра́мів я́блук. Ціна́ замо́влення — сто со́рок п’ять гри́вень.",
+      "stress_status": "success",
+      "g2p_rendered": "won'ɑ kup'ɪɫɑ dvʲi kn'ɪʒkɪ i pjɑtʲ kʲiɫoɦr'ɑmʲiw j'ɑbɫuk.ʦʲin'ɑ zɑm'owɫɛnʲnʲɑ — sto s'orok pjɑtʲ ɦr'ɪvɛnʲ.",
+      "g2p_unit_types": {
+        "PHONEMES": 2
+      },
+      "g2p_unit_count": 2,
+      "g2p_status": "success",
+      "g2p_warnings": [
+        "STALE_LANGUAGE_SPANS_OMITTED"
+      ],
+      "elapsed_ms": 72.668,
+      "stage_ms": {
+        "preprocessing": 0.206,
+        "analysis": 4.73,
+        "normalization": 50.447,
+        "stress_marking": 16.15,
+        "phonemization": 1.072
+      },
+      "error": null
+    },
+    {
+      "scenario": "protected_code",
+      "input": "На кабелі видно напис 42, а кількість становить 5 шт.",
+      "normalized": null,
+      "norm_status": "rejected",
+      "stressed": null,
+      "stress_status": null,
+      "g2p_rendered": null,
+      "g2p_unit_types": {},
+      "g2p_unit_count": 0,
+      "g2p_status": null,
+      "g2p_warnings": [],
+      "elapsed_ms": 4.457,
+      "stage_ms": {
+        "preprocessing": 0.158,
+        "analysis": 4.0,
+        "normalization": 0.155,
+        "stress_marking": 0.0,
+        "phonemization": 0.0
+      },
+      "error": "NormalizationCompatibilityError (REQUIRED_ANNOTATIONS_UNSUPPORTED): Engine cannot honor and return required annotations. Annotations: legacy-1."
+    }
+  ]
+}

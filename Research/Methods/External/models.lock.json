@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "model_artifact_checkout": "Git LFS pointers; weights are fetched on demand",
+  "models": [
+    {
+      "id": "skypro1111/lilnormalizer-uk",
+      "priority": "review",
+      "revision": "fa5345a614b4890d93d2b7f4baccee70e0c00fa0",
+      "repository_url": "https://huggingface.co/skypro1111/lilnormalizer-uk",
+      "local_repository": "lilnormalizer-uk-model",
+      "license": "apache-2.0",
+      "base_model": null,
+      "code_repository": {
+        "url": "https://github.com/skypro1111/lilnormalizer-uk",
+        "revision": "f3a087391779db9773f5b2e8683123e28dd6ab01",
+        "local_repository": "lilnormalizer-uk"
+      },
+      "lfs_artifacts": [
+        {
+          "path": "onnx/decoder_step.onnx",
+          "size_bytes": 23629836,
+          "sha256": "5c4f856b6ab6d6bb4f9ee4df46366349b077bbdbc254fb11fd18a910dd7658ea"
+        },
+        {
+          "path": "onnx/encoder.onnx",
+          "size_bytes": 20752445,
+          "sha256": "ce64438b278cc0bb745a3e7294ddb5daf6236dbc891527edfc6a0e325e173225"
+        },
+        {
+          "path": "onnx/spans.onnx",
+          "size_bytes": 7764393,
+          "sha256": "447a027a4ffcc0cc4ba1e1eb218550be28d2ebab964037d6a6fba1082d6f31d3"
+        },
+        {
+          "path": "pretrain/encoder_xlmr_distill.pt",
+          "size_bytes": 20366506,
+          "sha256": "f88ec0f15df176e3c3e9fd32d79c6d8c578418f76d9f0aa88532fda8d66259dc"
+        },
+        {
+          "path": "pytorch/best.pt",
+          "size_bytes": 50850197,
+          "sha256": "bedd32a9828d73e205fab503e6b2dd155d8f2a1498173d90aca7b537fc57b3ff"
+        }
+      ]
+    },
+    {
+      "id": "skypro1111/gemma-3-270m-uk-verbalizer",
+      "priority": "review",
+      "revision": "6771e190c394f4d83080650a1c4497be53264b97",
+      "repository_url": "https://huggingface.co/skypro1111/gemma-3-270m-uk-verbalizer",
+      "local_repository": "gemma-3-270m-uk-verbalizer",
+      "license": "gemma",
+      "base_model": "google/gemma-3-270m-it",
+      "code_repository": {
+        "url": "https://huggingface.co/skypro1111/gemma-3-270m-uk-verbalizer",
+        "revision": "6771e190c394f4d83080650a1c4497be53264b97",
+        "local_repository": "gemma-3-270m-uk-verbalizer",
+        "notes": "Code files in the Hugging Face repository"
+      },
+      "lfs_artifacts": [
+        {
+          "path": "gguf/model-f16.gguf",
+          "size_bytes": 251171680,
+          "sha256": "069adb9b5c04ffdd8ace64b810f68e5a05b1ec1e165933a2b240d5eef4c4f370"
+        },
+        {
+          "path": "model.safetensors",
+          "size_bytes": 250151896,
+          "sha256": "cd232f8cbd29f63dfe2807999e35eafebbe1a98d9760fb77b3e02e0e0c2fdb0f"
+        },
+        {
+          "path": "onnx/model.onnx",
+          "size_bytes": 600127176,
+          "sha256": "59e06333358f8d7d30f4ac149541e4e52c4de6ff04ff1ad07642d9af01fddc26"
+        },
+        {
+          "path": "tokenizer.model",
+          "size_bytes": 725383,
+          "sha256": "cb21cc434439bff2d87bd521490a873a8c51e7c00606a415f1f90c6f3618e54b"
+        }
+      ]
+    },
+    {
+      "id": "skypro1111/m2m100-ukr-verbalization",
+      "priority": "reserve",
+      "revision": "bcb6171313082633a73e344d6616bc482f945030",
+      "repository_url": "https://huggingface.co/skypro1111/m2m100-ukr-verbalization",
+      "local_repository": "m2m100-ukr-verbalization",
+      "license": "mit",
+      "base_model": [
+        "facebook/m2m100_418M"
+      ],
+      "code_repository": {
+        "url": "https://huggingface.co/skypro1111/m2m100-ukr-verbalization",
+        "revision": "bcb6171313082633a73e344d6616bc482f945030",
+        "local_repository": "m2m100-ukr-verbalization",
+        "notes": "Training and inference examples in the model card"
+      },
+      "lfs_artifacts": [
+        {
+          "path": "model.safetensors",
+          "size_bytes": 1935681888,
+          "sha256": "921b6fc136f9485f69d71eabb7a18c94474ff925a4a04d1b3b7d186c202eccf6"
+        },
+        {
+          "path": "sentencepiece.bpe.model",
+          "size_bytes": 2423393,
+          "sha256": "d8f7c76ed2a5e0822be39f0a4f95a55eb19c78f4593ce609e2edbc2aea4d380a"
+        }
+      ]
+    },
+    {
+      "id": "skypro1111/lilstressor-uk",
+      "priority": "review",
+      "revision": "9c73870bb46ca8ffc541f27892873f920bb24303",
+      "repository_url": "https://huggingface.co/skypro1111/lilstressor-uk",
+      "local_repository": "lilstressor-uk-model",
+      "license": "apache-2.0",
+      "base_model": null,
+      "code_repository": {
+        "url": "https://github.com/skypro1111/lilstressor-uk",
+        "revision": "3d3952895904e94f25920503de5b51da6c515a95",
+        "local_repository": "lilstressor-uk"
+      },
+      "lfs_artifacts": [
+        {
+          "path": "model.onnx",
+          "size_bytes": 90926549,
+          "sha256": "7dc60839f67c7eb583308b5f3f0ae0d00f730a4925e2b3541a1cd78021944ce5"
+        },
+        {
+          "path": "stressor_v17_best.pt",
+          "size_bytes": 90503686,
+          "sha256": "2e2e8715559349c893239106a013aae5f073d25d1f131ed6a557214184522176"
+        }
+      ]
+    }
+  ]
+}

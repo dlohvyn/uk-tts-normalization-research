@@ -1,0 +1,14 @@
+numpy==2.4.6
+torch==2.15.0
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+safetensors==0.8.0
+sentencepiece==0.2.3
+protobuf==7.37.0
+spacy==3.8.21
+pymorphy3==2.0.6
+pymorphy3-dicts-uk==2.4.1.1.1663094765
+scikit-learn==1.9.1
+scipy==1.17.1
+uk-core-news-sm @ https://github.com/explosion/spacy-models/releases/download/uk_core_news_sm-3.8.0/uk_core_news_sm-3.8.0-py3-none-any.whl

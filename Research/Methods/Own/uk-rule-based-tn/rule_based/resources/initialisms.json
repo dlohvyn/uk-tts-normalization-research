@@ -1,0 +1,312 @@
+[
+  {
+    "id": "ЗСУ",
+    "aliases": [
+      "ЗСУ"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "uk",
+    "expansion": "Збройні Сили України",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "НБУ",
+    "aliases": [
+      "НБУ"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "МВФ",
+    "aliases": [
+      "МВФ"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ООН",
+    "aliases": [
+      "ООН"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ЗВО",
+    "aliases": [
+      "ЗВО"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ДНК",
+    "aliases": [
+      "ДНК"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ДА",
+    "aliases": [
+      "ДА"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "МВСУ",
+    "aliases": [
+      "МВСУ"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ІФ",
+    "aliases": [
+      "ІФ"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "НАНУ",
+    "aliases": [
+      "НАНУ"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ВІЛ",
+    "aliases": [
+      "ВІЛ"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "НАТО",
+    "aliases": [
+      "НАТО"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ЮНЕСКО",
+    "aliases": [
+      "ЮНЕСКО"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "МАГАТЕ",
+    "aliases": [
+      "МАГАТЕ"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ЦУМ",
+    "aliases": [
+      "ЦУМ"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ЦУМі",
+    "aliases": [
+      "ЦУМі"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ЦУМу",
+    "aliases": [
+      "ЦУМу"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ТЮГом",
+    "aliases": [
+      "ТЮГом"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "СНІД",
+    "aliases": [
+      "СНІД"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "КУпАП",
+    "aliases": [
+      "КУпАП"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "КрАЗ",
+    "aliases": [
+      "КрАЗ"
+    ],
+    "mode": "READ_AS_WORD",
+    "language": "uk",
+    "output": "Краз",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "USB",
+    "aliases": [
+      "USB"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "HDMI",
+    "aliases": [
+      "HDMI"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "PIN",
+    "aliases": [
+      "PIN"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "IT",
+    "aliases": [
+      "IT"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "USD",
+    "aliases": [
+      "USD"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "UAH",
+    "aliases": [
+      "UAH"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "EUR",
+    "aliases": [
+      "EUR"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "GBP",
+    "aliases": [
+      "GBP"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "PLN",
+    "aliases": [
+      "PLN"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "JPY",
+    "aliases": [
+      "JPY"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "KWD",
+    "aliases": [
+      "KWD"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "HM",
+    "aliases": [
+      "H&M"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "output": "ейч енд ем",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  },
+  {
+    "id": "ATT",
+    "aliases": [
+      "AT&T"
+    ],
+    "mode": "SPELL_LETTERS",
+    "language": "en",
+    "output": "ей ті енд ті",
+    "source": "LETTERS.md / working examples; additional entries provisional"
+  }
+]

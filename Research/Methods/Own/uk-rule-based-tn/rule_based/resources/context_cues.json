@@ -1,0 +1,13 @@
+[
+ {"id":"digit_instruction","class":"DIGIT","side":"left","phrases":["назвіть цифру","прочитайте цифри","запам’ятайте послідовність","запам'ятайте послідовність","послідовність цифр"]},
+ {"id":"identifier_label","class":"IDENTIFIER","side":"left","phrases":["pin-код","пін-код","номер замовлення","поштовий індекс","код"]},
+ {"id":"telephone_label","class":"TELEPHONE","side":"left","phrases":["телефон","номер телефону"]},
+ {"id":"quantity_label","class":"CARDINAL","side":"left","phrases":["кількість","придбали","купили","надійшло"]},
+ {"id":"quantity_noun","class":"CARDINAL","side":"right","phrases":["книг","книги","примірники","примірників","учасників","заявок","заявка","предметів"]},
+ {"id":"numeric_value","class":"NUMERIC","side":"left","phrases":["значення параметра","значення","десяткове число","число"]},
+ {"id":"calendar_label","class":"DATE","side":"left","phrases":["дата","зустріч відбудеться","народився","народилася"]},
+ {"id":"fraction_label","class":"FRACTION","side":"left","phrases":["дріб","частка","використали"]},
+ {"id":"fraction_noun","class":"FRACTION","side":"right","phrases":["матеріалу","частини"]},
+ {"id":"clock_label","class":"TIME","side":"left","phrases":["о","об","час початку","час зустрічі"]},
+ {"id":"duration_label","class":"DURATION","side":"left","phrases":["тривалість","тривало","минуло","elapsed","duration"]}
+]

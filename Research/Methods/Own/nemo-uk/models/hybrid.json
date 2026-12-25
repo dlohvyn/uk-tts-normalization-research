@@ -1,0 +1,12 @@
+{
+  "model": "ukr-models/xlm-roberta-base-uk",
+  "revision": "e68ebff4c43f1a9db1027f728508a984b34dd224",
+  "files": {
+    "config.json": "1ae877cb8148f6bd78ef6c2e0b04659828bf62c6f66216674c84ef985200f96a",
+    "model.safetensors": "51e11e3b99efc918d9fd0bcccb57433ebfb33a5984ac79ed10d171a11acbd70a",
+    "sentencepiece.bpe.model": "e60d59d103a3650d675c36c75b3a9c4b47e2c494eeea699f21ccd6e055f78feb",
+    "special_tokens_map.json": "58dc0a3d15e3bad4861bcf2dee770ea327344d185182d4c5d2bf253285e53a83",
+    "tokenizer_config.json": "1aa197fc720fad4546cd0863f229908184a65442474fc316704e9eebce309cc6"
+  },
+  "head": "f7ad66c74258882768d6cef99176d380dbc515c623c0c973c3067add6b90dd2c"
+}

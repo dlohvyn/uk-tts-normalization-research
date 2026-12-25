@@ -1,0 +1,8 @@
+name: nemo-uk-tn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pynini=2.1.6.post1
+  - pip
+  - pytest

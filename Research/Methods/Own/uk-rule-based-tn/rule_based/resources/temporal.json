@@ -1,0 +1,8 @@
+{
+ "units": {"year":["р.","yr","yrs","year","years"],"month":["міс.","mth","mths","month","months"],"week":["тиж.","wk","wks","week","weeks"],"day":["дн.","d","day","days"],"hour":["год","год.","h","hr","hrs","hour","hours"],"minute":["хв","хв.","min","mins","minute","minutes"],"second":["с","s","sec","secs","second","seconds"],"millisecond":["мс","ms","millisecond","milliseconds"]},
+ "periods":{"AM":["am","a.m.","дп"],"PM":["pm","p.m.","пп"],"MORNING":["ранку","in the morning"],"AFTERNOON":["дня","in the afternoon"],"EVENING":["вечора","in the evening"],"NIGHT":["ночі","at night"]},
+ "clock_left":["о","об","зараз","час","початок","зустріч","починається","початок о","time","at"],
+ "duration_left":["тривалість","тривало","минуло","протягом","упродовж","elapsed","duration","за"],
+ "hm_left":["тривалість год:хв","тривалість (год:хв)","hm","hours:minutes","год:хв"],
+ "ms_left":["тривалість хв:с","тривалість (хв:с)","ms","minutes:seconds","хв:с"]
+}

@@ -1,0 +1,142 @@
+{
+  "учасник": {
+    "gender": "m",
+    "animate": true,
+    "singular": {
+      "nominative": "учасник",
+      "genitive": "учасника",
+      "dative": "учасникові",
+      "accusative": "учасника",
+      "instrumental": "учасником",
+      "locative": "учасникові"
+    },
+    "plural": {
+      "nominative": "учасники",
+      "genitive": "учасників",
+      "dative": "учасникам",
+      "accusative": "учасників",
+      "instrumental": "учасниками",
+      "locative": "учасниках"
+    }
+  },
+  "студент": {
+    "gender": "m",
+    "animate": true,
+    "singular": {
+      "nominative": "студент",
+      "genitive": "студента",
+      "dative": "студентові",
+      "accusative": "студента",
+      "instrumental": "студентом",
+      "locative": "студентові"
+    },
+    "plural": {
+      "nominative": "студенти",
+      "genitive": "студентів",
+      "dative": "студентам",
+      "accusative": "студентів",
+      "instrumental": "студентами",
+      "locative": "студентах"
+    }
+  },
+  "заявка": {
+    "gender": "f",
+    "animate": false,
+    "singular": {
+      "nominative": "заявка",
+      "genitive": "заявки",
+      "dative": "заявці",
+      "accusative": "заявку",
+      "instrumental": "заявкою",
+      "locative": "заявці"
+    },
+    "plural": {
+      "nominative": "заявки",
+      "genitive": "заявок",
+      "dative": "заявкам",
+      "accusative": "заявки",
+      "instrumental": "заявками",
+      "locative": "заявках"
+    }
+  },
+  "книга": {
+    "gender": "f",
+    "animate": false,
+    "singular": {
+      "nominative": "книга",
+      "genitive": "книги",
+      "dative": "книзі",
+      "accusative": "книгу",
+      "instrumental": "книгою",
+      "locative": "книзі"
+    },
+    "plural": {
+      "nominative": "книги",
+      "genitive": "книг",
+      "dative": "книгам",
+      "accusative": "книги",
+      "instrumental": "книгами",
+      "locative": "книгах"
+    }
+  },
+  "вікно": {
+    "gender": "n",
+    "animate": false,
+    "singular": {
+      "nominative": "вікно",
+      "genitive": "вікна",
+      "dative": "вікну",
+      "accusative": "вікно",
+      "instrumental": "вікном",
+      "locative": "вікні"
+    },
+    "plural": {
+      "nominative": "вікна",
+      "genitive": "вікон",
+      "dative": "вікнам",
+      "accusative": "вікна",
+      "instrumental": "вікнами",
+      "locative": "вікнах"
+    }
+  },
+  "стіл": {
+    "gender": "m",
+    "animate": false,
+    "singular": {
+      "nominative": "стіл",
+      "genitive": "стола",
+      "dative": "столу",
+      "accusative": "стіл",
+      "instrumental": "столом",
+      "locative": "столі"
+    },
+    "plural": {
+      "nominative": "столи",
+      "genitive": "столів",
+      "dative": "столам",
+      "accusative": "столи",
+      "instrumental": "столами",
+      "locative": "столах"
+    }
+  },
+  "сторінка": {
+    "gender": "f",
+    "animate": false,
+    "singular": {
+      "nominative": "сторінка",
+      "genitive": "сторінки",
+      "dative": "сторінці",
+      "accusative": "сторінку",
+      "instrumental": "сторінкою",
+      "locative": "сторінці"
+    },
+    "plural": {
+      "nominative": "сторінки",
+      "genitive": "сторінок",
+      "dative": "сторінкам",
+      "accusative": "сторінки",
+      "instrumental": "сторінками",
+      "locative": "сторінках"
+    }
+  }
+}

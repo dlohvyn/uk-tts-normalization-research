@@ -1,0 +1,198 @@
+{
+  "stress_benchmark": {
+    "dataset": "UNLP 2025 Ukrainian Lexical Stress Benchmark",
+    "rows": 1026,
+    "heteronyms_list_count": 492,
+    "ukrainian_word_stress": {
+      "engine": "ukrainian_word_stress",
+      "sentences_total": 1026,
+      "sentences_evaluated": 1026,
+      "sentences_mismatched": 0,
+      "errors": 0,
+      "sentence_accuracy": 0.15984405458089668,
+      "word_accuracy": 0.7715494447382337,
+      "words_ok": 7295,
+      "words_total": 9455,
+      "unambiguous_accuracy": 0.9766921499160918,
+      "unambiguous_ok": 5238,
+      "unambiguous_total": 5363,
+      "heteronym_accuracy": 0.04907306434023991,
+      "heteronyms_ok": 45,
+      "heteronyms_total": 917,
+      "heteronym_macro_f1": 0.020244700526390668,
+      "latency": {
+        "count": 1026,
+        "mean_ms": 0.5996835437802653,
+        "median_ms": 0.5249165042187087,
+        "p95_ms": 0.832572750368854,
+        "min_ms": 0.021583997295238078,
+        "max_ms": 41.32487499737181
+      },
+      "peak_rss_mib": 56.71875
+    },
+    "lilstressor_uk_v17": {
+      "engine": "lilstressor_uk_v17",
+      "sentences_total": 1026,
+      "sentences_evaluated": 1026,
+      "sentences_mismatched": 0,
+      "errors": 0,
+      "sentence_accuracy": 0.6734892787524367,
+      "word_accuracy": 0.9418297197250132,
+      "words_ok": 8905,
+      "words_total": 9455,
+      "unambiguous_accuracy": 0.9850829759462987,
+      "unambiguous_ok": 5283,
+      "unambiguous_total": 5363,
+      "heteronym_accuracy": 0.925845147219193,
+      "heteronyms_ok": 849,
+      "heteronyms_total": 917,
+      "heteronym_macro_f1": 0.8830299306596112,
+      "latency": {
+        "count": 1026,
+        "mean_ms": 16.417301605337233,
+        "median_ms": 11.60064600117039,
+        "p95_ms": 40.77334400062682,
+        "min_ms": 0.040083999920170754,
+        "max_ms": 323.7572080033715
+      },
+      "peak_rss_mib_combined_proc": 224.28125
+    }
+  },
+  "pipeline_integration": [
+    {
+      "scenario": "literary_measure",
+      "pipeline": "stanza -> rule_based -> ukrainian_word_stress -> ukrainian_phonemizer",
+      "input": "Вона купила 2 книжки і 5 кг яблук. Ціна замовлення — 145 грн.",
+      "normalized": "Вона купила 2 книжки і п’ять кілограмів яблук. Ціна замовлення — сто сорок п’ять гривень.",
+      "norm_status": "partial",
+      "norm_warnings": [],
+      "stressed": "Вона́ купи́ла 2 книжки і п’ять кілогра́мів я́блук. Ціна́ замо́влення — сто сорок п’ять гри́вень.",
+      "stress_status": "success",
+      "phonemized": "Вона́ купи́ла 2 книжки і п’ять кілогра́мів я́блук. Ціна́ замо́влення — сто сорок п’ять гри́вень.",
+      "g2p_status": "partial",
+      "g2p_warnings": [
+        "UNNORMALIZED_TEXT"
+      ],
+      "elapsed_ms": 2827.713082995615,
+      "error": null
+    },
+    {
+      "scenario": "protected_code",
+      "pipeline": "stanza -> rule_based -> ukrainian_word_stress -> ukrainian_phonemizer",
+      "input": "На кабелі видно напис 42, а кількість становить 5 шт.",
+      "normalized": "На кабелі видно напис 42, а кількість становить п’ять шт.",
+      "norm_status": "success",
+      "norm_warnings": [],
+      "stressed": "На ка́белі ви́дно на́пис 42, а кі́лькість стано́вить п’ять шт.",
+      "stress_status": "success",
+      "phonemized": "На ка́белі ви́дно на́пис 42, а кі́лькість стано́вить п’ять шт.",
+      "g2p_status": "partial",
+      "g2p_warnings": [
+        "NO_PROCESS"
+      ],
+      "elapsed_ms": 8.970041999418754,
+      "error": null
+    },
+    {
+      "scenario": "literary_measure",
+      "pipeline": "stanza -> nemo_uk -> lilstressor_uk -> ukrainian_phonemizer",
+      "input": "Вона купила 2 книжки і 5 кг яблук. Ціна замовлення — 145 грн.",
+      "normalized": "Вона купила дві книжки і п’ять кілограмів яблук. Ціна замовлення — сто сорок п’ять гривень.",
+      "norm_status": "success",
+      "norm_warnings": [],
+      "stressed": "Вона́ купи́ла дві кни́жки і п’ять кілогра́мів я́блук. Ціна́ замо́влення — сто со́рок п’ять гри́вень.",
+      "stress_status": "success",
+      "phonemized": "Вона́ купи́ла дві кни́жки і п’ять кілогра́мів я́блук. Ціна́ замо́влення — сто со́рок п’ять гри́вень.",
+      "g2p_status": "success",
+      "g2p_warnings": [
+        "STALE_LANGUAGE_SPANS_OMITTED"
+      ],
+      "elapsed_ms": 19285.011416999623,
+      "error": null
+    },
+    {
+      "scenario": "protected_code",
+      "pipeline": "stanza -> nemo_uk -> lilstressor_uk -> ukrainian_phonemizer",
+      "input": "На кабелі видно напис 42, а кількість становить 5 шт.",
+      "normalized": null,
+      "norm_status": "rejected",
+      "norm_warnings": [],
+      "stressed": null,
+      "stress_status": null,
+      "phonemized": null,
+      "g2p_status": null,
+      "g2p_warnings": [],
+      "elapsed_ms": 5.7065410001087,
+      "error": "NormalizationCompatibilityError (REQUIRED_ANNOTATIONS_UNSUPPORTED): Engine cannot honor and return required annotations. Annotations: legacy-1."
+    },
+    {
+      "scenario": "literary_measure",
+      "pipeline": "stanza -> lilnormalizer_uk -> lilstressor_uk -> phonemizer_espeak_uk",
+      "input": "Вона купила 2 книжки і 5 кг яблук. Ціна замовлення — 145 грн.",
+      "normalized": "Вона купила дві книжки і п'ять кілограмів яблук. Ціна замовлення — сто сорок п'ять гривень.",
+      "norm_status": "success",
+      "norm_warnings": [],
+      "stressed": "Вона́ купи́ла дві кни́жки і п'ять кілогра́мів я́блук. Ціна́ замо́влення — сто со́рок п'ять гри́вень.",
+      "stress_status": "success",
+      "phonemized": "Вона́ купи́ла дві кни́жки і п'ять кілогра́мів я́блук. Ціна́ замо́влення — сто со́рок п'ять гри́вень.",
+      "g2p_status": "partial",
+      "g2p_warnings": [
+        "EXPLICIT_STRESS_UNSUPPORTED",
+        "EXPLICIT_STRESS_UNVERIFIABLE"
+      ],
+      "elapsed_ms": 2115.3275830001803,
+      "error": null
+    },
+    {
+      "scenario": "protected_code",
+      "pipeline": "stanza -> lilnormalizer_uk -> lilstressor_uk -> phonemizer_espeak_uk",
+      "input": "На кабелі видно напис 42, а кількість становить 5 шт.",
+      "normalized": "На кабелі видно напис 42, а кількість становить п'ять штук.",
+      "norm_status": "success",
+      "norm_warnings": [],
+      "stressed": "На ка́белі ви́дно на́пис 42, а кі́лькість стано́вить п'ять штук.",
+      "stress_status": "success",
+      "phonemized": "На ка́белі ви́дно на́пис 42, а кі́лькість стано́вить п'ять штук.",
+      "g2p_status": "partial",
+      "g2p_warnings": [
+        "EXPLICIT_STRESS_UNSUPPORTED",
+        "NO_PROCESS",
+        "EXPLICIT_STRESS_UNVERIFIABLE"
+      ],
+      "elapsed_ms": 50.111916003515944,
+      "error": null
+    },
+    {
+      "scenario": "literary_measure",
+      "pipeline": "stanza -> custom_cascade -> ukrainian_word_stress -> ukrainian_phonemizer",
+      "input": "Вона купила 2 книжки і 5 кг яблук. Ціна замовлення — 145 грн.",
+      "normalized": "Вона купила два книжки і п’ять кілограмів яблук. Ціна замовлення — сто сорок п’ять гривень.",
+      "norm_status": "success",
+      "norm_warnings": [],
+      "stressed": "Вона́ купи́ла два книжки і п’ять кілогра́мів я́блук. Ціна́ замо́влення — сто сорок п’ять гри́вень.",
+      "stress_status": "success",
+      "phonemized": "Вона́ купи́ла два книжки і п’ять кілогра́мів я́блук. Ціна́ замо́влення — сто сорок п’ять гри́вень.",
+      "g2p_status": "success",
+      "g2p_warnings": [],
+      "elapsed_ms": 172.93387500103563,
+      "error": null
+    },
+    {
+      "scenario": "protected_code",
+      "pipeline": "stanza -> custom_cascade -> ukrainian_word_stress -> ukrainian_phonemizer",
+      "input": "На кабелі видно напис 42, а кількість становить 5 шт.",
+      "normalized": "На кабелі видно напис 42, а кількість становить п’ять шт.",
+      "norm_status": "success",
+      "norm_warnings": [],
+      "stressed": "На ка́белі ви́дно на́пис 42, а кі́лькість стано́вить п’ять шт.",
+      "stress_status": "success",
+      "phonemized": "На ка́белі ви́дно на́пис 42, а кі́лькість стано́вить п’ять шт.",
+      "g2p_status": "partial",
+      "g2p_warnings": [
+        "NO_PROCESS"
+      ],
+      "elapsed_ms": 14.770250003493857,
+      "error": null
+    }
+  ]
+}

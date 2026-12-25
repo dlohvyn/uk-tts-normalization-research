@@ -1,0 +1,39 @@
+{
+  "config_id": "identity",
+  "action": "init_only",
+  "init_seconds": 4.741700104204938e-05,
+  "init_peak_rss_mib": 25.703125,
+  "init_children_peak_rss_mib": null,
+  "engine_meta": {
+    "adapter": "identity_verbatim",
+    "source_revision": null,
+    "revision_source": "builtin"
+  },
+  "env": {
+    "python": "3.13.12",
+    "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "cpu_count_logical": 8,
+    "threads_requested": 1,
+    "device_requested": "cpu",
+    "offline_env": {
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    },
+    "thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": null
+    },
+    "packages": {
+      "regex": "2026.9.3",
+      "numpy": "2.5.5",
+      "onnxruntime": "1.32.0",
+      "llama-cpp-python": "0.3.38",
+      "torch": "2.15.0",
+      "tts-frontend-toolkit": "0.2.0"
+    }
+  }
+}

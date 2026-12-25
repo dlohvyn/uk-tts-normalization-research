@@ -1,0 +1,45 @@
+{
+  "protocol_id": "pre-test-protocol-v1.0",
+  "suite": "exp02",
+  "split": "extension_test",
+  "mode": "full",
+  "limit": null,
+  "configs": [
+    "identity",
+    "rule_based",
+    "nemo_uk_deterministic_routed",
+    "nemo_uk_hybrid_spacy_pll",
+    "gemma_3_270m_uk_verbalizer"
+  ],
+  "interleaved_block_order": [
+    "nemo_uk_hybrid_spacy_pll",
+    "rule_based",
+    "nemo_uk_deterministic_routed",
+    "gemma_3_270m_uk_verbalizer",
+    "identity"
+  ],
+  "init_runs": 1,
+  "warmup_passes": 0,
+  "measured_passes": 1,
+  "seed": 42,
+  "inputs_file": "Research/Experiments/runs/exp02_extension_test_rest/blind_extension_inputs.jsonl",
+  "started_at": "2026-12-24T08:45:04.460093+00:00",
+  "results": {
+    "nemo_uk_hybrid_spacy_pll": {
+      "status": "ok"
+    },
+    "rule_based": {
+      "status": "ok"
+    },
+    "nemo_uk_deterministic_routed": {
+      "status": "ok"
+    },
+    "gemma_3_270m_uk_verbalizer": {
+      "status": "ok"
+    },
+    "identity": {
+      "status": "ok"
+    }
+  },
+  "finished_at": "2026-12-24T08:52:22.549558+00:00"
+}

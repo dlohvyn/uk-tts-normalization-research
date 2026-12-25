@@ -1,0 +1,153 @@
+{
+  "chain_id": "lilnorm_lil_espeak",
+  "label": "Stanza → LilNormalizer v10 → LilStressor v17 → eSpeak-UK",
+  "has_child_worker": false,
+  "records_per_pass": 1100,
+  "warmup_records": 22,
+  "measured_passes": 1,
+  "total_observations": 1100,
+  "total_input_chars": 101014,
+  "avg_chars_per_record": 91.83090909090909,
+  "construct_ms": 104.757,
+  "cold_first_call_ms": 4941.331,
+  "cold_total_startup_ms": 5046.088,
+  "cold_stage_ms": {
+    "preprocessing": 0.172,
+    "analysis": 2943.146,
+    "normalization": 264.33,
+    "stress_marking": 290.285,
+    "phonemization": 1443.339
+  },
+  "warm_wall_seconds": 75.406,
+  "warm_throughput_rec_per_s": 14.587758788811467,
+  "warm_throughput_char_per_s": 1339.607151175456,
+  "warm_total_latency": {
+    "count": 1100,
+    "mean_ms": 68.54503522465662,
+    "median_ms": 60.992833499767585,
+    "p95_ms": 135.2064351016451,
+    "min_ms": 4.6108329988783225,
+    "max_ms": 266.05441699939547
+  },
+  "warm_stages": {
+    "preprocessing": {
+      "count": 1100,
+      "mean_ms": 0.25964503445720766,
+      "median_ms": 0.194271000509616,
+      "p95_ms": 0.6337416496535295,
+      "min_ms": 0.07704200106672943,
+      "max_ms": 1.5759999951114878,
+      "share_of_mean_pct": 0.3787948078314061
+    },
+    "analysis": {
+      "count": 1100,
+      "mean_ms": 6.0017987100317525,
+      "median_ms": 4.706104500655783,
+      "p95_ms": 13.485343750653541,
+      "min_ms": 2.446332997351419,
+      "max_ms": 31.775499999639578,
+      "share_of_mean_pct": 8.755993326665942
+    },
+    "normalization": {
+      "count": 1100,
+      "mean_ms": 43.44613474357175,
+      "median_ms": 39.186145997518906,
+      "p95_ms": 84.49870625154286,
+      "min_ms": 0.11624999751802534,
+      "max_ms": 197.70099999732338,
+      "share_of_mean_pct": 63.38334293822576
+    },
+    "stress_marking": {
+      "count": 1100,
+      "mean_ms": 17.522870878158507,
+      "median_ms": 13.884500003769062,
+      "p95_ms": 39.132849702218664,
+      "min_ms": 0.0,
+      "max_ms": 89.60266699432395,
+      "share_of_mean_pct": 25.564026367084402
+    },
+    "phonemization": {
+      "count": 1100,
+      "mean_ms": 1.2533345562405884,
+      "median_ms": 1.0485415004950482,
+      "p95_ms": 2.529193751252023,
+      "min_ms": 0.0,
+      "max_ms": 4.839749999518972,
+      "share_of_mean_pct": 1.82848334986302
+    }
+  },
+  "norm_statuses": {
+    "success": 1074,
+    "partial": 25
+  },
+  "stress_statuses": {
+    "success": 1099
+  },
+  "g2p_statuses": {
+    "success": 48,
+    "partial": 1051
+  },
+  "errors": 1,
+  "error_types": {
+    "NormalizationCompatibilityError (UNSUPPORTED_LANGUAGE)": 1
+  },
+  "peak_rss_main_mib": 632.328125,
+  "peak_rss_child_mib": 0.0,
+  "traces": [
+    {
+      "scenario": "literary_measure",
+      "input": "Вона купила 2 книжки і 5 кг яблук. Ціна замовлення — 145 грн.",
+      "normalized": "Вона купила дві книжки і п'ять кілограмів яблук. Ціна замовлення — сто сорок п'ять гривень.",
+      "norm_status": "success",
+      "stressed": "Вона́ купи́ла дві кни́жки і п'ять кілогра́мів я́блук. Ціна́ замо́влення — сто со́рок п'ять гри́вень.",
+      "stress_status": "success",
+      "g2p_rendered": "Вона́ купи́ла дві кни́жки і п'ять кілогра́мів я́блук.Ціна́ замо́влення — сто со́рок п'ять гри́вень.",
+      "g2p_unit_types": {
+        "RAW_TEXT": 2
+      },
+      "g2p_unit_count": 2,
+      "g2p_status": "partial",
+      "g2p_warnings": [
+        "EXPLICIT_STRESS_UNSUPPORTED",
+        "EXPLICIT_STRESS_UNVERIFIABLE"
+      ],
+      "elapsed_ms": 89.973,
+      "stage_ms": {
+        "preprocessing": 0.178,
+        "analysis": 4.38,
+        "normalization": 67.728,
+        "stress_marking": 16.331,
+        "phonemization": 1.304
+      },
+      "error": null
+    },
+    {
+      "scenario": "protected_code",
+      "input": "На кабелі видно напис 42, а кількість становить 5 шт.",
+      "normalized": "На кабелі видно напис 42, а кількість становить п'ять штук.",
+      "norm_status": "success",
+      "stressed": "На ка́белі ви́дно на́пис 42, а кі́лькість стано́вить п'ять штук.",
+      "stress_status": "success",
+      "g2p_rendered": "На ка́белі ви́дно на́пис 42, а кі́лькість стано́вить п'ять штук.",
+      "g2p_unit_types": {
+        "RAW_TEXT": 3
+      },
+      "g2p_unit_count": 3,
+      "g2p_status": "partial",
+      "g2p_warnings": [
+        "EXPLICIT_STRESS_UNSUPPORTED",
+        "NO_PROCESS",
+        "EXPLICIT_STRESS_UNVERIFIABLE"
+      ],
+      "elapsed_ms": 49.642,
+      "stage_ms": {
+        "preprocessing": 0.16,
+        "analysis": 4.15,
+        "normalization": 32.809,
+        "stress_marking": 11.455,
+        "phonemization": 0.964
+      },
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+ {"id":"genitive_government","phrases":["до","від","без","біля","після","не вистачало","бракує"],"cases":["genitive"]},
+ {"id":"dative_government","phrases":["подякували","допомогти","допомогли","завдяки"],"cases":["dative"]},
+ {"id":"accusative_government","phrases":["зустріли","бачу","придбали","купили","побачили"],"cases":["accusative"]},
+ {"id":"nominative_subject","phrases":["надійшла","надійшло","надійшли","зареєструвалися"],"cases":["nominative"]},
+ {"id":"ambiguous_z","phrases":["з","із","зі"],"cases":["genitive","instrumental"]},
+ {"id":"ambiguous_na","phrases":["на","у","в"],"cases":["accusative","locative"]},
+ {"id":"instrumental_government","phrases":["між","перед","над"],"cases":["instrumental"]}
+]

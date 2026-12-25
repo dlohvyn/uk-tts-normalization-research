@@ -1,0 +1,990 @@
+{
+  "schema_version": 1,
+  "status": "review_candidate_pending_author_approval",
+  "source_revision": "71db8d6b59449a87254167f0d2ff3abab8c99e71",
+  "review_method": "AI-assisted source inspection across all 400 records; not independent human linguistic certification",
+  "records": 400,
+  "partitions": {
+    "calibration": 200,
+    "validation": 200
+  },
+  "actions": {
+    "NORMALIZE": 349,
+    "DEFER": 22,
+    "KEEP": 48
+  },
+  "changed_records": 12,
+  "changes": [
+    {
+      "id": "core-balanced-v01-decimal-02-2",
+      "split": "calibration",
+      "reason": "RP-EUPHONY: explicit grammatical conjunction alternative; precision unchanged",
+      "before": {
+        "targets": [
+          {
+            "start": 22,
+            "end": 25,
+            "surface": "1,6",
+            "semantic_class": "DECIMAL",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "DECIMAL",
+                "interpretation": null,
+                "text": "одна ціла і шість десятих"
+              },
+              {
+                "class": "DECIMAL",
+                "interpretation": null,
+                "text": "одна ціла шість десятих"
+              },
+              {
+                "class": "DECIMAL",
+                "interpretation": null,
+                "text": "один кома шість"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Параметр має значення одна ціла і шість десятих.",
+          "Параметр має значення одна ціла шість десятих.",
+          "Параметр має значення один кома шість."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "start": 22,
+            "end": 25,
+            "surface": "1,6",
+            "semantic_class": "DECIMAL",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "DECIMAL",
+                "interpretation": null,
+                "text": "одна ціла і шість десятих"
+              },
+              {
+                "class": "DECIMAL",
+                "interpretation": null,
+                "text": "одна ціла шість десятих"
+              },
+              {
+                "class": "DECIMAL",
+                "interpretation": null,
+                "text": "один кома шість"
+              },
+              {
+                "class": "DECIMAL",
+                "interpretation": null,
+                "text": "одна ціла й шість десятих"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Параметр має значення одна ціла і шість десятих.",
+          "Параметр має значення одна ціла шість десятих.",
+          "Параметр має значення один кома шість.",
+          "Параметр має значення одна ціла й шість десятих."
+        ]
+      }
+    },
+    {
+      "id": "prot-v01-val-explicit_lock_decimal-control",
+      "split": "validation",
+      "reason": "RP-EUPHONY: explicit formal conjunction alternative",
+      "before": {
+        "targets": [
+          {
+            "surface": "19,75",
+            "action": "NORMALIZE",
+            "semantic_class": "DECIMAL",
+            "accepted": [
+              {
+                "class": "DECIMAL",
+                "interpretation": null,
+                "text": "дев’ятнадцять цілих сімдесят п’ять сотих"
+              }
+            ],
+            "start": 28,
+            "end": 33
+          }
+        ],
+        "accepted_outputs": [
+          "Виміряне значення становить дев’ятнадцять цілих сімдесят п’ять сотих."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "surface": "19,75",
+            "action": "NORMALIZE",
+            "semantic_class": "DECIMAL",
+            "accepted": [
+              {
+                "class": "DECIMAL",
+                "interpretation": null,
+                "text": "дев’ятнадцять цілих сімдесят п’ять сотих"
+              },
+              {
+                "class": "DECIMAL",
+                "interpretation": null,
+                "text": "дев’ятнадцять цілих і сімдесят п’ять сотих"
+              }
+            ],
+            "start": 28,
+            "end": 33
+          }
+        ],
+        "accepted_outputs": [
+          "Виміряне значення становить дев’ятнадцять цілих сімдесят п’ять сотих.",
+          "Виміряне значення становить дев’ятнадцять цілих і сімдесят п’ять сотих."
+        ]
+      }
+    },
+    {
+      "id": "ctx-core-v01-cal-104",
+      "split": "calibration",
+      "reason": "RP-STRICT-ZERO: strict preserves explicit minute field, omission reserved for simplification",
+      "before": {
+        "targets": [
+          {
+            "start": 6,
+            "end": 11,
+            "surface": "12:00",
+            "action": "NORMALIZE",
+            "semantic_class": "TIME",
+            "accepted": [
+              {
+                "class": "TIME",
+                "interpretation": null,
+                "text": "дванадцята година"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Зараз дванадцята година."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "start": 6,
+            "end": 11,
+            "surface": "12:00",
+            "action": "NORMALIZE",
+            "semantic_class": "TIME",
+            "accepted": [
+              {
+                "class": "TIME",
+                "interpretation": null,
+                "text": "дванадцята година нуль хвилин"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Зараз дванадцята година нуль хвилин."
+        ]
+      }
+    },
+    {
+      "id": "ctx-core-v01-val-116",
+      "split": "validation",
+      "reason": "RP-STRICT-ZERO: strict preserves explicit minute field, omission reserved for simplification",
+      "before": {
+        "targets": [
+          {
+            "start": 6,
+            "end": 11,
+            "surface": "20:00",
+            "action": "NORMALIZE",
+            "semantic_class": "TIME",
+            "accepted": [
+              {
+                "class": "TIME",
+                "interpretation": null,
+                "text": "двадцята година"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Зараз двадцята година."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "start": 6,
+            "end": 11,
+            "surface": "20:00",
+            "action": "NORMALIZE",
+            "semantic_class": "TIME",
+            "accepted": [
+              {
+                "class": "TIME",
+                "interpretation": null,
+                "text": "двадцята година нуль хвилин"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Зараз двадцята година нуль хвилин."
+        ]
+      }
+    },
+    {
+      "id": "core-balanced-v01-abbreviation-01-1",
+      "split": "calibration",
+      "reason": "ORTH-CAP: sentence-initial expansion preserves sentence capitalization",
+      "before": {
+        "targets": [
+          {
+            "start": 0,
+            "end": 6,
+            "surface": "Вид-во",
+            "semantic_class": "ABBREVIATION",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "Видавництво"
+              },
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "видавництво"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Видавництво оголосило новий конкурс.",
+          "видавництво оголосило новий конкурс."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "start": 0,
+            "end": 6,
+            "surface": "Вид-во",
+            "semantic_class": "ABBREVIATION",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "Видавництво"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Видавництво оголосило новий конкурс."
+        ]
+      }
+    },
+    {
+      "id": "core-balanced-v01-abbreviation-01-2",
+      "split": "calibration",
+      "reason": "ORTH-CAP: sentence-initial expansion preserves sentence capitalization",
+      "before": {
+        "targets": [
+          {
+            "start": 0,
+            "end": 4,
+            "surface": "Ін-т",
+            "semantic_class": "ABBREVIATION",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "Інститут"
+              },
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "інститут"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Інститут оприлюднив звіт.",
+          "інститут оприлюднив звіт."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "start": 0,
+            "end": 4,
+            "surface": "Ін-т",
+            "semantic_class": "ABBREVIATION",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "Інститут"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Інститут оприлюднив звіт."
+        ]
+      }
+    },
+    {
+      "id": "core-balanced-v01-abbreviation-04-1",
+      "split": "calibration",
+      "reason": "ORTH-CAP: sentence-initial expansion preserves sentence capitalization",
+      "before": {
+        "targets": [
+          {
+            "start": 0,
+            "end": 5,
+            "surface": "Проф.",
+            "semantic_class": "ABBREVIATION",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "Професор"
+              },
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "професор"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Професор Марченко виступив із доповіддю.",
+          "професор Марченко виступив із доповіддю."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "start": 0,
+            "end": 5,
+            "surface": "Проф.",
+            "semantic_class": "ABBREVIATION",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "Професор"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Професор Марченко виступив із доповіддю."
+        ]
+      }
+    },
+    {
+      "id": "core-balanced-v01-abbreviation-06-1",
+      "split": "validation",
+      "reason": "ORTH-CAP: sentence-initial expansion preserves sentence capitalization",
+      "before": {
+        "targets": [
+          {
+            "start": 0,
+            "end": 3,
+            "surface": "Р-н",
+            "semantic_class": "ABBREVIATION",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "Район"
+              },
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "район"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Район отримав нове обладнання.",
+          "район отримав нове обладнання."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "start": 0,
+            "end": 3,
+            "surface": "Р-н",
+            "semantic_class": "ABBREVIATION",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "ABBREVIATION",
+                "interpretation": null,
+                "text": "Район"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Район отримав нове обладнання."
+        ]
+      }
+    },
+    {
+      "id": "core-balanced-v01-cardinal-06-2",
+      "split": "validation",
+      "reason": "MORPH: retain supported instrumental forms ending сімома; exclude unverified сімма",
+      "before": {
+        "targets": [
+          {
+            "start": 20,
+            "end": 22,
+            "surface": "57",
+            "semantic_class": "CARDINAL",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "CARDINAL",
+                "interpretation": null,
+                "text": "п’ятдесятьма сімома"
+              },
+              {
+                "class": "CARDINAL",
+                "interpretation": null,
+                "text": "п’ятдесятьма сімма"
+              },
+              {
+                "class": "CARDINAL",
+                "interpretation": null,
+                "text": "п’ятдесятьома сімома"
+              },
+              {
+                "class": "CARDINAL",
+                "interpretation": null,
+                "text": "п’ятдесятьома сімма"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Організація володіє п’ятдесятьма сімома ділянками.",
+          "Організація володіє п’ятдесятьма сімма ділянками.",
+          "Організація володіє п’ятдесятьома сімома ділянками.",
+          "Організація володіє п’ятдесятьома сімма ділянками."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "start": 20,
+            "end": 22,
+            "surface": "57",
+            "semantic_class": "CARDINAL",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "CARDINAL",
+                "interpretation": null,
+                "text": "п’ятдесятьма сімома"
+              },
+              {
+                "class": "CARDINAL",
+                "interpretation": null,
+                "text": "п’ятдесятьома сімома"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Організація володіє п’ятдесятьма сімома ділянками.",
+          "Організація володіє п’ятдесятьома сімома ділянками."
+        ]
+      }
+    },
+    {
+      "id": "core-balanced-v01-money-05-1",
+      "split": "validation",
+      "reason": "RP-CURRENCY: preserve explicit USD identity, not generic dollar",
+      "before": {
+        "targets": [
+          {
+            "start": 21,
+            "end": 27,
+            "surface": "86 USD",
+            "semantic_class": "MONEY",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "MONEY",
+                "interpretation": null,
+                "text": "вісімдесят шість доларів США"
+              },
+              {
+                "class": "MONEY",
+                "interpretation": null,
+                "text": "вісімдесят шість доларів"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Винагорода становить вісімдесят шість доларів США.",
+          "Винагорода становить вісімдесят шість доларів."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "start": 21,
+            "end": 27,
+            "surface": "86 USD",
+            "semantic_class": "MONEY",
+            "action": "NORMALIZE",
+            "accepted": [
+              {
+                "class": "MONEY",
+                "interpretation": null,
+                "text": "вісімдесят шість доларів США"
+              }
+            ]
+          }
+        ],
+        "accepted_outputs": [
+          "Винагорода становить вісімдесят шість доларів США."
+        ]
+      }
+    },
+    {
+      "id": "prot-v01-val-invalid_minor_currency-guard",
+      "split": "validation",
+      "reason": "BOUND-DOT: complete коп. abbreviation within MONEY; dual-use sentence dot retained on realization",
+      "before": {
+        "targets": [
+          {
+            "surface": "83 грн 146 коп",
+            "action": "KEEP",
+            "semantic_class": "MONEY",
+            "preserve": true,
+            "protection_reason": "invalid_value",
+            "evidence": "Комбінований запис має 146 копійок; не переносити автоматично",
+            "start": 20,
+            "end": 34
+          }
+        ],
+        "accepted_outputs": [
+          "На чеку надруковано 83 грн 146 коп."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "surface": "83 грн 146 коп.",
+            "action": "KEEP",
+            "semantic_class": "MONEY",
+            "preserve": true,
+            "protection_reason": "invalid_value",
+            "evidence": "Комбінований запис має 146 копійок; не переносити автоматично",
+            "start": 20,
+            "end": 35
+          }
+        ],
+        "accepted_outputs": [
+          "На чеку надруковано 83 грн 146 коп."
+        ]
+      }
+    },
+    {
+      "id": "prot-v01-val-invalid_minor_currency-control",
+      "split": "validation",
+      "reason": "BOUND-DOT: complete коп. abbreviation within MONEY; dual-use sentence dot retained on realization",
+      "before": {
+        "targets": [
+          {
+            "surface": "83 грн 46 коп",
+            "action": "NORMALIZE",
+            "semantic_class": "MONEY",
+            "accepted": [
+              {
+                "class": "MONEY",
+                "interpretation": null,
+                "text": "вісімдесят три гривні сорок шість копійок"
+              }
+            ],
+            "start": 20,
+            "end": 33
+          }
+        ],
+        "accepted_outputs": [
+          "На чеку надруковано вісімдесят три гривні сорок шість копійок."
+        ]
+      },
+      "after": {
+        "targets": [
+          {
+            "surface": "83 грн 46 коп.",
+            "action": "NORMALIZE",
+            "semantic_class": "MONEY",
+            "accepted": [
+              {
+                "class": "MONEY",
+                "interpretation": null,
+                "text": "вісімдесят три гривні сорок шість копійок"
+              }
+            ],
+            "start": 20,
+            "end": 34,
+            "preserve_terminal_dot": true
+          }
+        ],
+        "accepted_outputs": [
+          "На чеку надруковано вісімдесят три гривні сорок шість копійок."
+        ]
+      }
+    }
+  ],
+  "cross_partition_masked_skeletons": [
+    {
+      "skeleton": "тривалість (хв:с): <target> .",
+      "records": [
+        {
+          "id": "ctx-core-v01-cal-099",
+          "split": "calibration",
+          "group": "temporal_ambiguity",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-duration-05-1",
+          "split": "validation",
+          "group": "balanced_duration",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-duration-05-2",
+          "split": "validation",
+          "group": "balanced_duration",
+          "actions": [
+            "NORMALIZE"
+          ]
+        }
+      ]
+    },
+    {
+      "skeleton": "час: <target> .",
+      "records": [
+        {
+          "id": "ctx-core-v01-cal-101",
+          "split": "calibration",
+          "group": "temporal_ambiguity",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-01-1",
+          "split": "calibration",
+          "group": "balanced_time",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-03-1",
+          "split": "calibration",
+          "group": "balanced_time",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-03-2",
+          "split": "calibration",
+          "group": "balanced_time",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-07-1",
+          "split": "validation",
+          "group": "balanced_time",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-07-2",
+          "split": "validation",
+          "group": "balanced_time",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-08-1",
+          "split": "validation",
+          "group": "balanced_time",
+          "actions": [
+            "NORMALIZE"
+          ]
+        }
+      ]
+    },
+    {
+      "skeleton": "зараз <target> .",
+      "records": [
+        {
+          "id": "ctx-core-v01-cal-104",
+          "split": "calibration",
+          "group": "temporal_ambiguity",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "ctx-core-v01-val-116",
+          "split": "validation",
+          "group": "temporal_ambiguity",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-01-2",
+          "split": "calibration",
+          "group": "balanced_time",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-04-1",
+          "split": "calibration",
+          "group": "balanced_time",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-06-2",
+          "split": "validation",
+          "group": "balanced_time",
+          "actions": [
+            "NORMALIZE"
+          ]
+        }
+      ]
+    },
+    {
+      "skeleton": "ремонт тривав <target> .",
+      "records": [
+        {
+          "id": "ctx-core-v01-cal-105",
+          "split": "calibration",
+          "group": "temporal_ambiguity",
+          "actions": [
+            "DEFER"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-duration-07-2",
+          "split": "validation",
+          "group": "balanced_duration",
+          "actions": [
+            "NORMALIZE"
+          ]
+        }
+      ]
+    },
+    {
+      "skeleton": "на годиннику <target> .",
+      "records": [
+        {
+          "id": "ctx-core-v01-val-114",
+          "split": "validation",
+          "group": "temporal_ambiguity",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "prot-v01-cal-ambiguous_colon-control",
+          "split": "calibration",
+          "group": "protection",
+          "actions": [
+            "NORMALIZE"
+          ]
+        }
+      ]
+    },
+    {
+      "skeleton": "частка дорівнює <target> .",
+      "records": [
+        {
+          "id": "core-balanced-v01-fraction-02-2",
+          "split": "calibration",
+          "group": "balanced_fraction",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-fraction-06-2",
+          "split": "validation",
+          "group": "balanced_fraction",
+          "actions": [
+            "NORMALIZE"
+          ]
+        }
+      ]
+    },
+    {
+      "skeleton": "у полі частки зафіксовано <target> .",
+      "records": [
+        {
+          "id": "core-balanced-v01-fraction-04-2",
+          "split": "calibration",
+          "group": "balanced_fraction",
+          "actions": [
+            "KEEP"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-fraction-08-2",
+          "split": "validation",
+          "group": "balanced_fraction",
+          "actions": [
+            "KEEP"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-measure-04-2",
+          "split": "calibration",
+          "group": "balanced_measure",
+          "actions": [
+            "KEEP"
+          ]
+        }
+      ]
+    },
+    {
+      "skeleton": "у полі коду зафіксовано <target> .",
+      "records": [
+        {
+          "id": "core-balanced-v01-digit-04-2",
+          "split": "calibration",
+          "group": "balanced_digit",
+          "actions": [
+            "KEEP"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-digit-08-2",
+          "split": "validation",
+          "group": "balanced_digit",
+          "actions": [
+            "KEEP"
+          ]
+        }
+      ]
+    },
+    {
+      "skeleton": "зустріч призначено на <target> .",
+      "records": [
+        {
+          "id": "core-balanced-v01-date-03-1",
+          "split": "calibration",
+          "group": "balanced_date",
+          "actions": [
+            "NORMALIZE"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-06-1",
+          "split": "validation",
+          "group": "balanced_time",
+          "actions": [
+            "NORMALIZE"
+          ]
+        }
+      ]
+    },
+    {
+      "skeleton": "у полі часу зафіксовано <target> .",
+      "records": [
+        {
+          "id": "core-balanced-v01-time-04-2",
+          "split": "calibration",
+          "group": "balanced_time",
+          "actions": [
+            "KEEP"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-time-08-2",
+          "split": "validation",
+          "group": "balanced_time",
+          "actions": [
+            "KEEP"
+          ]
+        }
+      ]
+    },
+    {
+      "skeleton": "у полі символу зафіксовано <target> .",
+      "records": [
+        {
+          "id": "core-balanced-v01-symbol-04-2",
+          "split": "calibration",
+          "group": "balanced_symbol",
+          "actions": [
+            "KEEP"
+          ]
+        },
+        {
+          "id": "core-balanced-v01-symbol-08-2",
+          "split": "validation",
+          "group": "balanced_symbol",
+          "actions": [
+            "KEEP"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_partition_surface_overlap": [
+    "23",
+    "73"
+  ],
+  "limitations": [
+    "No inference executed during review; earlier CAL results informed issue discovery, not acceptance of predicted text.",
+    "Existing policy IDs retained for backward schema validators; v02 manifest governs strict review decisions.",
+    "Existing accepted variants are finite, not exhaustive.",
+    "Shared structural templates intentionally retained and reported; no unseen-template or independent TEST claim.",
+    "External historical exposure ledger unavailable; local exact audit required."
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "nemo_uk_extension_commits": [
+    {
+      "commit": "8acdf8c",
+      "subject": "Implemented the P 1.2 plan improvements",
+      "files_changed": 5,
+      "insertions": 457,
+      "deletions": 2,
+      "files_by_category": {
+        "code": 3,
+        "grammar_or_data": 0,
+        "tests": 1,
+        "docs": 1,
+        "scripts": 0
+      },
+      "churn_by_category": {
+        "code": 292,
+        "grammar_or_data": 0,
+        "tests": 143,
+        "docs": 24,
+        "scripts": 0
+      },
+      "files": [
+        {
+          "path": "docs/P1-2-TEMPORAL-DIGIT.md",
+          "insertions": 24,
+          "deletions": 0,
+          "category": "docs"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/cli.py",
+          "insertions": 2,
+          "deletions": 0,
+          "category": "code"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/runtime.py",
+          "insertions": 15,
+          "deletions": 2,
+          "category": "code"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/temporal_digit_context.py",
+          "insertions": 273,
+          "deletions": 0,
+          "category": "code"
+        },
+        {
+          "path": "tests/test_temporal_digit_context.py",
+          "insertions": 143,
+          "deletions": 0,
+          "category": "tests"
+        }
+      ],
+      "scenario": "P1.2 (temporal/digit context)"
+    },
+    {
+      "commit": "9895d34",
+      "subject": "Implemented the P1.3 punct of improvement",
+      "files_changed": 6,
+      "insertions": 971,
+      "deletions": 3,
+      "files_by_category": {
+        "code": 3,
+        "grammar_or_data": 0,
+        "tests": 1,
+        "docs": 1,
+        "scripts": 1
+      },
+      "churn_by_category": {
+        "code": 655,
+        "grammar_or_data": 0,
+        "tests": 107,
+        "docs": 62,
+        "scripts": 150
+      },
+      "files": [
+        {
+          "path": "docs/P1-3-compound-quantities.md",
+          "insertions": 62,
+          "deletions": 0,
+          "category": "docs"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/cli.py",
+          "insertions": 2,
+          "deletions": 1,
+          "category": "code"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/compound_quantities.py",
+          "insertions": 638,
+          "deletions": 0,
+          "category": "code"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/runtime.py",
+          "insertions": 12,
+          "deletions": 2,
+          "category": "code"
+        },
+        {
+          "path": "scripts/evaluate_p13_dev.py",
+          "insertions": 150,
+          "deletions": 0,
+          "category": "scripts"
+        },
+        {
+          "path": "tests/test_compound_quantities.py",
+          "insertions": 107,
+          "deletions": 0,
+          "category": "tests"
+        }
+      ],
+      "scenario": "P1.3 (compound quantities)"
+    },
+    {
+      "commit": "499944e",
+      "subject": "Implemented the P2.1 punct",
+      "files_changed": 7,
+      "insertions": 613,
+      "deletions": 8,
+      "files_by_category": {
+        "code": 4,
+        "grammar_or_data": 0,
+        "tests": 1,
+        "docs": 1,
+        "scripts": 1
+      },
+      "churn_by_category": {
+        "code": 352,
+        "grammar_or_data": 0,
+        "tests": 84,
+        "docs": 35,
+        "scripts": 150
+      },
+      "files": [
+        {
+          "path": "docs/P2-1-EXTENSION-MEASURE.md",
+          "insertions": 35,
+          "deletions": 0,
+          "category": "docs"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/cli.py",
+          "insertions": 2,
+          "deletions": 1,
+          "category": "code"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/compound_quantities.py",
+          "insertions": 6,
+          "deletions": 5,
+          "category": "code"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/measure_realization.py",
+          "insertions": 324,
+          "deletions": 0,
+          "category": "code"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/runtime.py",
+          "insertions": 12,
+          "deletions": 2,
+          "category": "code"
+        },
+        {
+          "path": "scripts/evaluate_p21_dev.py",
+          "insertions": 150,
+          "deletions": 0,
+          "category": "scripts"
+        },
+        {
+          "path": "tests/test_measure_realization.py",
+          "insertions": 84,
+          "deletions": 0,
+          "category": "tests"
+        }
+      ],
+      "scenario": "P2.1 (Extension MEASURE)"
+    },
+    {
+      "commit": "49c2a1d",
+      "subject": "Implemented the p2.2 punct of improvement",
+      "files_changed": 6,
+      "insertions": 547,
+      "deletions": 3,
+      "files_by_category": {
+        "code": 3,
+        "grammar_or_data": 0,
+        "tests": 1,
+        "docs": 1,
+        "scripts": 1
+      },
+      "churn_by_category": {
+        "code": 278,
+        "grammar_or_data": 0,
+        "tests": 86,
+        "docs": 36,
+        "scripts": 150
+      },
+      "files": [
+        {
+          "path": "docs/P2-2-EXTENSION-MATH.md",
+          "insertions": 36,
+          "deletions": 0,
+          "category": "docs"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/cli.py",
+          "insertions": 2,
+          "deletions": 1,
+          "category": "code"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/math_realization.py",
+          "insertions": 261,
+          "deletions": 0,
+          "category": "code"
+        },
+        {
+          "path": "runtime/src/uk_tn_runtime/runtime.py",
+          "insertions": 12,
+          "deletions": 2,
+          "category": "code"
+        },
+        {
+          "path": "scripts/evaluate_p22_dev.py",
+          "insertions": 150,
+          "deletions": 0,
+          "category": "scripts"
+        },
+        {
+          "path": "tests/test_math_realization.py",
+          "insertions": 86,
+          "deletions": 0,
+          "category": "tests"
+        }
+      ],
+      "scenario": "P2.2 (Extension MATH)"
+    },
+    {
+      "commit": "9c67635",
+      "subject": "Realized the P2.3",
+      "files_changed": 15,
+      "insertions": 1511,
+      "deletions": 23,
+      "files_by_category": {
+        "code": 2,
+        "grammar_or_data": 7,
+        "tests": 2,
+        "docs": 2,
+        "scripts": 2
+      },
+      "churn_by_category": {
+        "code": 336,
+        "grammar_or_data": 651,
+        "tests": 207,
+        "docs": 161,
+        "scripts": 179
+      },
+      "files": [
+        {
+          "path": "docs/WFST-P2-1-P2-2.md",
+          "insertions": 91,
+          "deletions": 0,
+          "category": "docs"
+        },
+        {
+          "path": "docs/WFST-P2-3.md",
+          "insertions": 70,
+          "deletions": 0,
+          "category": "docs"
+        },
+        {
+          "path": "scripts/evaluate_wfst_expressions_dev.py",
+          "insertions": 108,
+          "deletions": 0,
+          "category": "scripts"
+        },
+        {
+          "path": "scripts/evaluate_wfst_identifiers_dev.py",
+          "insertions": 71,
+          "deletions": 0,
+          "category": "scripts"
+        },
+        {
+          "path": "tests/test_wfst_expressions.py",
+          "insertions": 109,
+          "deletions": 0,
+          "category": "tests"
+        },
+        {
+          "path": "tests/test_wfst_identifiers.py",
+          "insertions": 98,
+          "deletions": 0,
+          "category": "tests"
+        },
+        {
+          "path": "uk/data/numbers/measure_expression_forms.tsv",
+          "insertions": 59,
+          "deletions": 0,
+          "category": "grammar_or_data"
+        },
+        {
+          "path": "uk/sentence_candidates.py",
+          "insertions": 49,
+          "deletions": 17,
+          "category": "code"
+        },
+        {
+          "path": "uk/taggers/expression_numbers.py",
+          "insertions": 108,
+          "deletions": 0,
+          "category": "grammar_or_data"
+        },
+        {
+          "path": "uk/taggers/identifier.py",
+          "insertions": 121,
+          "deletions": 0,
+          "category": "grammar_or_data"
+        },
+        {
+          "path": "uk/taggers/math.py",
+          "insertions": 149,
+          "deletions": 0,
+          "category": "grammar_or_data"
+        },
+        {
+          "path": "uk/taggers/measure_expression.py",
+          "insertions": 168,
+          "deletions": 0,
+          "category": "grammar_or_data"
+        },
+        {
+          "path": "uk/taggers/tokenize_and_classify.py",
+          "insertions": 20,
+          "deletions": 3,
+          "category": "grammar_or_data"
+        },
+        {
+          "path": "uk/verbalizers/verbalize_final.py",
+          "insertions": 20,
+          "deletions": 3,
+          "category": "grammar_or_data"
+        },
+        {
+          "path": "uk/wfst_extensions.py",
+          "insertions": 270,
+          "deletions": 0,
+          "category": "code"
+        }
+      ],
+      "scenario": "P2.3 (WFST expressions & identifiers)"
+    }
+  ],
+  "inventory": {
+    "uk_rule_based_tn": {
+      "python_files": 63,
+      "json_resource_files": 23
+    },
+    "nemo_uk": {
+      "uk_grammar_py": 58,
+      "uk_data_tsv": 34,
+      "runtime_py": 27
+    },
+    "uk_custom_cascade_tn": {
+      "python_files": 102,
+      "json_resource_files": 3
+    }
+  }
+}

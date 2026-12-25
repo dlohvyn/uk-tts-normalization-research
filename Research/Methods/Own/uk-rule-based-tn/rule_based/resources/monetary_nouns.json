@@ -1,0 +1,254 @@
+{
+  "GBP.major": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "фунт стерлінгів",
+        "genitive": "фунта стерлінгів",
+        "dative": "фунту стерлінгів",
+        "accusative": "фунт стерлінгів",
+        "instrumental": "фунтом стерлінгів",
+        "locative": "фунті стерлінгів"
+      },
+      "plural": {
+        "nominative": "фунти стерлінгів",
+        "genitive": "фунтів стерлінгів",
+        "dative": "фунтам стерлінгів",
+        "accusative": "фунти стерлінгів",
+        "instrumental": "фунтами стерлінгів",
+        "locative": "фунтах стерлінгів"
+      }
+    }
+  },
+  "generic_pound": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "фунт",
+        "genitive": "фунта",
+        "dative": "фунту",
+        "accusative": "фунт",
+        "instrumental": "фунтом",
+        "locative": "фунті"
+      },
+      "plural": {
+        "nominative": "фунти",
+        "genitive": "фунтів",
+        "dative": "фунтам",
+        "accusative": "фунти",
+        "instrumental": "фунтами",
+        "locative": "фунтах"
+      }
+    }
+  },
+  "GBP.minor": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "пенні",
+        "genitive": "пенні",
+        "dative": "пенні",
+        "accusative": "пенні",
+        "instrumental": "пенні",
+        "locative": "пенні"
+      },
+      "plural": {
+        "nominative": "пенні",
+        "genitive": "пенні",
+        "dative": "пенні",
+        "accusative": "пенні",
+        "instrumental": "пенні",
+        "locative": "пенні"
+      }
+    }
+  },
+  "PLN.major": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "злотий",
+        "genitive": "злотого",
+        "dative": "злотому",
+        "accusative": "злотий",
+        "instrumental": "злотим",
+        "locative": "злотому"
+      },
+      "plural": {
+        "nominative": "злоті",
+        "genitive": "злотих",
+        "dative": "злотим",
+        "accusative": "злоті",
+        "instrumental": "злотими",
+        "locative": "злотих"
+      }
+    }
+  },
+  "PLN.minor": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "грош",
+        "genitive": "гроша",
+        "dative": "грошу",
+        "accusative": "грош",
+        "instrumental": "грошем",
+        "locative": "гроші"
+      },
+      "plural": {
+        "nominative": "гроші",
+        "genitive": "грошів",
+        "dative": "грошам",
+        "accusative": "гроші",
+        "instrumental": "грошами",
+        "locative": "грошах"
+      }
+    }
+  },
+  "JPY.major": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "єна",
+        "genitive": "єни",
+        "dative": "єні",
+        "accusative": "єну",
+        "instrumental": "єною",
+        "locative": "єні"
+      },
+      "plural": {
+        "nominative": "єни",
+        "genitive": "єн",
+        "dative": "єнам",
+        "accusative": "єни",
+        "instrumental": "єнами",
+        "locative": "єнах"
+      }
+    }
+  },
+  "KWD.major": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "кувейтський динар",
+        "genitive": "кувейтського динара",
+        "dative": "кувейтському динару",
+        "accusative": "кувейтський динар",
+        "instrumental": "кувейтським динаром",
+        "locative": "кувейтському динарі"
+      },
+      "plural": {
+        "nominative": "кувейтські динари",
+        "genitive": "кувейтських динарів",
+        "dative": "кувейтським динарам",
+        "accusative": "кувейтські динари",
+        "instrumental": "кувейтськими динарами",
+        "locative": "кувейтських динарах"
+      }
+    }
+  },
+  "KWD.minor": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "філс",
+        "genitive": "філса",
+        "dative": "філсу",
+        "accusative": "філс",
+        "instrumental": "філсом",
+        "locative": "філсі"
+      },
+      "plural": {
+        "nominative": "філси",
+        "genitive": "філсів",
+        "dative": "філсам",
+        "accusative": "філси",
+        "instrumental": "філсами",
+        "locative": "філсах"
+      }
+    }
+  },
+  "thousand": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "тисяча",
+        "genitive": "тисячі",
+        "dative": "тисячі",
+        "accusative": "тисячу",
+        "instrumental": "тисячею",
+        "locative": "тисячі"
+      },
+      "plural": {
+        "nominative": "тисячі",
+        "genitive": "тисяч",
+        "dative": "тисячам",
+        "accusative": "тисячі",
+        "instrumental": "тисячами",
+        "locative": "тисячах"
+      }
+    }
+  },
+  "million": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "мільйон",
+        "genitive": "мільйона",
+        "dative": "мільйону",
+        "accusative": "мільйон",
+        "instrumental": "мільйоном",
+        "locative": "мільйоні"
+      },
+      "plural": {
+        "nominative": "мільйони",
+        "genitive": "мільйонів",
+        "dative": "мільйонам",
+        "accusative": "мільйони",
+        "instrumental": "мільйонами",
+        "locative": "мільйонах"
+      }
+    }
+  },
+  "billion": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "мільярд",
+        "genitive": "мільярда",
+        "dative": "мільярду",
+        "accusative": "мільярд",
+        "instrumental": "мільярдом",
+        "locative": "мільярді"
+      },
+      "plural": {
+        "nominative": "мільярди",
+        "genitive": "мільярдів",
+        "dative": "мільярдам",
+        "accusative": "мільярди",
+        "instrumental": "мільярдами",
+        "locative": "мільярдах"
+      }
+    }
+  },
+  "trillion": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "трильйон",
+        "genitive": "трильйона",
+        "dative": "трильйону",
+        "accusative": "трильйон",
+        "instrumental": "трильйоном",
+        "locative": "трильйоні"
+      },
+      "plural": {
+        "nominative": "трильйони",
+        "genitive": "трильйонів",
+        "dative": "трильйонам",
+        "accusative": "трильйони",
+        "instrumental": "трильйонами",
+        "locative": "трильйонах"
+      }
+    }
+  }
+}

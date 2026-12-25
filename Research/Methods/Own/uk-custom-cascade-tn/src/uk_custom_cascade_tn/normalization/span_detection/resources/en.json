@@ -1,0 +1,20 @@
+{
+  "currencies": ["USD", "GBP"],
+  "quantity_currencies": ["dollar", "dollars", "pound", "pounds", "euro", "euros", "cent", "cents"],
+  "units": ["kg", "km", "cm", "ml"],
+  "quantity_units": [
+    "kg", "g", "mg", "km", "m", "cm", "mm", "l", "ml",
+    "kilogram", "kilograms", "gram", "grams", "meter", "meters", "metre", "metres",
+    "centimeter", "centimeters", "centimetre", "centimetres",
+    "kilometer", "kilometers", "kilometre", "kilometres",
+    "liter", "liters", "litre", "litres", "second", "seconds", "minute", "minutes",
+    "hour", "hours", "watt", "watts", "kilowatt", "kilowatts", "volt", "volts"
+  ],
+  "magnitude_modifiers": {
+    "thousand": 1000, "thousands": 1000, "million": 1000000, "millions": 1000000,
+    "billion": 1000000000, "billions": 1000000000, "trillion": 1000000000000
+  },
+  "dotted_magnitude_modifiers": [],
+  "alphabet": "abcdefghijklmnopqrstuvwxyz",
+  "vowels": "aeiou"
+}

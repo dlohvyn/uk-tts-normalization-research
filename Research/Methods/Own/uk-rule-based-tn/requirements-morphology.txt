@@ -1,0 +1,3 @@
+# Optional external backend; not installed or live-tested in this environment.
+pymorphy3==2.0.6
+pymorphy3-dicts-uk==2.4.1.1.1663094765

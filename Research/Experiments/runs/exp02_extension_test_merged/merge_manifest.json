@@ -1,0 +1,55 @@
+{
+  "split": "extension_test",
+  "inputs_sha256": "86471edf8d91f451a4628114683b71ea505a2cdf39c947e072943a082ba4b712",
+  "record_count": 735,
+  "configs": {
+    "gemma_3_270m_uk_verbalizer": {
+      "source_run_dir": "Research/Experiments/runs/exp02_extension_test_rest",
+      "predictions_sha256": "b245aa78b359130ec6c02e2bdceb72280d737a36dde97706962869032220dc51",
+      "warmup_passes": 0,
+      "measured_passes": 1
+    },
+    "identity": {
+      "source_run_dir": "Research/Experiments/runs/exp02_extension_test_rest",
+      "predictions_sha256": "6c884b8a46e00a3b82581f08097ac858fb00ae5974c4cd9306500e727cfdfcec",
+      "warmup_passes": 0,
+      "measured_passes": 1
+    },
+    "lilnormalizer_uk_v10": {
+      "source_run_dir": "Research/Experiments/runs/exp02_extension_test_full_20261224_084700",
+      "predictions_sha256": "6a77ce9225a645aa47cf6fb1ad4d74d34e57272b16d94885d550ec5f7fee903d",
+      "warmup_passes": 1,
+      "measured_passes": 5
+    },
+    "nemo_uk_deterministic_routed": {
+      "source_run_dir": "Research/Experiments/runs/exp02_extension_test_rest",
+      "predictions_sha256": "4bc9297f6df5bd3c96eae0a7ebad41851f9b0026f7c086871c48bcb953025e6c",
+      "warmup_passes": 0,
+      "measured_passes": 1
+    },
+    "nemo_uk_hybrid_pll": {
+      "source_run_dir": "Research/Experiments/runs/exp02_extension_test_full_20261224_084700",
+      "predictions_sha256": "1693f3663e70b320e59af06db699c7266db13e2f52cdb2b00a61699d36635926",
+      "warmup_passes": 1,
+      "measured_passes": 5
+    },
+    "nemo_uk_hybrid_spacy_pll": {
+      "source_run_dir": "Research/Experiments/runs/exp02_extension_test_rest",
+      "predictions_sha256": "aa72d5fdea1ab52b1905c9fe72c78a89448ca4cbe3127980e25f98b2d22c5139",
+      "warmup_passes": 0,
+      "measured_passes": 1
+    },
+    "nemo_uk_rules": {
+      "source_run_dir": "Research/Experiments/runs/exp02_extension_test_full_20261224_084700",
+      "predictions_sha256": "dfb4fac7715b786ce65db3146c96fbc79f5c37d8eeffef782e5ec042973d97e0",
+      "warmup_passes": 1,
+      "measured_passes": 5
+    },
+    "rule_based": {
+      "source_run_dir": "Research/Experiments/runs/exp02_extension_test_rest",
+      "predictions_sha256": "e65f1154f9afed7e537a8b8eda3ce9a40de3032572c48072cb528568525a271e",
+      "warmup_passes": 0,
+      "measured_passes": 1
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "protocol_id": "pre-test-protocol-v1.0",
+  "suite": "exp03",
+  "split": "core_text_only",
+  "mode": "full",
+  "limit": null,
+  "configs": [
+    "nemo_uk_hybrid_spacy_pll_none"
+  ],
+  "interleaved_block_order": [
+    "nemo_uk_hybrid_spacy_pll_none"
+  ],
+  "init_runs": 3,
+  "warmup_passes": 1,
+  "measured_passes": 5,
+  "seed": 42,
+  "inputs_file": "/Volumes/External/research/dissertation/Research/Data/Datasets/uk-tn-spelling-dataset/standard-core/test/text-only/inputs.jsonl",
+  "started_at": "2026-12-24T08:52:34.532508+00:00",
+  "results": {
+    "nemo_uk_hybrid_spacy_pll_none": {
+      "status": "ok"
+    }
+  },
+  "finished_at": "2026-12-24T09:09:03.555889+00:00"
+}

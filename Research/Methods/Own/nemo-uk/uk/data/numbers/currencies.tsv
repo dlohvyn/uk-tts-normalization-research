@@ -1,0 +1,5 @@
+id	prefix	suffix	major_gender	major_one	major_few	major_many	major_fractional	minor_gender	minor_one	minor_few	minor_many	minor_fractional
+UAH	₴|UAH	₴|UAH|грн	f	гривня	гривні	гривень	гривні	f	копійка	копійки	копійок	копійки
+USD	$|USD	$|USD	m	долар	долари	доларів	долара	m	цент	центи	центів	цента
+EUR	€|EUR	€|EUR	n	євро	євро	євро	євро	m	цент	центи	центів	цента
+PLN	PLN	PLN|zł	m	злотий	злоті	злотих	злотого	m	грош	гроші	грошів	гроша

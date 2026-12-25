@@ -1,0 +1,362 @@
+{
+  "months": [
+    {
+      "id": 1,
+      "forms": {
+        "nominative": "січень",
+        "genitive": "січня",
+        "dative": "січню",
+        "accusative": "січень",
+        "instrumental": "січнем",
+        "locative": "січні"
+      },
+      "aliases_uk": [
+        "січ.",
+        "січ"
+      ],
+      "aliases_en": [
+        "January",
+        "Jan"
+      ]
+    },
+    {
+      "id": 2,
+      "forms": {
+        "nominative": "лютий",
+        "genitive": "лютого",
+        "dative": "лютому",
+        "accusative": "лютий",
+        "instrumental": "лютим",
+        "locative": "лютому"
+      },
+      "aliases_uk": [
+        "лют.",
+        "лют"
+      ],
+      "aliases_en": [
+        "February",
+        "Feb"
+      ]
+    },
+    {
+      "id": 3,
+      "forms": {
+        "nominative": "березень",
+        "genitive": "березня",
+        "dative": "березню",
+        "accusative": "березень",
+        "instrumental": "березнем",
+        "locative": "березні"
+      },
+      "aliases_uk": [
+        "бер.",
+        "бер"
+      ],
+      "aliases_en": [
+        "March",
+        "Mar"
+      ]
+    },
+    {
+      "id": 4,
+      "forms": {
+        "nominative": "квітень",
+        "genitive": "квітня",
+        "dative": "квітню",
+        "accusative": "квітень",
+        "instrumental": "квітнем",
+        "locative": "квітні"
+      },
+      "aliases_uk": [
+        "квіт.",
+        "квіт"
+      ],
+      "aliases_en": [
+        "April",
+        "Apr"
+      ]
+    },
+    {
+      "id": 5,
+      "forms": {
+        "nominative": "травень",
+        "genitive": "травня",
+        "dative": "травню",
+        "accusative": "травень",
+        "instrumental": "травнем",
+        "locative": "травні"
+      },
+      "aliases_uk": [
+        "трав.",
+        "трав"
+      ],
+      "aliases_en": [
+        "May"
+      ]
+    },
+    {
+      "id": 6,
+      "forms": {
+        "nominative": "червень",
+        "genitive": "червня",
+        "dative": "червню",
+        "accusative": "червень",
+        "instrumental": "червнем",
+        "locative": "червні"
+      },
+      "aliases_uk": [
+        "черв.",
+        "черв"
+      ],
+      "aliases_en": [
+        "June",
+        "Jun"
+      ]
+    },
+    {
+      "id": 7,
+      "forms": {
+        "nominative": "липень",
+        "genitive": "липня",
+        "dative": "липню",
+        "accusative": "липень",
+        "instrumental": "липнем",
+        "locative": "липні"
+      },
+      "aliases_uk": [
+        "лип.",
+        "лип"
+      ],
+      "aliases_en": [
+        "July",
+        "Jul"
+      ]
+    },
+    {
+      "id": 8,
+      "forms": {
+        "nominative": "серпень",
+        "genitive": "серпня",
+        "dative": "серпню",
+        "accusative": "серпень",
+        "instrumental": "серпнем",
+        "locative": "серпні"
+      },
+      "aliases_uk": [
+        "серп.",
+        "серп"
+      ],
+      "aliases_en": [
+        "August",
+        "Aug"
+      ]
+    },
+    {
+      "id": 9,
+      "forms": {
+        "nominative": "вересень",
+        "genitive": "вересня",
+        "dative": "вересню",
+        "accusative": "вересень",
+        "instrumental": "вереснем",
+        "locative": "вересні"
+      },
+      "aliases_uk": [
+        "вер.",
+        "вер"
+      ],
+      "aliases_en": [
+        "September",
+        "Sep",
+        "Sept"
+      ]
+    },
+    {
+      "id": 10,
+      "forms": {
+        "nominative": "жовтень",
+        "genitive": "жовтня",
+        "dative": "жовтню",
+        "accusative": "жовтень",
+        "instrumental": "жовтнем",
+        "locative": "жовтні"
+      },
+      "aliases_uk": [
+        "жовт.",
+        "жовт"
+      ],
+      "aliases_en": [
+        "October",
+        "Oct"
+      ]
+    },
+    {
+      "id": 11,
+      "forms": {
+        "nominative": "листопад",
+        "genitive": "листопада",
+        "dative": "листопаду",
+        "accusative": "листопад",
+        "instrumental": "листопадом",
+        "locative": "листопаді"
+      },
+      "aliases_uk": [
+        "лист.",
+        "лист"
+      ],
+      "aliases_en": [
+        "November",
+        "Nov"
+      ]
+    },
+    {
+      "id": 12,
+      "forms": {
+        "nominative": "грудень",
+        "genitive": "грудня",
+        "dative": "грудню",
+        "accusative": "грудень",
+        "instrumental": "груднем",
+        "locative": "грудні"
+      },
+      "aliases_uk": [
+        "груд.",
+        "груд"
+      ],
+      "aliases_en": [
+        "December",
+        "Dec"
+      ]
+    }
+  ],
+  "weekdays": [
+    {
+      "id": 0,
+      "name": "понеділок",
+      "aliases": [
+        "пн",
+        "пн.",
+        "Monday",
+        "Mon",
+        "Mon."
+      ]
+    },
+    {
+      "id": 1,
+      "name": "вівторок",
+      "aliases": [
+        "вт",
+        "вт.",
+        "Tuesday",
+        "Tue",
+        "Tue."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "середа",
+      "aliases": [
+        "ср",
+        "ср.",
+        "Wednesday",
+        "Wed",
+        "Wed."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "четвер",
+      "aliases": [
+        "чт",
+        "чт.",
+        "Thursday",
+        "Thu",
+        "Thu."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "п’ятниця",
+      "aliases": [
+        "пт",
+        "пт.",
+        "Friday",
+        "Fri",
+        "Fri."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "субота",
+      "aliases": [
+        "сб",
+        "сб.",
+        "Saturday",
+        "Sat",
+        "Sat."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "неділя",
+      "aliases": [
+        "нд",
+        "нд.",
+        "Sunday",
+        "Sun",
+        "Sun."
+      ]
+    }
+  ],
+  "calendar_left": [
+    "дата",
+    "зустріч відбудеться",
+    "народився",
+    "народилася",
+    "date",
+    "deadline",
+    "день народження",
+    "датовано"
+  ],
+  "genitive_left": [
+    "до",
+    "від",
+    "після",
+    "зустріч відбудеться",
+    "народився",
+    "народилася",
+    "датовано"
+  ],
+  "accusative_left": [
+    "перенесли на",
+    "запланували на",
+    "на"
+  ],
+  "duration_left": [
+    "тривалість",
+    "тривало",
+    "минуло",
+    "протягом",
+    "за",
+    "вік",
+    "elapsed",
+    "duration"
+  ],
+  "numeric_left": [
+    "значення",
+    "значення параметра",
+    "число",
+    "дріб",
+    "частка",
+    "fraction",
+    "decimal",
+    "параметр",
+    "прочитайте цифри",
+    "послідовність цифр"
+  ],
+  "year_left": [
+    "рік",
+    "year",
+    "календарний рік"
+  ]
+}

@@ -1,0 +1,585 @@
+[
+  {
+    "id": "region",
+    "aliases": [
+      "обл."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "області",
+        "left": "(?:у|в|до|з|із)\\s+[\\w’]+\\s+"
+      },
+      {
+        "output": "обласний",
+        "right": "\\s+центр\\b"
+      },
+      {
+        "output": "область",
+        "left": "[А-ЯІЇЄҐ][а-яіїєґ]+ська\\s+"
+      }
+    ]
+  },
+  {
+    "id": "professor",
+    "aliases": [
+      "проф.",
+      "Проф."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "професор"
+      }
+    ]
+  },
+  {
+    "id": "name",
+    "aliases": [
+      "ім.",
+      "Ім."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "імені"
+      }
+    ]
+  },
+  {
+    "id": "street",
+    "aliases": [
+      "вул.",
+      "Вул."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "вулиця"
+      }
+    ]
+  },
+  {
+    "id": "city",
+    "aliases": [
+      "м.",
+      "М."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "місто",
+        "right": "\\s+[А-ЯІЇЄҐ][а-яіїєґ]+"
+      }
+    ]
+  },
+  {
+    "id": "village_page",
+    "aliases": [
+      "с.",
+      "С."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "село",
+        "right": "\\s+[А-ЯІЇЄҐ][а-яіїєґ]+"
+      },
+      {
+        "output": "сторінка",
+        "left": "(?:див\\.|на)\\s+",
+        "right": "\\s+\\d"
+      }
+    ]
+  },
+  {
+    "id": "year_river",
+    "aliases": [
+      "р."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "річка",
+        "right": "\\s+[А-ЯІЇЄҐ][а-яіїєґ]+"
+      }
+    ]
+  },
+  {
+    "id": "station_article",
+    "aliases": [
+      "ст."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "станція",
+        "right": "\\s+[А-ЯІЇЄҐ][а-яіїєґ]+"
+      },
+      {
+        "output": "стаття",
+        "left": "(?:див\\.|за)\\s+",
+        "right": "\\s+\\d"
+      }
+    ]
+  },
+  {
+    "id": "author",
+    "aliases": [
+      "авт."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "автор",
+        "right": "\\s+[А-ЯІЇЄҐ][а-яіїєґ]+"
+      },
+      {
+        "output": "авторський",
+        "right": "\\s+текст\\b"
+      }
+    ]
+  },
+  {
+    "id": "editor",
+    "aliases": [
+      "ред."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "редакцією",
+        "left": "під\\s+"
+      },
+      {
+        "output": "редактор",
+        "right": "\\s+[А-ЯІЇЄҐ][а-яіїєґ]+"
+      }
+    ]
+  },
+  {
+    "id": "point",
+    "aliases": [
+      "п."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "пункт",
+        "right": "\\s+\\d"
+      },
+      {
+        "output": "пан",
+        "right": "\\s+[А-ЯІЇЄҐ][а-яіїєґ]+"
+      },
+      {
+        "output": "пані",
+        "right": "\\s+[А-ЯІЇЄҐ][а-яіїєґ]+"
+      }
+    ]
+  },
+  {
+    "id": "etc",
+    "aliases": [
+      "т. д.",
+      "т.д."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "так далі",
+        "left": "і\\s+"
+      }
+    ]
+  },
+  {
+    "id": "similar",
+    "aliases": [
+      "т. ін.",
+      "т.ін."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "таке інше",
+        "left": "і\\s+"
+      }
+    ]
+  },
+  {
+    "id": "like",
+    "aliases": [
+      "т. п.",
+      "т.п."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "тому подібне",
+        "left": "і\\s+"
+      }
+    ]
+  },
+  {
+    "id": "others",
+    "aliases": [
+      "ін."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "інші",
+        "left": "та\\s+"
+      }
+    ]
+  },
+  {
+    "id": "acting",
+    "aliases": [
+      "в. о.",
+      "в.о."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "виконувач обов’язків"
+      }
+    ]
+  },
+  {
+    "id": "publisher",
+    "aliases": [
+      "вид-во",
+      "Вид-во"
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "видавництво"
+      }
+    ]
+  },
+  {
+    "id": "institute",
+    "aliases": [
+      "ін-т",
+      "Ін-т"
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "інститут"
+      }
+    ]
+  },
+  {
+    "id": "district",
+    "aliases": [
+      "р-н",
+      "Р-н"
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "район"
+      }
+    ]
+  },
+  {
+    "id": "southwest",
+    "aliases": [
+      "півд.-зах."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "південно-західний",
+        "right": "\\s+(?:напрям|вітер)\\b"
+      }
+    ]
+  },
+  {
+    "id": "northeast",
+    "aliases": [
+      "півн.-сх."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "північно-східний",
+        "right": "\\s+(?:напрям|вітер)\\b"
+      }
+    ]
+  },
+  {
+    "id": "subscriber_box",
+    "aliases": [
+      "а/с"
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "абонентська скринька"
+      }
+    ]
+  },
+  {
+    "id": "bank_account",
+    "aliases": [
+      "р/р"
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "розрахунковий рахунок"
+      }
+    ]
+  },
+  {
+    "id": "tv_channel",
+    "aliases": [
+      "т/к"
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": true,
+    "readings": [
+      {
+        "output": "телеканал",
+        "right": "\\s+[А-ЯІЇЄҐ][а-яіїєґ]+"
+      }
+    ]
+  },
+  {
+    "id": "hryvnia",
+    "aliases": [
+      "грн"
+    ],
+    "language": "uk",
+    "source": "LEXICAL-SYMBOLIC-FOUNDATIONS.md §2; existing Core unit/scale registries (citation to project policy, not independent validation)",
+    "title": false,
+    "readings": [
+      {
+        "output": "гривня"
+      }
+    ]
+  },
+  {
+    "id": "million",
+    "aliases": [
+      "млн"
+    ],
+    "language": "uk",
+    "source": "LEXICAL-SYMBOLIC-FOUNDATIONS.md §2; existing Core unit/scale registries (citation to project policy, not independent validation)",
+    "title": false,
+    "readings": [
+      {
+        "output": "мільйон"
+      }
+    ]
+  },
+  {
+    "id": "billion",
+    "aliases": [
+      "млрд"
+    ],
+    "language": "uk",
+    "source": "LEXICAL-SYMBOLIC-FOUNDATIONS.md §2; existing Core unit/scale registries (citation to project policy, not independent validation)",
+    "title": false,
+    "readings": [
+      {
+        "output": "мільярд"
+      }
+    ]
+  },
+  {
+    "id": "kilogram",
+    "aliases": [
+      "кг"
+    ],
+    "language": "uk",
+    "source": "LEXICAL-SYMBOLIC-FOUNDATIONS.md §2; existing Core unit/scale registries (citation to project policy, not independent validation)",
+    "title": false,
+    "readings": [
+      {
+        "output": "кілограм"
+      }
+    ]
+  },
+  {
+    "id": "centimeter",
+    "aliases": [
+      "см"
+    ],
+    "language": "uk",
+    "source": "LEXICAL-SYMBOLIC-FOUNDATIONS.md §2; existing Core unit/scale registries (citation to project policy, not independent validation)",
+    "title": false,
+    "readings": [
+      {
+        "output": "сантиметр"
+      }
+    ]
+  },
+  {
+    "id": "kilometer",
+    "aliases": [
+      "км"
+    ],
+    "language": "uk",
+    "source": "LEXICAL-SYMBOLIC-FOUNDATIONS.md §2; existing Core unit/scale registries (citation to project policy, not independent validation)",
+    "title": false,
+    "readings": [
+      {
+        "output": "кілометр"
+      }
+    ]
+  },
+  {
+    "id": "hour",
+    "aliases": [
+      "год"
+    ],
+    "language": "uk",
+    "source": "LEXICAL-SYMBOLIC-FOUNDATIONS.md §2; existing Core unit/scale registries (citation to project policy, not independent validation)",
+    "title": false,
+    "readings": [
+      {
+        "output": "година"
+      }
+    ]
+  },
+  {
+    "id": "minute",
+    "aliases": [
+      "хв"
+    ],
+    "language": "uk",
+    "source": "LEXICAL-SYMBOLIC-FOUNDATIONS.md §2; existing Core unit/scale registries (citation to project policy, not independent validation)",
+    "title": false,
+    "readings": [
+      {
+        "output": "хвилина"
+      }
+    ]
+  },
+  {
+    "id": "kopeck",
+    "aliases": [
+      "коп."
+    ],
+    "language": "uk",
+    "source": "LEXICAL-SYMBOLIC-FOUNDATIONS.md §2; existing Core unit/scale registries (citation to project policy, not independent validation)",
+    "title": false,
+    "readings": [
+      {
+        "output": "копійка"
+      }
+    ]
+  },
+  {
+    "id": "thousand",
+    "aliases": [
+      "тис."
+    ],
+    "language": "uk",
+    "source": "ABBREVIATION.md / Ukrainian Orthography §62 (working specification)",
+    "title": false,
+    "readings": [
+      {
+        "output": "тисяча",
+        "right": "\\s+гривень\\b"
+      }
+    ]
+  },
+  {
+    "id": "doctor",
+    "aliases": [
+      "Dr."
+    ],
+    "language": "en",
+    "source": "provisional English development candidate; methodology open item",
+    "title": true,
+    "readings": [
+      {
+        "output": "доктор",
+        "right": "\\s+[A-Z][a-z]+"
+      }
+    ]
+  },
+  {
+    "id": "mister",
+    "aliases": [
+      "Mr."
+    ],
+    "language": "en",
+    "source": "provisional English development candidate; methodology open item",
+    "title": true,
+    "readings": [
+      {
+        "output": "пан",
+        "right": "\\s+[A-Z][a-z]+"
+      }
+    ]
+  },
+  {
+    "id": "professor_en",
+    "aliases": [
+      "Prof."
+    ],
+    "language": "en",
+    "source": "provisional English development candidate; methodology open item",
+    "title": true,
+    "readings": [
+      {
+        "output": "професор",
+        "right": "\\s+[A-Z][a-z]+"
+      }
+    ]
+  }
+]

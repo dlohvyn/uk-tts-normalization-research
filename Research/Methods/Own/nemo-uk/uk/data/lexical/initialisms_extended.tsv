@@ -1,0 +1,20 @@
+surface	spoken	mode	priority	source
+АБВ	а бе ве	SPELL_LETTERS	0	LET-02; approved working example
+ABC	ей бі сі	SPELL_LETTERS	0	LET-02; provisional English names
+Б	бе	SPELL_LETTERS	0	LET-01; candidate reading
+МВФ	ем ве еф	SPELL_LETTERS	0	LET-05; alphabet registry
+HDMI	ейч ді ем ай	SPELL_LETTERS	0	LET-11; provisional English names
+МАГАТЕ	МАГАТЕ	READ_AS_WORD	0	LET-06; working example
+ТЮГом	ТЮГом	READ_AS_WORD	0	LET-07; working example
+КУпАП	КУпАП	READ_AS_WORD	0	LET-08; provisional reading
+КіЖ	КіЖ	READ_AS_WORD	0	LET-08; provisional reading
+ВІЛ	віл	READ_AS_WORD	0	LET-09; provisional reading
+СНІД	снід	READ_AS_WORD	0	LET-09; provisional reading
+ІФ	і еф	SPELL_LETTERS	0	LET-09; provisional reading
+НАНУ	НАНУ	READ_AS_WORD	0	LET-09; provisional reading
+ДА	де а	SPELL_LETTERS	0	LET-09; provisional reading
+МВСУ	ем ве ес у	SPELL_LETTERS	0	LET-09; provisional reading
+H&M	ейч енд ем	READ_AS_WORD	0	LET-10; provisional established name
+AT&T	ей ті енд ті	READ_AS_WORD	0	LET-10; provisional established name
+GBP	джі бі пі	SPELL_LETTERS	0	LET-16; provisional English names
+JPY	джей пі вай	SPELL_LETTERS	0	LET-16; provisional English names

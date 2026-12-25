@@ -1,0 +1,60 @@
+{
+  "protocol_id": "pre-test-protocol-v1.0",
+  "suite": "exp02",
+  "split": "core_text_only",
+  "mode": "full",
+  "limit": null,
+  "configs": [
+    "identity",
+    "rule_based",
+    "nemo_uk_deterministic_routed",
+    "nemo_uk_rules",
+    "nemo_uk_hybrid_pll",
+    "nemo_uk_hybrid_spacy_pll",
+    "lilnormalizer_uk_v10",
+    "gemma_3_270m_uk_verbalizer"
+  ],
+  "interleaved_block_order": [
+    "nemo_uk_rules",
+    "nemo_uk_hybrid_pll",
+    "lilnormalizer_uk_v10",
+    "gemma_3_270m_uk_verbalizer",
+    "nemo_uk_deterministic_routed",
+    "nemo_uk_hybrid_spacy_pll",
+    "identity",
+    "rule_based"
+  ],
+  "init_runs": 3,
+  "warmup_passes": 1,
+  "measured_passes": 5,
+  "seed": 42,
+  "inputs_file": "/Volumes/External/research/dissertation/Research/Data/Datasets/uk-tn-spelling-dataset/standard-core/test/text-only/inputs.jsonl",
+  "started_at": "2026-12-23T21:39:11.848694+00:00",
+  "results": {
+    "nemo_uk_rules": {
+      "status": "ok"
+    },
+    "nemo_uk_hybrid_pll": {
+      "status": "ok"
+    },
+    "lilnormalizer_uk_v10": {
+      "status": "ok"
+    },
+    "gemma_3_270m_uk_verbalizer": {
+      "status": "ok"
+    },
+    "nemo_uk_deterministic_routed": {
+      "status": "ok"
+    },
+    "nemo_uk_hybrid_spacy_pll": {
+      "status": "ok"
+    },
+    "identity": {
+      "status": "ok"
+    },
+    "rule_based": {
+      "status": "ok"
+    }
+  },
+  "finished_at": "2026-12-24T06:21:53.519602+00:00"
+}

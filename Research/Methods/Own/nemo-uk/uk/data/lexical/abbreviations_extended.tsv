@@ -1,0 +1,17 @@
+surface	spoken	mode	priority	source
+т/к	телеканал	EXPAND	0	ABB-06; provisional lexical interpretation
+т/к	телекомпанія	EXPAND	1	ABB-06; provisional lexical alternative
+трлн	трильйон	EXPAND	0	CARDINAL scale registry
+міс.	місяць	EXPAND	0	DURATION registry
+тиж.	тиждень	EXPAND	0	DURATION registry
+дн.	день	EXPAND	0	DURATION registry
+сек	секунда	EXPAND	0	DURATION registry
+мс	мілісекунда	EXPAND	0	DURATION registry
+мг	міліграм	EXPAND	0	MEASURE registry
+км	кілометр	EXPAND	0	MEASURE registry
+см	сантиметр	EXPAND	0	MEASURE registry
+мм	міліметр	EXPAND	0	MEASURE registry
+мл	мілілітр	EXPAND	0	MEASURE registry
+кВт	кіловат	EXPAND	0	MEASURE registry
+рр.	роки	EXPAND	0	DATE range registry
+н. р.	навчальний рік	EXPAND	0	DATE academic-year marker

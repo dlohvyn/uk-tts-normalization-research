@@ -1,0 +1,102 @@
+{
+  "поверх": {
+    "gender": "m",
+    "animate": false,
+    "singular": {
+      "nominative": "поверх",
+      "genitive": "поверху",
+      "dative": "поверху",
+      "accusative": "поверх",
+      "instrumental": "поверхом",
+      "locative": "поверсі"
+    },
+    "plural": {
+      "nominative": "поверхи",
+      "genitive": "поверхів",
+      "dative": "поверхам",
+      "accusative": "поверхи",
+      "instrumental": "поверхами",
+      "locative": "поверхах"
+    }
+  },
+  "розділ": {
+    "gender": "m",
+    "animate": false,
+    "singular": {
+      "nominative": "розділ",
+      "genitive": "розділу",
+      "dative": "розділу",
+      "accusative": "розділ",
+      "instrumental": "розділом",
+      "locative": "розділі"
+    },
+    "plural": {
+      "nominative": "розділи",
+      "genitive": "розділів",
+      "dative": "розділам",
+      "accusative": "розділи",
+      "instrumental": "розділами",
+      "locative": "розділах"
+    }
+  },
+  "кілометр": {
+    "gender": "m",
+    "animate": false,
+    "singular": {
+      "nominative": "кілометр",
+      "genitive": "кілометра",
+      "dative": "кілометру",
+      "accusative": "кілометр",
+      "instrumental": "кілометром",
+      "locative": "кілометрі"
+    },
+    "plural": {
+      "nominative": "кілометри",
+      "genitive": "кілометрів",
+      "dative": "кілометрам",
+      "accusative": "кілометри",
+      "instrumental": "кілометрами",
+      "locative": "кілометрах"
+    }
+  },
+  "місце": {
+    "gender": "n",
+    "animate": false,
+    "singular": {
+      "nominative": "місце",
+      "genitive": "місця",
+      "dative": "місцю",
+      "accusative": "місце",
+      "instrumental": "місцем",
+      "locative": "місці"
+    },
+    "plural": {
+      "nominative": "місця",
+      "genitive": "місць",
+      "dative": "місцям",
+      "accusative": "місця",
+      "instrumental": "місцями",
+      "locative": "місцях"
+    }
+  },
+  "том": {
+    "gender": "m",
+    "animate": false,
+    "singular": {
+      "nominative": "том",
+      "genitive": "тому",
+      "dative": "тому",
+      "accusative": "том",
+      "instrumental": "томом",
+      "locative": "томі"
+    },
+    "plural": {
+      "nominative": "томи",
+      "genitive": "томів",
+      "dative": "томам",
+      "accusative": "томи",
+      "instrumental": "томами",
+      "locative": "томах"
+    }
+  }
+}

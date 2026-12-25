@@ -1,0 +1,69 @@
+{
+  "config_id": "gemma_3_270m_uk_verbalizer",
+  "action": "init_only",
+  "init_seconds": 1.1030160000009346,
+  "init_peak_rss_mib": 415.96875,
+  "init_children_peak_rss_mib": null,
+  "engine_meta": {
+    "adapter": "tts_frontend.GemmaUKAdapter",
+    "source_revision": "6771e190c394f4d83080650a1c4497be53264b97",
+    "revision_source": "git_cli",
+    "model_path": "/Volumes/External/research/dissertation/Code/tts_frontend/.models/gemma-3-270m-uk-verbalizer/gguf/model-f16.gguf",
+    "device": "cpu",
+    "threads": 1,
+    "max_new_tokens": 192,
+    "init_metadata": {
+      "model_id": "skypro1111/gemma-3-270m-uk-verbalizer",
+      "revision": "6771e190c394f4d83080650a1c4497be53264b97",
+      "sha256": "069adb9b5c04ffdd8ace64b810f68e5a05b1ec1e165933a2b240d5eef4c4f370",
+      "preprocessing_hashes": {
+        "digit_router.py": "33b770926294ad491d8a6e524de5c9cd801ffc406d8f373b56e078cc50993553",
+        "bignum_spacing.py": "c2257d5e3a4557196a2641e4f86c929f16198a968ab9a113e9be36c56c8728a1"
+      },
+      "device": "cpu",
+      "threads": 1,
+      "decoding": {
+        "greedy": true,
+        "digit_bias": -100,
+        "max_new_tokens": 192
+      },
+      "preprocessing": {
+        "digit_router": false,
+        "preprocessed_text": "Привіт."
+      },
+      "runtime": {
+        "llama_cpp_python": "0.3.38",
+        "gpu_offload_requested": false
+      },
+      "prompt_tokens": 12,
+      "completion_tokens": 3
+    }
+  },
+  "env": {
+    "python": "3.13.12",
+    "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "cpu_count_logical": 8,
+    "threads_requested": 1,
+    "device_requested": "cpu",
+    "offline_env": {
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    },
+    "thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": null
+    },
+    "packages": {
+      "regex": "2026.9.3",
+      "numpy": "2.5.5",
+      "onnxruntime": "1.32.0",
+      "llama-cpp-python": "0.3.38",
+      "torch": "2.15.0",
+      "tts-frontend-toolkit": "0.2.0"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "protocol_id": "pre-test-protocol-v1.0",
+  "suite": "exp02",
+  "split": "core_metadata_aware",
+  "mode": "full",
+  "limit": null,
+  "configs": [
+    "identity",
+    "rule_based",
+    "nemo_uk_rules",
+    "nemo_uk_hybrid_pll",
+    "nemo_uk_hybrid_spacy_pll",
+    "lilnormalizer_uk_v10"
+  ],
+  "interleaved_block_order": [
+    "nemo_uk_hybrid_pll",
+    "rule_based",
+    "nemo_uk_rules",
+    "nemo_uk_hybrid_spacy_pll",
+    "identity",
+    "lilnormalizer_uk_v10"
+  ],
+  "init_runs": 3,
+  "warmup_passes": 1,
+  "measured_passes": 5,
+  "seed": 42,
+  "inputs_file": "/Volumes/External/research/dissertation/Research/Data/Datasets/uk-tn-spelling-dataset/standard-core/test/metadata-aware/inputs.jsonl",
+  "started_at": "2026-12-24T06:31:17.346100+00:00",
+  "results": {
+    "nemo_uk_hybrid_pll": {
+      "status": "ok"
+    },
+    "rule_based": {
+      "status": "ok"
+    },
+    "nemo_uk_rules": {
+      "status": "ok"
+    },
+    "nemo_uk_hybrid_spacy_pll": {
+      "status": "ok"
+    },
+    "identity": {
+      "status": "ok"
+    },
+    "lilnormalizer_uk_v10": {
+      "status": "ok"
+    }
+  },
+  "finished_at": "2026-12-24T06:46:59.783318+00:00"
+}

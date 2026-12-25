@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "description": "Pinned third-party open-source repositories and pretrained models analyzed and integrated via contract adapters for comparative evaluation. None of these third-party repositories or weights are authored or retrained by the dissertation author.",
+  "model_sha256_lockfile": "Research/Methods/External/models.lock.json",
+  "repositories": [
+    {
+      "name": "lilnormalizer-uk",
+      "kind": "code",
+      "target_path": "Research/Methods/External/lilnormalizer-uk",
+      "url": "https://github.com/skypro1111/lilnormalizer-uk.git",
+      "commit": "f3a087391779db9773f5b2e8683123e28dd6ab01",
+      "license": "MIT / Apache-2.0",
+      "author": "S. Kravchenko (skypro1111)",
+      "role": "Compact distilled span-based Ukrainian text normalizer (v10 code)"
+    },
+    {
+      "name": "lilnormalizer-uk-model",
+      "kind": "model_lfs",
+      "target_path": "Research/Methods/External/lilnormalizer-uk-model",
+      "url": "https://huggingface.co/skypro1111/lilnormalizer-uk",
+      "commit": "fa5345a614b4890d93d2b7f4baccee70e0c00fa0",
+      "license": "Apache-2.0",
+      "author": "S. Kravchenko (skypro1111)",
+      "role": "Pretrained ONNX/PyTorch weights for LilNormalizer-UK (v10)"
+    },
+    {
+      "name": "gemma-3-270m-uk-verbalizer",
+      "kind": "model_lfs",
+      "target_path": "Research/Methods/External/gemma-3-270m-uk-verbalizer",
+      "url": "https://huggingface.co/skypro1111/gemma-3-270m-uk-verbalizer",
+      "commit": "6771e190c394f4d83080650a1c4497be53264b97",
+      "license": "Gemma License",
+      "author": "S. Kravchenko (skypro1111) / Google DeepMind base",
+      "role": "Autoregressive Ukrainian text verbalizer (GGUF F16 / Safetensors)"
+    },
+    {
+      "name": "m2m100-ukr-verbalization",
+      "kind": "model_lfs",
+      "target_path": "Research/Methods/External/m2m100-ukr-verbalization",
+      "url": "https://huggingface.co/skypro1111/m2m100-ukr-verbalization",
+      "commit": "bcb6171313082633a73e344d6616bc482f945030",
+      "license": "MIT",
+      "author": "S. Kravchenko (skypro1111)",
+      "role": "Reserve reference checkpoint (excluded from primary single-thread CPU suite)"
+    },
+    {
+      "name": "lilstressor-uk",
+      "kind": "code",
+      "target_path": "Research/Methods/External/lilstressor-uk",
+      "url": "https://github.com/skypro1111/lilstressor-uk.git",
+      "commit": "3d3952895904e94f25920503de5b51da6c515a95",
+      "license": "Apache-2.0",
+      "author": "S. Kravchenko (skypro1111)",
+      "role": "Compact contextual Ukrainian lexical stress model (v17 code)"
+    },
+    {
+      "name": "lilstressor-uk-model",
+      "kind": "model_lfs",
+      "target_path": "Research/Methods/External/lilstressor-uk-model",
+      "url": "https://huggingface.co/skypro1111/lilstressor-uk",
+      "commit": "9c73870bb46ca8ffc541f27892873f920bb24303",
+      "license": "Apache-2.0",
+      "author": "S. Kravchenko (skypro1111)",
+      "role": "Pretrained ONNX weights for LilStressor-UK (v17)"
+    },
+    {
+      "name": "ukrainian-word-stress",
+      "kind": "code",
+      "target_path": "Research/Methods/External/ukrainian-word-stress",
+      "url": "https://github.com/lang-uk/ukrainian-word-stress.git",
+      "commit": "541d33edf89042913006c50968f91fd48a2b71db",
+      "license": "MIT",
+      "author": "lang-uk",
+      "role": "Dictionary-based Ukrainian lexical stress engine (OnAmbiguity.Skip)"
+    },
+    {
+      "name": "ukrainian-tts-preprocessing",
+      "kind": "code",
+      "target_path": "Research/Methods/External/ukrainian-tts-preprocessing",
+      "url": "https://github.com/lang-uk/ukrainian-tts-preprocessing.git",
+      "commit": "f090a78a2a03fe94840013baafd6073a25dffa47",
+      "license": "MIT",
+      "author": "lang-uk",
+      "role": "Rule-based Ukrainian phonemizer (UkrainianPhonemizer)"
+    },
+    {
+      "name": "phonemizer",
+      "kind": "code",
+      "target_path": "Research/Methods/External/phonemizer",
+      "url": "https://github.com/bootphon/phonemizer.git",
+      "commit": "7fcf1b4631fac4580f94f65b4d6515b9fe276448",
+      "license": "GPL-3.0",
+      "author": "bootphon",
+      "role": "Multilingual G2P wrapper for eSpeak NG (v3.6.0)"
+    },
+    {
+      "name": "lingua-py",
+      "kind": "code",
+      "target_path": "Research/Methods/External/lingua-py",
+      "url": "https://github.com/pemistahl/lingua-py.git",
+      "commit": "754ce21122c083a7200763015fdaf7cda8d85453",
+      "license": "Apache-2.0",
+      "author": "Peter M. Stahl",
+      "role": "Language identification library (v2.2.0)"
+    },
+    {
+      "name": "fasttext",
+      "kind": "code",
+      "target_path": "Research/Methods/External/fasttext",
+      "url": "https://github.com/facebookresearch/fastText.git",
+      "commit": "1142dc4c4ecbc19cc16eee5cdd28472e689267e6",
+      "license": "MIT",
+      "author": "Meta AI Research",
+      "role": "Language identification library"
+    },
+    {
+      "name": "stanza",
+      "kind": "code",
+      "target_path": "Research/Methods/External/stanza",
+      "url": "https://github.com/stanfordnlp/stanza.git",
+      "commit": "53d604d067c507837471354bbee16938585c164b",
+      "license": "Apache-2.0",
+      "author": "Stanford NLP Group",
+      "role": "Sentence and token segmentation library (v1.15.1)"
+    }
+  ],
+  "additional_runtime_models": [
+    {
+      "name": "NVIDIA NeMo Text Processing",
+      "url": "https://github.com/NVIDIA/NeMo-text-processing",
+      "license": "Apache-2.0",
+      "role": "Upstream WFST platform adapted by Research/Methods/Own/nemo-uk"
+    },
+    {
+      "name": "xlm-roberta-base-uk",
+      "url": "https://huggingface.co/ukr-models/xlm-roberta-base-uk",
+      "license": "MIT",
+      "role": "Frozen Ukrainian masked LM encoder used in NeMo-UK hybrid modes"
+    },
+    {
+      "name": "spaCy uk_core_news_sm",
+      "url": "https://spacy.io/models/uk",
+      "license": "MIT",
+      "role": "Ukrainian morphological & dependency parser used in NeMo-UK hard pre-filtering"
+    },
+    {
+      "name": "HolosTTS (onnx-int8)",
+      "url": "https://github.com/patriotyk/HolosTTS",
+      "license": "MIT",
+      "role": "Third-party streaming Ukrainian IPA TTS engine evaluated in EXP-07"
+    },
+    {
+      "name": "ipa-uk",
+      "url": "https://github.com/patriotyk/ipa-uk",
+      "license": "MIT",
+      "role": "Third-party Ukrainian IPA phonemizer used with HolosTTS in EXP-07"
+    },
+    {
+      "name": "Piper uk_UA-ukrainian_tts-medium",
+      "url": "https://huggingface.co/rhasspy/piper-voices",
+      "license": "MIT",
+      "role": "Third-party local Ukrainian ONNX VITS TTS engine evaluated in EXP-07"
+    },
+    {
+      "name": "facebook/mms-tts-ukr",
+      "url": "https://huggingface.co/facebook/mms-tts-ukr",
+      "license": "CC-BY-NC-4.0",
+      "role": "Third-party multilingual PyTorch VITS TTS engine evaluated in EXP-07"
+    },
+    {
+      "name": "openai/whisper-small",
+      "url": "https://huggingface.co/openai/whisper-small",
+      "license": "MIT",
+      "role": "Third-party ASR model used for back-transcription evaluation in EXP-07"
+    }
+  ]
+}

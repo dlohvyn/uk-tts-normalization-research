@@ -1,0 +1,15 @@
+surface	spoken	mode	priority	source
+ЗСУ	зе ес у	SPELL_LETTERS	0	LETTERS.md §3; Ukrainian Orthography §61 (methodology)
+ЗСУ	Збройні Сили України	EXPAND	1	LETTERS.md §3; Ukrainian Orthography §61 (methodology)
+НБУ	ен бе у	SPELL_LETTERS	0	LETTERS.md §3; Ukrainian Orthography §61 (methodology)
+USB	ю ес бі	SPELL_LETTERS	0	LETTERS.md §3; Ukrainian Orthography §61 (methodology)
+НАТО	НАТО	READ_AS_WORD	0	LETTERS.md §3; Ukrainian Orthography §61 (methodology)
+ЮНЕСКО	ЮНЕСКО	READ_AS_WORD	0	LET-06; candidate reading
+КрАЗ	Краз	READ_AS_WORD	0	LETTERS.md §3; Ukrainian Orthography §61 (methodology)
+ЦУМі	ЦУМі	READ_AS_WORD	0	LETTERS.md §3; Ukrainian Orthography §61 (methodology)
+ЦУМу	ЦУМу	READ_AS_WORD	0	LET-07; candidate reading
+USD	ю ес ді	SPELL_LETTERS	0	LET-16; provisional English letter names
+UAH	ю ей ейч	SPELL_LETTERS	0	LET-16; provisional English letter names
+EUR	і ю ар	SPELL_LETTERS	0	LET-16; provisional English letter names
+PIN	пін	READ_AS_WORD	0	LET-11; candidate reading
+ДНК	де ен ка	SPELL_LETTERS	0	LET-11; candidate reading

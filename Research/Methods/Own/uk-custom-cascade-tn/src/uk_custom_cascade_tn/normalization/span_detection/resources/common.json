@@ -1,0 +1,8 @@
+{
+  "currency_codes": [
+    "AED", "AUD", "BRL", "CAD", "CHF", "CNY", "CZK", "DKK", "EUR",
+    "GBP", "GEL", "HUF", "IDR", "ILS", "INR", "ISK", "JPY", "KRW",
+    "KZT", "MDL", "MXN", "NOK", "NZD", "PLN", "RON", "RSD", "RUB",
+    "SEK", "SGD", "THB", "TRY", "UAH", "USD", "UZS", "ZAR"
+  ]
+}

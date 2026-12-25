@@ -1,0 +1,735 @@
+{"id": "tn-ext-test-draft-positive-001", "text": "Адреса доставки — вул. Вербова, 23."}
+{"id": "tn-ext-test-draft-positive-002", "text": "На конверті в полі індексу стоїть 04172."}
+{"id": "tn-ext-test-draft-positive-003", "text": "У формі населений пункт записано як м. Луцьк."}
+{"id": "tn-ext-test-draft-positive-004", "text": "Адресний компонент — кв. 26."}
+{"id": "tn-ext-test-draft-positive-005", "text": "Вікова категорія для відвідувачів — 27+."}
+{"id": "tn-ext-test-draft-positive-006", "text": "Очікувану кількість позначили як ≈46."}
+{"id": "tn-ext-test-draft-positive-007", "text": "Межі цілочислового показника становлять −13–−6."}
+{"id": "tn-ext-test-draft-positive-008", "text": "Для скаляра задано науковий запис 7×10³."}
+{"id": "tn-ext-test-draft-positive-009", "text": "У звіті окремо підбито підсумки за II півріччя 2028."}
+{"id": "tn-ext-test-draft-positive-010", "text": "Перевірку заплановано на 17-й тиждень 2028."}
+{"id": "tn-ext-test-draft-positive-011", "text": "У фінансовому звіті період позначено як FY2030."}
+{"id": "tn-ext-test-draft-positive-012", "text": "Коефіцієнт записано в науковій формі 6,40×10³."}
+{"id": "tn-ext-test-draft-positive-013", "text": "У таблиці з американським числовим форматом наведено 4.20e+5."}
+{"id": "tn-ext-test-draft-positive-014", "text": "Номінальний скаляр із допуском записано як 2,7±0,3."}
+{"id": "tn-ext-test-draft-positive-015", "text": "Верхню межу коефіцієнта задано як ≤4,6."}
+{"id": "tn-ext-test-draft-positive-016", "text": "Для скаляра вказано інтервал −3,8–−1,2."}
+{"id": "tn-ext-test-draft-positive-017", "text": "Тривалість витримки становить 12 хв–2 год."}
+{"id": "tn-ext-test-draft-positive-018", "text": "Зафіксована затримка становила ≈240 мс."}
+{"id": "tn-ext-test-draft-positive-019", "text": "Тривалість записано у форматі годин, хвилин і секунд як 00:04:08,25."}
+{"id": "tn-ext-test-draft-positive-020", "text": "Для тривалості обробки задано інтервал 2 год 10 хв–3 год 25 хв."}
+{"id": "tn-ext-test-draft-positive-021", "text": "У макеті форми поле пошти містить r@example.org."}
+{"id": "tn-ext-test-draft-positive-022", "text": "У налаштуваннях приклад домену має вигляд node.example."}
+{"id": "tn-ext-test-draft-positive-023", "text": "Для перевірки запиту використано адресу https://a.example/?x=7."}
+{"id": "tn-ext-test-draft-positive-024", "text": "У макеті профілю вказано нікнейм @z_4."}
+{"id": "tn-ext-test-draft-positive-025", "text": "Адреса вузла в тестовій мережі — 198.51.100.24."}
+{"id": "tn-ext-test-draft-positive-026", "text": "У полі назви вкладення стоїть notes.csv."}
+{"id": "tn-ext-test-draft-positive-027", "text": "Для дробового показника задано межі −5/8–−1/8."}
+{"id": "tn-ext-test-draft-positive-028", "text": "Частку оцінили як ≈3/4."}
+{"id": "tn-ext-test-draft-positive-029", "text": "У накладній код заявки має вигляд KM-084."}
+{"id": "tn-ext-test-draft-positive-030", "text": "У переліку моделей зазначено ZX 418."}
+{"id": "tn-ext-test-draft-positive-031", "text": "У журналі змін версію програми позначено як v4.2.0."}
+{"id": "tn-ext-test-draft-positive-032", "text": "У переліку стандартів згадано ISO 31000."}
+{"id": "tn-ext-test-draft-positive-033", "text": "У макеті каталогу поле серійного видання містить ISSN 0000-0027."}
+{"id": "tn-ext-test-draft-positive-034", "text": "На схемі роз’єм позначено як HDMI-A."}
+{"id": "tn-ext-test-draft-positive-035", "text": "У журналі реєстрації код має вигляд 004759."}
+{"id": "tn-ext-test-draft-positive-036", "text": "На картці грецьку літеру позначено як ω."}
+{"id": "tn-ext-test-draft-positive-037", "text": "У завданні запропоновано вираз 6÷3."}
+{"id": "tn-ext-test-draft-positive-038", "text": "Умова для змінної записана як x>=4."}
+{"id": "tn-ext-test-draft-positive-039", "text": "Степінь змінної записано як x³."}
+{"id": "tn-ext-test-draft-positive-040", "text": "У прикладі розглянуто вираз √36."}
+{"id": "tn-ext-test-draft-positive-041", "text": "З урахуванням дужок маємо вираз (8−3)×4."}
+{"id": "tn-ext-test-draft-positive-042", "text": "Послідовність дій задано виразом 9−2×3."}
+{"id": "tn-ext-test-draft-positive-043", "text": "Обсяг буфера в двійкових одиницях становить 3 MiB."}
+{"id": "tn-ext-test-draft-positive-044", "text": "Розміри зразка становлять 24×36 мм."}
+{"id": "tn-ext-test-draft-positive-045", "text": "Роздільна здатність дисплея — 2560×1600."}
+{"id": "tn-ext-test-draft-positive-046", "text": "Технічне співвідношення сторін екрана — 7:5."}
+{"id": "tn-ext-test-draft-positive-047", "text": "Розмір із допуском становить 12±0,3 см."}
+{"id": "tn-ext-test-draft-positive-048", "text": "Допустиме навантаження позначено як ≥9 кг."}
+{"id": "tn-ext-test-draft-positive-049", "text": "Температуру вказано в межах −8–+4 °C."}
+{"id": "tn-ext-test-draft-positive-050", "text": "Довжину задано в діапазоні 75 см–2 м."}
+{"id": "tn-ext-test-draft-positive-051", "text": "Концентрацію в таблиці подано як 4 г/100 мл."}
+{"id": "tn-ext-test-draft-positive-052", "text": "У кошторисі суму вказано як 8 CAD."}
+{"id": "tn-ext-test-draft-positive-053", "text": "Вартість продукції за одиницю маси — 42 грн/кг."}
+{"id": "tn-ext-test-draft-positive-054", "text": "Орієнтовна сума платежу — ≈240 грн."}
+{"id": "tn-ext-test-draft-positive-055", "text": "Ціновий коридор у двох валютах задано як 65 USD–90 EUR."}
+{"id": "tn-ext-test-draft-positive-056", "text": "Зміну балансу подано діапазоном −80–−30 грн."}
+{"id": "tn-ext-test-draft-positive-057", "text": "У макеті контактної картки США вказано (415) 555-0138."}
+{"id": "tn-ext-test-draft-positive-058", "text": "У навчальному довіднику умовної служби короткий номер позначено як 113."}
+{"id": "tn-ext-test-draft-positive-059", "text": "Для з’єднання з відділом зазначено доб. 007."}
+{"id": "tn-ext-test-draft-positive-060", "text": "Початок сеансу за всесвітнім часом — 16:20 UTC."}
+{"id": "tn-ext-test-draft-positive-061", "text": "Час у форматі США з часткою секунди — 08:15:06.125."}
+{"id": "tn-ext-test-draft-contrast-001", "text": "Реєстраційний код у картці — 04172."}
+{"id": "tn-ext-test-draft-contrast-002", "text": "У шафі зберігається 26 папок."}
+{"id": "tn-ext-test-draft-contrast-003", "text": "Для гостей видали 21 квиток."}
+{"id": "tn-ext-test-draft-contrast-004", "text": "Зміну показника оцінили як −9."}
+{"id": "tn-ext-test-draft-contrast-005", "text": "У вправі на множення подано 7×10³."}
+{"id": "tn-ext-test-draft-contrast-006", "text": "Відвідувачам відкрили II секцію."}
+{"id": "tn-ext-test-draft-contrast-007", "text": "Код форми у вигаданому реєстрі — FY2024."}
+{"id": "tn-ext-test-draft-contrast-008", "text": "У вправі на множення обчисліть 6,40×10³."}
+{"id": "tn-ext-test-draft-contrast-009", "text": "Масу обмежено значенням ≤4,6 кг."}
+{"id": "tn-ext-test-draft-contrast-010", "text": "Зустріч почнеться о 12:00."}
+{"id": "tn-ext-test-draft-contrast-011", "text": "Частота сигналу становить ≈240 Гц."}
+{"id": "tn-ext-test-draft-contrast-012", "text": "Час доби у форматі США — 00:04:08.25."}
+{"id": "tn-ext-test-draft-contrast-013", "text": "У макеті профілю замість пошти вказано нікнейм @z_4."}
+{"id": "tn-ext-test-draft-contrast-014", "text": "У макеті профілю адресу пошти записано як r@example.org."}
+{"id": "tn-ext-test-draft-contrast-015", "text": "Версію модуля позначено як v198.51.100.24."}
+{"id": "tn-ext-test-draft-contrast-016", "text": "У вправі на ділення обчисліть 3/4."}
+{"id": "tn-ext-test-draft-contrast-017", "text": "Коефіцієнт в американському форматі — 4.2."}
+{"id": "tn-ext-test-draft-contrast-018", "text": "У коробці 4759 деталей."}
+{"id": "tn-ext-test-draft-contrast-019", "text": "У рівнянні розгляньте вираз γ+2."}
+{"id": "tn-ext-test-draft-contrast-020", "text": "На кресленні розміри подано як 5×2 см."}
+{"id": "tn-ext-test-draft-contrast-021", "text": "Площу зразка позначено як 5 м²."}
+{"id": "tn-ext-test-draft-contrast-022", "text": "Для обчислення добутку задано 2560×1600."}
+{"id": "tn-ext-test-draft-contrast-023", "text": "На годиннику 21:09."}
+{"id": "tn-ext-test-draft-contrast-024", "text": "Орієнтовну кількість відвідувачів задано як ≈240."}
+{"id": "tn-ext-test-draft-contrast-025", "text": "У кошику 113 яблук."}
+{"id": "tn-ext-test-draft-contrast-026", "text": "Номер деталі в каталозі — 007."}
+{"id": "tn-ext-test-draft-contrast-027", "text": "Тривалість запису у форматі США — 08:15:06.125."}
+{"id": "tn-ext-test-draft-negative-001", "text": "Поштовий індекс на конверті не читається."}
+{"id": "tn-ext-test-draft-negative-002", "text": "Номер квартири в записці відсутній."}
+{"id": "tn-ext-test-draft-negative-003", "text": "Очікувану кількість поки не визначено."}
+{"id": "tn-ext-test-draft-negative-004", "text": "Фінансовий період у звіті ще не зазначено."}
+{"id": "tn-ext-test-draft-negative-005", "text": "Допуск у примітці не наведено."}
+{"id": "tn-ext-test-draft-negative-006", "text": "Тривалість вимірювання ще невідома."}
+{"id": "tn-ext-test-draft-negative-007", "text": "Адресу електронної пошти не вказано."}
+{"id": "tn-ext-test-draft-negative-008", "text": "Адресу запиту перенесли до журналу."}
+{"id": "tn-ext-test-draft-negative-009", "text": "Назву вкладеного файлу втрачено."}
+{"id": "tn-ext-test-draft-negative-010", "text": "Відомості про версію програми відсутні."}
+{"id": "tn-ext-test-draft-negative-011", "text": "Реєстраційний код ще не присвоєно."}
+{"id": "tn-ext-test-draft-negative-012", "text": "Грецькі літери наведено в додатку."}
+{"id": "tn-ext-test-draft-negative-013", "text": "У розв’язанні потрібно зберегти дужки."}
+{"id": "tn-ext-test-draft-negative-014", "text": "Співвідношення сторін у каталозі не зазначено."}
+{"id": "tn-ext-test-draft-negative-015", "text": "Валюту другої ціни не вказано."}
+{"id": "tn-ext-test-draft-negative-016", "text": "Внутрішній номер не записали."}
+{"id": "tn-ext-test-draft-negative-017", "text": "Час початку за всесвітнім часом невідомий."}
+{"id": "tn-ext-test-draft-positive-062", "text": "У таблиці скаляр подано в науковому записі 8×10⁴."}
+{"id": "tn-ext-test-draft-positive-063", "text": "У файлі з британським форматом скаляр записано як 7.30E-2."}
+{"id": "tn-ext-test-draft-positive-064", "text": "Тривалість фрагмента у форматі годин, хвилин і секунд — 00:01:12,40."}
+{"id": "tn-ext-test-draft-positive-065", "text": "У навчальному каталозі запис цифрового об’єкта має ідентифікатор DOI 10.5555/ab27."}
+{"id": "tn-ext-test-draft-positive-066", "text": "Межі ціни у двох валютах позначено як 45 CAD–60 CHF."}
+{"id": "tn-ext-test-draft-contrast-028", "text": "У списку скорочень «вул.» розгорнуто як «вулиця»."}
+{"id": "tn-ext-test-draft-contrast-029", "text": "Відстань на схемі — 5 м."}
+{"id": "tn-ext-test-draft-contrast-030", "text": "У вправі нерівність записано як x≤46."}
+{"id": "tn-ext-test-draft-contrast-031", "text": "Код тижневого звіту — 0017."}
+{"id": "tn-ext-test-draft-contrast-032", "text": "Версію модуля позначено як v7.30.2."}
+{"id": "tn-ext-test-draft-contrast-033", "text": "Допуск довжини задано як 14±0,6 мм."}
+{"id": "tn-ext-test-draft-contrast-034", "text": "Діапазон температури — −3,8–−1,2 °C."}
+{"id": "tn-ext-test-draft-contrast-035", "text": "Час початку сеансу — 14:10."}
+{"id": "tn-ext-test-draft-contrast-036", "text": "У журналі версій зазначено v8.1.4."}
+{"id": "tn-ext-test-draft-contrast-037", "text": "У макеті домен записано як d.example.org."}
+{"id": "tn-ext-test-draft-contrast-038", "text": "Адреса вебсторінки в макеті — https://e.example.org."}
+{"id": "tn-ext-test-draft-contrast-039", "text": "У вправі на ділення розгляньте 2/5."}
+{"id": "tn-ext-test-draft-contrast-040", "text": "У полі поштового індексу стоїть 06328."}
+{"id": "tn-ext-test-draft-contrast-041", "text": "Довжина деталі — 418 мм."}
+{"id": "tn-ext-test-draft-contrast-042", "text": "Версію програми позначено як v5.0.1."}
+{"id": "tn-ext-test-draft-contrast-043", "text": "У макеті повне посилання має вигляд https://doi.org/10.5555/ab27."}
+{"id": "tn-ext-test-draft-contrast-044", "text": "Окрему літерну назву наведено як USB."}
+{"id": "tn-ext-test-draft-contrast-045", "text": "Граничну масу задано як ≤4 кг."}
+{"id": "tn-ext-test-draft-contrast-046", "text": "У легенді знак «√» пояснено як квадратний корінь."}
+{"id": "tn-ext-test-draft-contrast-047", "text": "Розміри панелі — 6×2 см."}
+{"id": "tn-ext-test-draft-contrast-048", "text": "Роздільна здатність екрана — 1280×800."}
+{"id": "tn-ext-test-draft-contrast-049", "text": "Обсяг файлу — 5 МБ."}
+{"id": "tn-ext-test-draft-contrast-050", "text": "Математичний добуток задано як 24×36."}
+{"id": "tn-ext-test-draft-contrast-051", "text": "Допуск скаляра подано як 2,4±0,2."}
+{"id": "tn-ext-test-draft-contrast-052", "text": "Верхню межу коефіцієнта задано як ≤7."}
+{"id": "tn-ext-test-draft-contrast-053", "text": "Діапазон цілочислового показника — −8–−4."}
+{"id": "tn-ext-test-draft-contrast-054", "text": "Тривалість процедури — 40 хв–1 год."}
+{"id": "tn-ext-test-draft-contrast-055", "text": "Ціну за масу подано як 36 грн/кг."}
+{"id": "tn-ext-test-draft-contrast-056", "text": "Сума в гривнях — 8 грн."}
+{"id": "tn-ext-test-draft-contrast-057", "text": "Витрату пального вказано як 6 л/100 км."}
+{"id": "tn-ext-test-draft-contrast-058", "text": "Ціну встановлено в одній валюті: 90 EUR."}
+{"id": "tn-ext-test-draft-contrast-059", "text": "Зміну маси задано як −80–−30 г."}
+{"id": "tn-ext-test-draft-contrast-060", "text": "Код деталей записано як 202-555-0167."}
+{"id": "tn-ext-test-draft-contrast-061", "text": "Тривалість циклу — 16 год 20 хв."}
+{"id": "tn-ext-test-draft-negative-018", "text": "Адресу доставки продиктували словами: вулиця Лугова, будинок сорок два."}
+{"id": "tn-ext-test-draft-negative-019", "text": "Для відвідувачів, яким виповнилося вісімнадцять, вхід вільний."}
+{"id": "tn-ext-test-draft-negative-020", "text": "Звіт охоплює перше півріччя без уточнення року."}
+{"id": "tn-ext-test-draft-negative-021", "text": "Науковий запис числа пояснено словами без формули."}
+{"id": "tn-ext-test-draft-negative-022", "text": "Тривалість процедури оголосили словами: дві години десять хвилин."}
+{"id": "tn-ext-test-draft-negative-023", "text": "Публічна сторінка має назву «Контакти»."}
+{"id": "tn-ext-test-draft-negative-024", "text": "У переліку стандартів назви наведено без номерів."}
+{"id": "tn-ext-test-draft-negative-025", "text": "Порядок дій пояснено словами без обчислювального запису."}
+{"id": "tn-ext-test-draft-negative-026", "text": "Допуск пояснено словами «плюс-мінус»."}
+{"id": "tn-ext-test-draft-negative-027", "text": "Ціну за кілограм написано словами без скорочень."}
+{"id": "tn-ext-test-draft-positive-067", "text": "Нині у будинку письменника розташований Львівський національний літературно-меморіальний музей Івана Франка (вул. Івана Франка, 152)."}
+{"id": "tn-ext-test-draft-positive-068", "text": "Після закінчення війни до Італії було приєднано Південний Тіроль, Трентіно та м. Трієст з навколишньою зоною."}
+{"id": "tn-ext-test-draft-positive-069", "text": "Реконструкція та оновлення майдану Незалежності в м. Києві також стала знаковою подією, бо утвердила архітектурно-художніми символами новий імідж суверенної України."}
+{"id": "tn-ext-test-draft-positive-070", "text": "Протягом I півріччя 2014 року підприємства Черкащини підтримували зовнішньоторговельні зв'язки з партнерами з 97 країн світу."}
+{"id": "tn-ext-test-draft-positive-071", "text": "На III квартал 1954 року було заплановано відкриття медамбулаторії та дитсадка на 100 місць."}
+{"id": "tn-ext-test-draft-positive-072", "text": "Однак тут уздовж слабо вигнутої стіни апсиди були покладені більші з зеленою поливою плити (70×70 см)."}
+{"id": "tn-ext-test-draft-positive-073", "text": "Будівля збудована на вапняному розчині з цегли 27×14×7 см в «йосифінському» стилі."}
+{"id": "tn-ext-test-draft-positive-074", "text": "Площу розміром 142×129 метрів утворюють 44 будинки та ратуша в центрі."}
+{"id": "tn-ext-test-draft-positive-075", "text": "Сам по собі він не є самостійною валютою, але, тим не менш, має свій код ISO 4217."}
+{"id": "tn-ext-test-draft-positive-076", "text": "Для прикладу розглянемо випадок, коли користувач посилає пошту з машини example.com користувачу за адресою rozhik@example.org."}
+{"id": "tn-ext-test-draft-positive-077", "text": "Ракета стартувала з космічного центру «Наро» на південному узбережжі Південної Кореї о 16:00 за місцевим часом (07:00 GMT)."}
+{"id": "tn-ext-test-draft-positive-078", "text": "У рядку поштового індексу надруковано 08463."}
+{"id": "tn-ext-test-draft-positive-079", "text": "На плані комплексу окремо позначено корп. 9."}
+{"id": "tn-ext-test-draft-positive-080", "text": "Для старшої вікової групи використано позначення 32+."}
+{"id": "tn-ext-test-draft-positive-081", "text": "Орієнтовну кількість місць позначено як ≈63."}
+{"id": "tn-ext-test-draft-positive-082", "text": "Цілочисловий показник змінюється в межах −17–−3."}
+{"id": "tn-ext-test-draft-positive-083", "text": "У плані період позначено як 23-й тиждень 2029."}
+{"id": "tn-ext-test-draft-positive-084", "text": "У звіті фінансовий рік має позначення FY2032."}
+{"id": "tn-ext-test-draft-positive-085", "text": "Коефіцієнт у науковій формі записано як 5,60×10⁴."}
+{"id": "tn-ext-test-draft-positive-086", "text": "Для скаляра наведено діапазон −4,7–−2,1."}
+{"id": "tn-ext-test-draft-positive-087", "text": "Тривалість перевірки становить 25 хв–3 год."}
+{"id": "tn-ext-test-draft-positive-088", "text": "Інтервал обробки задано як 3 год 20 хв–4 год 45 хв."}
+{"id": "tn-ext-test-draft-positive-089", "text": "У вигаданому профілі нікнейм має вигляд @q_6."}
+{"id": "tn-ext-test-draft-positive-090", "text": "У схемі тестової мережі вузол має адресу 203.0.113.28."}
+{"id": "tn-ext-test-draft-positive-091", "text": "Назву файлу у звіті вказано як index.xml."}
+{"id": "tn-ext-test-draft-positive-092", "text": "Для дробового показника задано межі −7/10–−2/10."}
+{"id": "tn-ext-test-draft-positive-093", "text": "Частку в описі позначено як ≈5/8."}
+{"id": "tn-ext-test-draft-positive-094", "text": "У картці заявки код записано як LM-296."}
+{"id": "tn-ext-test-draft-positive-095", "text": "У переліку моделей зазначено NP 529."}
+{"id": "tn-ext-test-draft-positive-096", "text": "Код у журналі реєстрації має вигляд 000846."}
+{"id": "tn-ext-test-draft-positive-097", "text": "З урахуванням дужок вираз має вигляд (9−4)×3."}
+{"id": "tn-ext-test-draft-positive-098", "text": "Температурний інтервал задано як −12–+3 °C."}
+{"id": "tn-ext-test-draft-positive-099", "text": "Зміну балансу задано як −120–−45 грн."}
+{"id": "tn-ext-test-draft-positive-100", "text": "У макеті контактної картки США стоїть (617) 555-0162."}
+{"id": "tn-ext-test-draft-positive-101", "text": "ISO 639 складається з шести частин."}
+{"id": "tn-ext-test-draft-positive-102", "text": "Європейською нормою кодування транспондера є ISO 11784."}
+{"id": "tn-ext-test-draft-positive-103", "text": "Трилітерні коди складені, як правило, з дволітерного коду країни згідно зі стандартом ISO 3166-1 та першої літери латинської назви валюти."}
+{"id": "tn-ext-test-draft-positive-104", "text": "Відтепер система функціонує на базі міжнародного стандарту ISO 20022."}
+{"id": "tn-ext-test-draft-positive-105", "text": "Міжнародний стандарт IEC 80000-13 кодифікував це загальне визначення."}
+{"id": "tn-ext-test-draft-positive-106", "text": "Було відновлено підтримку Java 7 та Java Access Bridge v2.0.3."}
+{"id": "tn-ext-test-draft-positive-107", "text": "Головний осередок ЮНЕСКО знаходиться в м. Парижі (Франція)."}
+{"id": "tn-ext-test-draft-positive-108", "text": "Осередки Пласту існували у м. Кіцмані, Вижниці та Вашківцях."}
+{"id": "tn-ext-test-draft-positive-109", "text": "Спортивним вихованням молоді району займається Борзнянська районна дитячо-юнацька спортивна школа (м. Борзна, вул. Красносільського, 33)."}
+{"id": "tn-ext-test-draft-positive-110", "text": "Адреса школи: вул. Романа Шухевича 5, Новояворівськ, Львівська область."}
+{"id": "tn-ext-test-draft-positive-111", "text": "Свіжі непророслі кореневища висаджують вручну квадратно-гніздовим (45×45 см) способом."}
+{"id": "tn-ext-test-draft-positive-112", "text": "Кістяна пластина (10×10 см) імітує голову бика з потужними рогами."}
+{"id": "tn-ext-test-draft-positive-113", "text": "Пристрій мав відносно малі габарити (130×50×26мм) і порівняно невелику вагу (169г)."}
+{"id": "tn-ext-test-draft-positive-114", "text": "З 5 вересня 2016 року телеканал здійснює мовлення у форматі 16:9."}
+{"id": "tn-ext-test-draft-positive-115", "text": "Здійснено перехід на єдиний для всіх екстрених служб номер 112."}
+{"id": "tn-ext-test-draft-positive-116", "text": "Мефона має дві чітко виражені області альбедо зі значеннями 0,61±0,06 і 0,7±0,03."}
+{"id": "tn-ext-test-draft-positive-117", "text": "Перше редагування в неанглійській частині Вікіпедії зафіксовано в каталонському розділі о 21:07 UTC 16 березня 2001 року."}
+{"id": "tn-ext-test-draft-negative-028", "text": "У полі «Місто» зазначено Чернівці."}
+{"id": "tn-ext-test-draft-negative-029", "text": "Межі від’ємного діапазону продиктували словами, від мінус дев’яти до мінус чотирьох."}
+{"id": "tn-ext-test-draft-negative-030", "text": "Коефіцієнт записали словами: дев’ять помножити на десять у п’ятому степені."}
+{"id": "tn-ext-test-draft-negative-031", "text": "Подію заплановано на сімнадцятий тиждень року."}
+{"id": "tn-ext-test-draft-negative-032", "text": "Число подано словами: сім цілих тридцять сотих помножити на десять у степені мінус два."}
+{"id": "tn-ext-test-draft-negative-033", "text": "Затримку оцінено приблизно у дві хвилини."}
+{"id": "tn-ext-test-draft-negative-034", "text": "Від трьох годин двадцяти хвилин до чотирьох годин сорока п’яти хвилин триватиме обробка."}
+{"id": "tn-ext-test-draft-negative-035", "text": "Під час розмови нікнейм вимовили як «к’ю шість»."}
+{"id": "tn-ext-test-draft-negative-036", "text": "Адресу вузла продиктували словами: два нуль три крапка нуль крапка сто тринадцять крапка двадцять вісім."}
+{"id": "tn-ext-test-draft-negative-037", "text": "Межі дробового діапазону назвали словами, від однієї другої до трьох четвертих."}
+{"id": "tn-ext-test-draft-negative-038", "text": "Частка дорівнює приблизно двом третім."}
+{"id": "tn-ext-test-draft-negative-039", "text": "Код заявки продиктували словами: ел ем два дев’ять шість."}
+{"id": "tn-ext-test-draft-negative-040", "text": "На запитання про модель пристрою відповіли словами «п’ята серія»."}
+{"id": "tn-ext-test-draft-negative-041", "text": "На схемі тип роз’єму описано словами «універсальна послідовна шина»."}
+{"id": "tn-ext-test-draft-negative-042", "text": "Ікс менший за сім або дорівнює йому."}
+{"id": "tn-ext-test-draft-negative-043", "text": "Квадратний корінь із дев’яти дорівнює трьом."}
+{"id": "tn-ext-test-draft-negative-044", "text": "Температура коливалася від мінус восьми до плюс двох градусів Цельсія."}
+{"id": "tn-ext-test-draft-negative-045", "text": "Витрата пального становить п’ять літрів на сто кілометрів."}
+{"id": "tn-ext-test-draft-negative-046", "text": "Баланс змінився на мінус п’ятдесят гривень."}
+{"id": "tn-ext-test-draft-negative-047", "text": "Час старту назвали словами: дев’ята година тридцять хвилин і чотири цілих триста сімдесят п’ять тисячних секунди."}
+{"id": "tn-ext-test-draft-positive-118", "text": "Для скаляра використано науковий запис 9×10⁵."}
+{"id": "tn-ext-test-draft-positive-119", "text": "У журналі вимірювань коефіцієнт у науковому форматі записано як 6.40E-3."}
+{"id": "tn-ext-test-draft-positive-120", "text": "Для заставки вказано тривалість 00:03:18,25 у форматі годин, хвилин і секунд."}
+{"id": "tn-ext-test-draft-positive-121", "text": "У навчальному каталозі книжковий номер має форму ISBN 9780000000552."}
+{"id": "tn-ext-test-draft-positive-122", "text": "Межі ціни у двох валютах наведено як 70 CAD–85 EUR."}
+{"id": "tn-ext-test-draft-positive-123", "text": "Затримка під час запуску становила ≈350 мс."}
+{"id": "tn-ext-test-draft-positive-124", "text": "У тестовому запиті наведено адресу https://g.example/?p=9#t."}
+{"id": "tn-ext-test-draft-positive-125", "text": "У вправі на ділення наведено 11÷4."}
+{"id": "tn-ext-test-draft-positive-126", "text": "Розмір буфера у двійкових одиницях становить 9 GiB."}
+{"id": "tn-ext-test-draft-positive-127", "text": "У форматі США час із часткою секунди записано як 09:30:04.375."}
+{"id": "tn-ext-test-draft-positive-128", "text": "Проте ці коди не можуть використовуватися як теги, якщо відповідна мова має дволітерний код відповідно до стандарту ISO 639-1."}
+{"id": "tn-ext-test-draft-positive-129", "text": "Об'єктом класифікації є національні валюти зазначених у міжнародному стандарті ДСТУ ISO 3166 держав світу."}
+{"id": "tn-ext-test-draft-positive-130", "text": "В Сквирі діє дитяча школа мистецтв і музична школа (вул. Богачевського, 66)."}
+{"id": "tn-ext-test-draft-positive-131", "text": "Музей розташований за адресою: Суми, вул. Герасима Кондратьєва, 2."}
+{"id": "tn-ext-test-draft-positive-132", "text": "Сингонія тетрагональна. Густина 2350±20 кг/м³. Твердість 4,5-5,5. Кристали таблитчасті, стовпчасті. Структура субшарувата."}
+{"id": "tn-ext-test-draft-positive-133", "text": "Городок має городище «Замчисько» овальної форми 30×70 м, площею, яке оточено великим валом."}
+{"id": "tn-ext-test-draft-positive-134", "text": "Михайло Тимняк виїжджаючи у службове відрядження у Москву взяв обов'язок його отримати (ISSN 0869-2378)."}
+{"id": "tn-ext-test-draft-negative-048", "text": "Значення коефіцієнта не менше шести цілих двох десятих."}
+{"id": "tn-ext-test-draft-negative-049", "text": "Скаляр змінювався від мінус чотирьох цілих семи десятих до мінус двох цілих однієї десятої."}
+{"id": "tn-ext-test-draft-negative-050", "text": "Книжковий номер записали словами: дев’ять сім вісім, шість один сім."}
+{"id": "tn-ext-test-draft-negative-051", "text": "До семи додали чотири й поділили результат на два."}
+{"id": "tn-ext-test-draft-negative-052", "text": "Квадрат ікса у вправі дорівнює дев’яти."}
+{"id": "tn-ext-test-draft-negative-053", "text": "Для кешу потрібно шістнадцять мебібайтів пам’яті."}
+{"id": "tn-ext-test-draft-negative-054", "text": "Габарити зразка продиктували словами: п’ятнадцять на двадцять п’ять на сорок міліметрів."}
+{"id": "tn-ext-test-draft-negative-055", "text": "Роздільна здатність дисплея — три тисячі вісімсот сорок на дві тисячі сто шістдесят."}
+{"id": "tn-ext-test-draft-negative-056", "text": "Маса зразка не перевищує одинадцяти кілограмів."}
+{"id": "tn-ext-test-draft-negative-057", "text": "Довжина становить від шістдесяти п’яти сантиметрів до двох метрів."}
+{"id": "tn-ext-test-draft-negative-058", "text": "Суму в кошторисі назвали словами: двадцять сім канадських доларів."}
+{"id": "tn-ext-test-draft-negative-059", "text": "Орієнтовна ціна становить близько трьохсот десяти гривень."}
+{"id": "tn-ext-test-draft-negative-060", "text": "Американський номер продиктували словами: двісті шість, п’ятсот п’ятдесят п’ять, нуль один вісімдесят чотири."}
+{"id": "tn-ext-test-draft-negative-061", "text": "Номер екстреної служби в оголошенні вимовили словами: сто дванадцять."}
+{"id": "tn-ext-test-draft-positive-135", "text": "У квитанції адресу вказано як вул. Калинова, 18А."}
+{"id": "tn-ext-test-draft-positive-136", "text": "Майстерня на схемі має адресу вул. Озерна, 7."}
+{"id": "tn-ext-test-draft-positive-137", "text": "У полі поштового індексу залишили початковий нуль у записі 07284."}
+{"id": "tn-ext-test-draft-positive-138", "text": "Пункт призначення в маршрутному листі — м. Ужгород."}
+{"id": "tn-ext-test-draft-positive-139", "text": "У графі населеного пункту надруковано с. Діброва."}
+{"id": "tn-ext-test-draft-positive-140", "text": "Для доставки вказано кв. 48Б."}
+{"id": "tn-ext-test-draft-positive-141", "text": "У таблиці групу за віком позначено як 48+ років."}
+{"id": "tn-ext-test-draft-positive-142", "text": "Мінімальну кількість місць визначено як ≥76."}
+{"id": "tn-ext-test-draft-positive-143", "text": "Показник у журналі змінювався в межах −24–−9."}
+{"id": "tn-ext-test-draft-positive-144", "text": "Підсумок підготували за III квартал 2034."}
+{"id": "tn-ext-test-draft-positive-145", "text": "У звіті окремо показано I півріччя 2036."}
+{"id": "tn-ext-test-draft-positive-146", "text": "Перевірку заплановано на 31-й тиждень 2036."}
+{"id": "tn-ext-test-draft-positive-147", "text": "У фінансовому плані період позначено кодом FY2037."}
+{"id": "tn-ext-test-draft-positive-148", "text": "Для коефіцієнта подано науковий запис 4,30×10²."}
+{"id": "tn-ext-test-draft-positive-149", "text": "Номінальне значення скаляра з допуском — 0,84±0,02."}
+{"id": "tn-ext-test-draft-positive-150", "text": "У протоколі скаляр із допуском записано як 8,20±0,05."}
+{"id": "tn-ext-test-draft-positive-151", "text": "Для відбору значень установлено умову >1,75."}
+{"id": "tn-ext-test-draft-positive-152", "text": "У підсумку скаляр позначено як ≈0,036."}
+{"id": "tn-ext-test-draft-positive-153", "text": "Скаляр змінювався в межах −6,25–−3,75."}
+{"id": "tn-ext-test-draft-positive-154", "text": "Тривалість фрагмента лежить у межах 35 с–2 хв."}
+{"id": "tn-ext-test-draft-positive-155", "text": "Затримку відповіді оцінили як ≈420 мс."}
+{"id": "tn-ext-test-draft-positive-156", "text": "Обробка тривала в межах 1 год 15 хв–2 год 35 хв."}
+{"id": "tn-ext-test-draft-positive-157", "text": "Адресу для навчального листа записано як m4@example.net."}
+{"id": "tn-ext-test-draft-positive-158", "text": "У макеті контактів для лабораторії вказано lab.notes@example.net."}
+{"id": "tn-ext-test-draft-positive-159", "text": "Домен навчального порталу в макеті — docs.example.net."}
+{"id": "tn-ext-test-draft-positive-160", "text": "Повну адресу демонстраційної сторінки подано як https://h.example.org."}
+{"id": "tn-ext-test-draft-positive-161", "text": "У прикладі запиту використано https://b.example/?q=4#s."}
+{"id": "tn-ext-test-draft-positive-162", "text": "Для вигаданого профілю вказано нікнейм @m_8."}
+{"id": "tn-ext-test-draft-positive-163", "text": "У схемі тестової мережі адресу вузла задано як 192.0.2.47."}
+{"id": "tn-ext-test-draft-positive-164", "text": "У журналі вкладень назву файлу записано як report.json."}
+{"id": "tn-ext-test-draft-positive-165", "text": "Дробовий показник змінювався в межах −9/16–−3/16."}
+{"id": "tn-ext-test-draft-positive-166", "text": "Приблизну частку позначено як ≈7/12."}
+{"id": "tn-ext-test-draft-positive-167", "text": "У картці реєстрації номер заявки має вигляд RF-573."}
+{"id": "tn-ext-test-draft-positive-168", "text": "У переліку обладнання модель стенда позначено як TR 684."}
+{"id": "tn-ext-test-draft-positive-169", "text": "Версію модуля в журналі оновлень зазначено як v6.0.2."}
+{"id": "tn-ext-test-draft-positive-170", "text": "Пакет оновлення має версію v12.0.4."}
+{"id": "tn-ext-test-draft-positive-171", "text": "У покажчику стандартів є запис ISO 45001."}
+{"id": "tn-ext-test-draft-positive-172", "text": "На схемі інтерфейсу роз’єм позначено як USB-A."}
+{"id": "tn-ext-test-draft-positive-173", "text": "У каталозі тип інтерфейсу вказано як USB-B."}
+{"id": "tn-ext-test-draft-positive-174", "text": "Код замовлення в реєстрі має вигляд 007284."}
+{"id": "tn-ext-test-draft-positive-175", "text": "У вправі на читання грецьких літер наведено знак ξ."}
+{"id": "tn-ext-test-draft-positive-176", "text": "Грецьку літеру ψ у зразку названо окремо."}
+{"id": "tn-ext-test-draft-positive-177", "text": "У бібліографічному покажчику стандарт позначено як IEC 61508."}
+{"id": "tn-ext-test-draft-positive-178", "text": "У вправі на додавання наведено вираз 13+8."}
+{"id": "tn-ext-test-draft-positive-179", "text": "Нерівність у завданні має вигляд y≤−6."}
+{"id": "tn-ext-test-draft-positive-180", "text": "Для порівняння змінної записано умову a>12."}
+{"id": "tn-ext-test-draft-positive-181", "text": "У прикладі зі степенями записано y²."}
+{"id": "tn-ext-test-draft-positive-182", "text": "Четвертий степінь змінної в умові має вигляд z⁴."}
+{"id": "tn-ext-test-draft-positive-183", "text": "Під знаком квадратного кореня стоїть число у виразі √144."}
+{"id": "tn-ext-test-draft-positive-184", "text": "У вправі потрібно прочитати вираз √121."}
+{"id": "tn-ext-test-draft-positive-185", "text": "Згруповані дії у виразі записано як (6+3)×4."}
+{"id": "tn-ext-test-draft-positive-186", "text": "Порядок дій у вправі задає вираз 5+4×7."}
+{"id": "tn-ext-test-draft-positive-187", "text": "Для читання без обчислення подано 18−6÷2."}
+{"id": "tn-ext-test-draft-positive-188", "text": "Для кешу виділено обсяг 14 KiB."}
+{"id": "tn-ext-test-draft-positive-189", "text": "Формат відбитка становить 18×27 см."}
+{"id": "tn-ext-test-draft-positive-190", "text": "Габарити пластини задано як 12×16×4 мм."}
+{"id": "tn-ext-test-draft-positive-191", "text": "Роздільна здатність панелі становить 2304×1440."}
+{"id": "tn-ext-test-draft-positive-192", "text": "У меню дисплея обрано роздільну здатність 2880×1800."}
+{"id": "tn-ext-test-draft-positive-193", "text": "Для широкого екрана задано співвідношення сторін 32:9."}
+{"id": "tn-ext-test-draft-positive-194", "text": "Співвідношення сторін дисплея в технічному описі — 18:9."}
+{"id": "tn-ext-test-draft-positive-195", "text": "Довжину з допуском у кресленні подано як 45±2 мм."}
+{"id": "tn-ext-test-draft-positive-196", "text": "Ширину з допуском записано як 8±0,2 см."}
+{"id": "tn-ext-test-draft-positive-197", "text": "Граничну масу вантажу задано як ≤14 кг."}
+{"id": "tn-ext-test-draft-positive-198", "text": "Висоту конструкції в описі оцінено як ≈2,5 м."}
+{"id": "tn-ext-test-draft-positive-199", "text": "Робочий інтервал температур указано як −15–+6 °C."}
+{"id": "tn-ext-test-draft-positive-200", "text": "Діапазон довжини в описі задано як 40 см–1,5 м."}
+{"id": "tn-ext-test-draft-positive-201", "text": "Відстань до позначки змінюється в межах 3 м–2 км."}
+{"id": "tn-ext-test-draft-positive-202", "text": "Витрату пального в журналі записано як 9 л/100 км."}
+{"id": "tn-ext-test-draft-positive-203", "text": "Концентрацію розчину подано як 2 г/100 мл."}
+{"id": "tn-ext-test-draft-positive-204", "text": "У кошторисі суму зазначено як 37 CAD."}
+{"id": "tn-ext-test-draft-positive-205", "text": "У рахунку вказано суму 64 CHF."}
+{"id": "tn-ext-test-draft-positive-206", "text": "Ціну рідини подано як 18 грн/л."}
+{"id": "tn-ext-test-draft-positive-207", "text": "У прайсі ціну за масу зазначено як 68 грн/кг."}
+{"id": "tn-ext-test-draft-positive-208", "text": "Нижню межу оплати в умовах задано як ≥75 грн."}
+{"id": "tn-ext-test-draft-positive-209", "text": "Попередню вартість доставки позначено як ≈190 грн."}
+{"id": "tn-ext-test-draft-positive-210", "text": "Діапазон зміни балансу позначено як −95–−20 грн."}
+{"id": "tn-ext-test-draft-positive-211", "text": "У макеті контактної картки США наведено номер (303) 555-0186."}
+{"id": "tn-ext-test-draft-positive-212", "text": "У довіднику рятувальної служби короткий номер указано як 101."}
+{"id": "tn-ext-test-draft-positive-213", "text": "У пам’ятці швидкої допомоги номер для виклику наведено як 103."}
+{"id": "tn-ext-test-draft-positive-214", "text": "Для внутрішнього з’єднання вказано доб. 046."}
+{"id": "tn-ext-test-draft-positive-215", "text": "У картці внутрішньої лінії записано доб. 082."}
+{"id": "tn-ext-test-draft-positive-216", "text": "Час сеансу з поясом указано як 07:25 UTC+05:30."}
+{"id": "tn-ext-test-draft-positive-217", "text": "У програмі події час позначено як 18:40 GMT."}
+{"id": "tn-ext-test-draft-positive-218", "text": "У британському форматі момент старту записано як 10:24:07.250."}
+{"id": "tn-ext-test-complex-001", "text": "На пересилання відвели 35 хв, а маса пакунка становить 4 кг."}
+{"id": "tn-ext-test-complex-002", "text": "У квитанції сума становить 275 грн, номер замовлення — KV-842."}
+{"id": "tn-ext-test-complex-003", "text": "Файл summary.csv містить звіт за 18.06.2026."}
+{"id": "tn-ext-test-complex-004", "text": "У вправі перевіряють умову x<8. Довжина відрізка за умовою — 17 см."}
+{"id": "tn-ext-test-complex-005", "text": "Засідання призначено на 21.07.2026 о 09:15 у м. Чернігові."}
+{"id": "tn-ext-test-complex-006", "text": "Для зразка вказано розмір 24×38 мм, масу 6 г і ціну 85 грн."}
+{"id": "tn-ext-test-complex-007", "text": "Імпортер відкрив файл table.json, після чого створив запис із кодом AB-936 обсягом 12 MiB."}
+{"id": "tn-ext-test-complex-008", "text": "У вправі подано вираз 7+3×2, дріб 3/8 і десяткове число 0,375."}
+{"id": "tn-ext-test-complex-009", "text": "Адреса доставки — м. Суми, вул. Троїцька, 41. Дата — 08.09.2026, плата — 320 грн."}
+{"id": "tn-ext-test-complex-010", "text": "Тестовий сеанс тривав 4 хв, середня затримка становила ≈280 мс. Буфер займав 13 GiB, а файл — 640 МБ."}
+{"id": "tn-ext-test-complex-011", "text": "Для дисплея вказано роздільну здатність 2048×1280 зі співвідношенням 8:5. Час перевірки — 11:25 UTC, версія програми — v5.8.2."}
+{"id": "tn-ext-test-complex-012", "text": "Номер заявки — QF-317, дата — 04.10.2026. У формі вказано 28 місць і суму 1 260 грн. Підтвердження надішліть на orders@example.org."}
+{"id": "tn-ext-test-complex-013", "text": "У повідомленні час початку — 16:45, тривалість — 1 год 20 хв. Передбачено 36 місць, ціна участі — 95 грн, гранична маса набору — 2,8 кг."}
+{"id": "tn-ext-test-complex-014", "text": "Дата листа — 03.11.2026. У ньому згадано версію v3.7.1, файл manifest.json, адресу https://portal.example.org і скриньку help@example.org."}
+{"id": "tn-ext-test-complex-015", "text": "У запрошенні дата — 15.08.2026, час — 10:30, адреса — м. Вінниця, вул. Соборна, 19. Вартість участі — 240 грн, тривалість — 2 год."}
+{"id": "tn-ext-test-complex-016", "text": "Для партії з кодом LT-508 прийнято 24 пакунки масою 3,5 кг кожен. У кошторисі вказано 420 грн за пакунок. Доставка триватиме 2–4 дні після запуску о 08:15."}
+{"id": "tn-ext-test-complex-017", "text": "У протоколі від 11.12.2026 версію v4.6.0 перевіряли на дисплеї 2880×1620 зі співвідношенням 16:9. О 13:40 UTC збережено metrics.csv у каталозі https://logs.example.org/run."}
+{"id": "tn-ext-test-complex-018", "text": "Дата лабораторного запису — 23.09.2026, час — 07:50 UTC+02:00. Зразок із кодом AB-694 займає 16 MiB у сховищі. Температурний інтервал становить −4–+3 °C, допуск розміру — 12±0,4 мм. Плата — 180 грн, контактна скринька — lab@example.org."}
+{"id": "tn-ext-test-complex-019", "text": "У звіті за II квартал 2027 витрати становили 735 грн."}
+{"id": "tn-ext-test-complex-020", "text": "У полі «Поштовий індекс» зазначено 01038, у полі «Квартира» — кв. 27."}
+{"id": "tn-ext-test-complex-021", "text": "Показник навантаження задано як ≤18,4, а допуск коефіцієнта — 0,6±0,1."}
+{"id": "tn-ext-test-complex-022", "text": "Для офісу у Сполучених Штатах вказано (212) 555-0163. Час дзвінка — 09:20 UTC."}
+{"id": "tn-ext-test-complex-023", "text": "У файлі queue.json збережено заявку з кодом QT-581 на 670 грн."}
+{"id": "tn-ext-test-complex-024", "text": "У плані випробувань тривалість становить 35 хв–2 год, затримка — ≈460 мс, значення коефіцієнта — −0,7–+1,2."}
+{"id": "tn-ext-test-complex-025", "text": "На графіку позначено значення ≈3/7, а у вправі пропонують порівняти a³ і √19."}
+{"id": "tn-ext-test-complex-026", "text": "Код реєстрації — 004730. У файлі rates.csv ціна — 48 грн/кг."}
+{"id": "tn-ext-test-complex-027", "text": "Адреса відправлення — м. Тернопіль, вул. Ковельська, 36, 46016, кв. 52."}
+{"id": "tn-ext-test-complex-028", "text": "У тесті задано коефіцієнти 6×10⁴ та 2,40×10³, межі сигналу — −7–−3, кількість запусків — 14+."}
+{"id": "tn-ext-test-complex-029", "text": "На кресленні деталь має розмір 18×27×45 мм і допуск 9±0,3 мм. В описі дисплея вказано 1920×1200 та 16:10."}
+{"id": "tn-ext-test-complex-030", "text": "У формулі 2×(5+7) спочатку виконують дію в дужках. Перевірте умову x≥6, дріб 5/9 і десяткове число 0,25. Час перевірки — 12:40."}
+{"id": "tn-ext-test-complex-031", "text": "Розмір обладнання — 32×48 см, маса — 14 кг, межа показника — ≤6,8. Тривалість сеансу — 1 год–2 год 30 хв, початок — 17:10."}
+{"id": "tn-ext-test-complex-032", "text": "У журналі вказано адресу https://status.example.org/check?node=4#log, файл trace.log і версію v6.2.4. Підтвердження надіслано на desk@example.net, номер звернення — SM-729."}
+{"id": "tn-ext-test-complex-033", "text": "Код рахунку — RK-863, фінансовий період — FY2029. Сума — 80 CAD, межі коригування — −120–+80 грн, строк обробки — 45 хв–2 год. Внутрішній телефон — доб. 0073."}
+{"id": "tn-ext-test-complex-034", "text": "Грецька літера для параметра — φ. У вправі порівняйте √23 і 3×(8−2), окремо перевірте умову y≤11. Дробовий діапазон — −2/7–−1/7, межа коефіцієнта — ≤5,7."}
+{"id": "tn-ext-test-complex-035", "text": "Звіт за 17-й тиждень 2027 збережено у файлі audit.txt. У ньому наведено адресу https://logs.example.net, код FM-284, розмір 24 KiB, час 06:55 UTC і вартість 215 грн."}
+{"id": "tn-ext-test-complex-036", "text": "У картці перевірки період — III квартал 2027, дата — 19.07.2027, час — 08:25. Код об’єкта — ZX-374, адреса — м. Рівне, вул. Європейська, 58, кв. 68. Бюджет — 860 грн."}
+{"id": "tn-ext-test-natural-006-001", "text": "Харківський художній музей розташований за адресою: вулиця Жон Мироносиць, 11, м. Харків."}
+{"id": "tn-ext-test-natural-006-002", "text": "У Шишацькому краєзнавчому музеї (Шишаки, Полтавська область, вул. Корніліча, 22) зберігаються фото із сімейного архіву, особисті речі письменника."}
+{"id": "tn-ext-test-natural-006-003", "text": "За адресою вулиця Грушевського, 15 функціонує музей історії міста Козятин."}
+{"id": "tn-ext-test-natural-006-004", "text": "Розташовується на вул. Театральній 22 у Львові."}
+{"id": "tn-ext-test-natural-006-005", "text": "Вижницький опорний ліцей імені Юрія Федьковича Вижницької міської ради Вижницького району Чернівецької області (за адресою: Вижниця, вул. Українська, 44)."}
+{"id": "tn-ext-test-natural-006-006", "text": "У с. Рівному йому відкрито Літературно-меморіальний музей."}
+{"id": "tn-ext-test-natural-006-007", "text": "Співав у гімназійному українському хорі під керівництвом Дениса Січинського, у хорі «Боян» (м. Бережани)."}
+{"id": "tn-ext-test-natural-006-008", "text": "Під впливом одвідування театру в м. Лохвиці, куди приїздили відомі українські актори, пише драму «Не стоїть жить»."}
+{"id": "tn-ext-test-natural-006-009", "text": "Відповідно до міжнародного стандарту ISO 8601, першим днем тижня вважається понеділок, а неділя має порядковий номер сім."}
+{"id": "tn-ext-test-natural-006-010", "text": "ISO 14001 є добровільним міжнародним стандартом для систем управління навколишнім середовищем."}
+{"id": "tn-ext-test-natural-006-011", "text": "До прийняття ISO 216 у світі використовувались різноманітні формати паперу."}
+{"id": "tn-ext-test-natural-006-012", "text": "Основним предметом ISO 14000 є система екологічного менеджменту."}
+{"id": "tn-ext-test-natural-006-013", "text": "Режими заряджання визначені у стандарті IEC 61851."}
+{"id": "tn-ext-test-natural-006-014", "text": "Стандартний соробан має співвідношення сторін 1:4."}
+{"id": "tn-ext-test-natural-006-015", "text": "Мідно-колчеданні рудні тіла відомі в Кедабекському районі, де вони у вигляді штокоподібних тіл (50×100 м) розміщені у верхніх горизонтах товщі байоських кварцових плагіопорфірів."}
+{"id": "tn-ext-test-natural-006-016", "text": "Підземні води безнапірні і слабконапірні, різноманітного складу з мінералізацією до 100 г/л."}
+{"id": "tn-ext-test-natural-006-017", "text": "Чиста та прозора вода Байкалу містить так мало мінеральних солей (100 мг/л), що може використовуватися замість дистильованої."}
+{"id": "tn-ext-test-natural-006-018", "text": "Солоні води з концентрацією солей до 300 г/л застосовуються в місцевій харчовій промисловості, бальнеологічних центрах, а також на водноспортивній базі."}
+{"id": "tn-ext-test-natural-006-019", "text": "Серед вод з горизонту нижньої частини лесового шару зустрічаються води з більшою мінералізацією (до 2000 мг/л)."}
+{"id": "tn-ext-test-natural-006-020", "text": "При автоматичному «дзеркаленні» wget підтримує обробку файлів robots.txt."}
+{"id": "tn-ext-test-natural-006-021", "text": "Всі збережені макроси зберігаються у файлі shortcuts.xml, який оновлюється при виході з програми."}
+{"id": "tn-ext-test-natural-006-022", "text": "Відомо ≈ 200 видів, поширених у північно-західній Африці, Євразії, Канаді й США."}
+{"id": "tn-ext-test-natural-006-023", "text": "Рівень значущості зазвичай позначають грецькою буквою α (альфа)."}
+{"id": "tn-ext-test-coverage-006-001", "text": "У поштовій картці індекс записано як 05027."}
+{"id": "tn-ext-test-coverage-006-002", "text": "В адресному рядку стоїть кв. 83-Б."}
+{"id": "tn-ext-test-coverage-006-003", "text": "Вікове обмеження для участі — 21+."}
+{"id": "tn-ext-test-coverage-006-004", "text": "Цілочисловий показник змінюється в діапазоні −11–−4."}
+{"id": "tn-ext-test-coverage-006-005", "text": "Для скалярного коефіцієнта використано запис 5×10⁶."}
+{"id": "tn-ext-test-coverage-006-006", "text": "У календарі період позначено як 31-й тиждень 2028."}
+{"id": "tn-ext-test-coverage-006-007", "text": "У фінансовому звіті рік має позначення FY2031."}
+{"id": "tn-ext-test-coverage-006-008", "text": "Скаляр у науковій нотації записано як 7,30×10⁵."}
+{"id": "tn-ext-test-coverage-006-009", "text": "У записі наукового числа у форматі США наведено 4.70e-2."}
+{"id": "tn-ext-test-coverage-006-010", "text": "Десятковий коефіцієнт повинен бути ≥8,3."}
+{"id": "tn-ext-test-coverage-006-011", "text": "Діапазон скалярного показника задано як −6,4–−2,8."}
+{"id": "tn-ext-test-coverage-006-012", "text": "Тривалість сеансу — 40 хв–3 год."}
+{"id": "tn-ext-test-coverage-006-013", "text": "За вимірюванням затримка становила ≈570 мс."}
+{"id": "tn-ext-test-coverage-006-014", "text": "На таймері тривалість записано як 00:04:09,25."}
+{"id": "tn-ext-test-coverage-006-015", "text": "Інтервал обробки становить 2 год 15 хв–3 год 40 хв."}
+{"id": "tn-ext-test-coverage-006-016", "text": "У макеті адреса пошуку з параметром має вигляд https://a.example.org/?q=8."}
+{"id": "tn-ext-test-coverage-006-017", "text": "У тестовому профілі нікнейм записано як @m_8."}
+{"id": "tn-ext-test-coverage-006-018", "text": "Вузол тестової мережі має адресу 198.51.100.73."}
+{"id": "tn-ext-test-coverage-006-019", "text": "Дробовий показник змінюється в діапазоні −5/8–−3/8."}
+{"id": "tn-ext-test-coverage-006-020", "text": "Частку в моделі позначено як ≈4/9."}
+{"id": "tn-ext-test-coverage-006-021", "text": "У журналі код звернення записано як RQ-643."}
+{"id": "tn-ext-test-coverage-006-022", "text": "У переліку обладнання модель позначено як PX 731."}
+{"id": "tn-ext-test-coverage-006-023", "text": "На схемі роз’єм має позначення HDMI-B."}
+{"id": "tn-ext-test-coverage-006-024", "text": "Числовий код реєстрації має вигляд 005814."}
+{"id": "tn-ext-test-coverage-006-025", "text": "У вправі на ділення наведено 13÷4."}
+{"id": "tn-ext-test-coverage-006-026", "text": "Нерівність у завданні записано як y≤9."}
+{"id": "tn-ext-test-coverage-006-027", "text": "Степінь змінної у вправі має вигляд z³."}
+{"id": "tn-ext-test-coverage-006-028", "text": "Для обчислення задано вираз √37."}
+{"id": "tn-ext-test-coverage-006-029", "text": "Вираз із дужками записано як (6−2)×4."}
+{"id": "tn-ext-test-coverage-006-030", "text": "Послідовність дій у вправі задано як 8+2×6."}
+{"id": "tn-ext-test-coverage-006-031", "text": "Обсяг буфера в двійкових одиницях становить 15 KiB."}
+{"id": "tn-ext-test-coverage-006-032", "text": "Роздільна здатність екрана пристрою — 2256×1504."}
+{"id": "tn-ext-test-coverage-006-033", "text": "Маса вантажу — ≤17 кг."}
+{"id": "tn-ext-test-coverage-006-034", "text": "Температура змінюється в інтервалі −9–+5 °C."}
+{"id": "tn-ext-test-coverage-006-035", "text": "Довжину подано в межах 75 см–3 м."}
+{"id": "tn-ext-test-coverage-006-036", "text": "Суму в кошторисі позначено як 37 CHF."}
+{"id": "tn-ext-test-coverage-006-037", "text": "Ціну за об’єм указано як 64 грн/л."}
+{"id": "tn-ext-test-coverage-006-038", "text": "Орієнтовна сума становить ≈870 грн."}
+{"id": "tn-ext-test-coverage-006-039", "text": "Діапазон ціни у двох валютах — 45 CAD–60 EUR."}
+{"id": "tn-ext-test-coverage-006-040", "text": "Зміна балансу — −95–−30 грн."}
+{"id": "tn-ext-test-coverage-006-041", "text": "У макеті картки офісу у Сполучених Штатах указано (312) 555-0174."}
+{"id": "tn-ext-test-coverage-006-042", "text": "Для внутрішнього з’єднання вказано доб. 0062."}
+{"id": "tn-ext-test-coverage-006-043", "text": "У журналі американського сервера час із часткою секунди має вигляд 15:42:08.125."}
+{"id": "tn-ext-test-natural-007-001", "text": "Резиденція Павла Скоропадського містилась у невеликому будинку по вул. Інститутській, 40, де колись жили генерал-губернатори."}
+{"id": "tn-ext-test-natural-007-002", "text": "Варта уваги й будівля історичного музею ім. Пригожина (вул. Свободи, 23)."}
+{"id": "tn-ext-test-natural-007-003", "text": "Тривали роботи з облаштування незламного кампусу незламного університету за адресою вулиця Леся Курбаса, 2а."}
+{"id": "tn-ext-test-natural-007-004", "text": "Колектив школи перейшов у приміщення по вул. Центральній, 33."}
+{"id": "tn-ext-test-natural-007-005", "text": "Мазепа з родиною мешкав за адресою: вул. Басейна, 7, кв. 7."}
+{"id": "tn-ext-test-natural-007-006", "text": "В Умані за адресою: вул. Воїнів-інтернаціоналістів, 6 діє Меморіальний музей-квартира Надії Суровцової."}
+{"id": "tn-ext-test-natural-007-007", "text": "Дволітерний код країни UA встановлено міжнародним стандартом ISO 3166 для позначення географічної території, і не є засобом ідентифікації держави Україна та/або української нації."}
+{"id": "tn-ext-test-natural-007-008", "text": "Спершу проєктувалася для турецької, мальтійської мов та есперанто, однак, пізніше для турецької мови було розроблено окрему кодову таблицю ISO 8859-9."}
+{"id": "tn-ext-test-natural-007-009", "text": "Найпоширенішою мовою програмування ЧПК для металорізального устаткування описана документом ISO 6983 Міжнародного комітету із стандартів і називається «G-код»."}
+{"id": "tn-ext-test-natural-007-010", "text": "«Знайти загублених: неофіційний путівник» (ISBN 1-55022-743-2) Ніккі Стефорд, видана « ECW Прес», детально розповідає про серіал фанам і новачкам."}
+{"id": "tn-ext-test-natural-007-011", "text": "Ці функції були частиною iChat 3.1, випущеної як частина оновлення Mac OS X v10.4.3."}
+{"id": "tn-ext-test-natural-007-012", "text": "Спершу Бейсик було реалізовано на мейнфреймі GE-265 з підтримкою великої кількості терміналів."}
+{"id": "tn-ext-test-natural-007-013", "text": "Цей спосіб дуже зручний, але застосування його неможливе за природного вмісту хлору в воді понад 500 мг/л і за різких нерівностей покрівлі водотривкого шару."}
+{"id": "tn-ext-test-natural-007-014", "text": "Надмірне надходження фтору в організм з водою в основному носить ендемічний характер і виникає в тій місцевості, де вміст фтору у воді перевищує 2 мг/л."}
+{"id": "tn-ext-test-natural-007-015", "text": "Гранично допустима концентрація сірчистого водню в повітрі 0,01 мг/л."}
+{"id": "tn-ext-test-natural-007-016", "text": "Позначення dry допускається, якщо додані підсолоджувачі не перевищують 0,1 г/л у перерахунку на інвертний цукор."}
+{"id": "tn-ext-test-natural-007-017", "text": "На червоному полотнищі з пропорціями 5:7 у центрі зображення двоголового чорного орла з розправленими крилами."}
+{"id": "tn-ext-test-natural-007-018", "text": "Оригінальна хоругва (прапор) міста Вінниці являла собою прямокутне полотнище червоного кольору зі співвідношенням сторін 1:1."}
+{"id": "tn-ext-test-natural-007-019", "text": "Це стяг зі співвідношенням сторін 2:3, який розділено горизонтально на три рівні смуги."}
+{"id": "tn-ext-test-natural-007-020", "text": "В Україні росте ≈ 7 видів роману."}
+{"id": "tn-ext-test-natural-007-021", "text": "Підставлення мінімальних значень у рівняння дає мінімальне N ≈ 20."}
+{"id": "tn-ext-test-natural-007-022", "text": "Для «сухого» об’єктива або конденсора це відповідає максимальній NA ≈ 0,95."}
+{"id": "tn-ext-test-natural-007-023", "text": "Це збереже код для www.example.com у файлі example.html."}
+{"id": "tn-ext-test-coverage-007-001", "text": "До бібліотеки вказали адресу вул. Кленова, 18."}
+{"id": "tn-ext-test-coverage-007-002", "text": "Під час заповнення конверта поштовий індекс записали як 04826."}
+{"id": "tn-ext-test-coverage-007-003", "text": "У графі населеного пункту зазначено с. Гайове."}
+{"id": "tn-ext-test-coverage-007-004", "text": "У поштовій адресі квартиру позначено як кв. 48-В."}
+{"id": "tn-ext-test-coverage-007-005", "text": "Очікувану кількість відвідувачів позначено як ≈74."}
+{"id": "tn-ext-test-coverage-007-006", "text": "Цілочислові межі зміни подано як −19–−8."}
+{"id": "tn-ext-test-coverage-007-007", "text": "Масштаб скаляра записано як 6×10⁷."}
+{"id": "tn-ext-test-coverage-007-008", "text": "Проміжний звіт підготували за III квартал 2031."}
+{"id": "tn-ext-test-coverage-007-009", "text": "Для зіставлення витрат використали позначення фінансового року FY2029."}
+{"id": "tn-ext-test-coverage-007-010", "text": "Науковий запис десяткового коефіцієнта має вигляд 2,80×10⁴."}
+{"id": "tn-ext-test-coverage-007-011", "text": "У таблиці з форматом США скаляр подано як 6.30e+3."}
+{"id": "tn-ext-test-coverage-007-012", "text": "Для номінального скаляра зазначено допуск 1,6±0,2."}
+{"id": "tn-ext-test-coverage-007-013", "text": "Межі десяткового показника становлять −9,2–−5,7."}
+{"id": "tn-ext-test-coverage-007-014", "text": "Орієнтовний час очікування задано як 45 с–4 хв."}
+{"id": "tn-ext-test-coverage-007-015", "text": "На таймері тривалість відтворення показано як 00:02:16,40."}
+{"id": "tn-ext-test-coverage-007-016", "text": "Для демонстрації листа використано адресу a9@example.com."}
+{"id": "tn-ext-test-coverage-007-017", "text": "У формі налаштування домен наведено як p.example.org."}
+{"id": "tn-ext-test-coverage-007-018", "text": "У макеті запиту вказано адресу https://q.example/?n=4#s."}
+{"id": "tn-ext-test-coverage-007-019", "text": "Для тестового вузла вказано IPv4-адресу 192.0.2.46."}
+{"id": "tn-ext-test-coverage-007-020", "text": "У полі вкладення ім’я файлу має вигляд draft.json."}
+{"id": "tn-ext-test-coverage-007-021", "text": "Дробові межі у вправі позначено як −7/12–−2/12."}
+{"id": "tn-ext-test-coverage-007-022", "text": "Умову для дробової частки записано як ≥7/10."}
+{"id": "tn-ext-test-coverage-007-023", "text": "У журналі заявки реєстраційний код має вигляд TK-508."}
+{"id": "tn-ext-test-coverage-007-024", "text": "Версію компонента в журналі позначено як v2.8.4."}
+{"id": "tn-ext-test-coverage-007-025", "text": "У переліку технічних стандартів наведено IEC 62368."}
+{"id": "tn-ext-test-coverage-007-026", "text": "На бібліографічній картці умовний ідентифікатор журналу має вигляд ISSN 1234-5679."}
+{"id": "tn-ext-test-coverage-007-027", "text": "На схемі пристрою роз’єм позначено як USB-C."}
+{"id": "tn-ext-test-coverage-007-028", "text": "Числовий код реєстрації наведено як 0005729."}
+{"id": "tn-ext-test-coverage-007-029", "text": "На картці грецьку літеру позначено як δ."}
+{"id": "tn-ext-test-coverage-007-030", "text": "Умову порівняння записано як a≥12."}
+{"id": "tn-ext-test-coverage-007-031", "text": "Вираз із дужками подано як (7+4)×2."}
+{"id": "tn-ext-test-coverage-007-032", "text": "Послідовність операцій записано як 14−3×4+2."}
+{"id": "tn-ext-test-coverage-007-033", "text": "Габарити зразка становлять 18×27×35 см."}
+{"id": "tn-ext-test-coverage-007-034", "text": "Співвідношення сторін екрана становить 3:2."}
+{"id": "tn-ext-test-coverage-007-035", "text": "Розмір із допуском записано як 24±0,6 мм."}
+{"id": "tn-ext-test-coverage-007-036", "text": "Температурний інтервал у таблиці — −15–+2 °C."}
+{"id": "tn-ext-test-coverage-007-037", "text": "Концентрацію в таблиці наведено як 7 мг/100 мл."}
+{"id": "tn-ext-test-coverage-007-038", "text": "У кошторисі суму наведено як 26 CAD."}
+{"id": "tn-ext-test-coverage-007-039", "text": "Межі цінового діапазону у двох валютах — 28 CHF–42 EUR."}
+{"id": "tn-ext-test-coverage-007-040", "text": "Зміну балансу подано діапазоном −75–−25 грн."}
+{"id": "tn-ext-test-coverage-007-041", "text": "На макеті контактної картки США вказано (202) 555-0146."}
+{"id": "tn-ext-test-coverage-007-042", "text": "У переліку номерів служб поліцію позначено номером 102."}
+{"id": "tn-ext-test-coverage-007-043", "text": "Початок сеансу зафіксовано о 21:16 UTC."}
+{"id": "tn-ext-test-natural-008-001", "text": "Довжина хвилі зазвичай позначається грецькою літерою λ."}
+{"id": "tn-ext-test-natural-008-002", "text": "У літературі для позначення стандартного відхилення використовується літера грецької абетки сигма σ."}
+{"id": "tn-ext-test-natural-008-003", "text": "У класичній давньогрецькій мові літеру η не використовували для позначення звука h (придих)."}
+{"id": "tn-ext-test-natural-008-004", "text": "Здебільшого густина заряду позначається грецькою літерою ρ."}
+{"id": "tn-ext-test-natural-008-005", "text": "Класичний варіант використовує товстий коаксіальний кабель RG-11 жовтого кольору з посрібненим центральним проводом та подвійним екрануванням."}
+{"id": "tn-ext-test-natural-008-006", "text": "Погодне моделювання Лоренц виконував на простому цифровому комп'ютері McBee LGP-30."}
+{"id": "tn-ext-test-natural-008-007", "text": "Тому без додаткової інформації (наприклад, чи дотримується вимоги RFC 4180), файл, про який заявлено, що це \"CSV\", може не бути таким, яким це очікується."}
+{"id": "tn-ext-test-natural-008-008", "text": "Щоб перевірити, чи правильно працює програма, можна скористатися поштовим ботом Adele (adele@gnupp.de) з проєкту GNU Privacy Project."}
+{"id": "tn-ext-test-natural-008-009", "text": "Масова концентрація йоду в кефірі становить 0,2 ± 0,05 мг/кг."}
+{"id": "tn-ext-test-natural-008-010", "text": "Співвідношення ширини прапора до його довжини становить 1:2."}
+{"id": "tn-ext-test-natural-008-011", "text": "Вважається, що кільце утворилося в результаті спалаху зорепаду, який стався ≈10 мільйонів років тому."}
+{"id": "tn-ext-test-natural-008-012", "text": "5 лютого 2006 року, о 00:00 UTC, NASA передало пісню The Beatles (Джон Леннон) «Across the Universe» у напрямку Полярної зірки."}
+{"id": "tn-ext-test-natural-008-013", "text": "Від 1960 року до ув'язнення в 1973 році на вулиці Уманській, 35, кв. 20 мешкав дисидент Іван Світличний зі своєю дружиною Леонідою Терещенко."}
+{"id": "tn-ext-test-natural-008-014", "text": "З паливних ресурсів тут є поклади бурого вугілля в м. Олександрія."}
+{"id": "tn-ext-test-natural-008-015", "text": "Стоянов взяв участь у Балто-Чорноморському саміті, який проходив у м. Ялта."}
+{"id": "tn-ext-test-natural-008-016", "text": "Водночас у класифікації ISO 5411 існує певна термінологічна неоднозначність."}
+{"id": "tn-ext-test-natural-008-017", "text": "ISO 3309-1979 визначає структуру блоку даних HLDC для вживання в синхронних оточеннях."}
+{"id": "tn-ext-test-natural-008-018", "text": "СТАН МІНЕРАЛЬНО-СИРОВИННОЇ БАЗИ НЕМЕТАЛІЧНИХ КОРИСНИХ КОПАЛИН УКРАЇНИ ТА ОСНОВНІ НАПРЯМИ ГЕОЛОГОРОЗВІДУВАЛЬНИХ РОБІТ // ISSN 1682-721X."}
+{"id": "tn-ext-test-natural-008-019", "text": "Оскільки на вигляд вони були майже ідентичними, два символи об'єднали, що було також зроблено у кодувальних системах на зразок ISO 8859-1."}
+{"id": "tn-ext-test-natural-008-020", "text": "Будівля Рімхен, названа так за формою цегли 16×16 см, яку німці назвали Riemchen, є меморіалом з ритуальним вогнем, що горів у центрі для Храму кам'яних конусів після його руйнування."}
+{"id": "tn-ext-test-natural-008-021", "text": "Номер округу є водночас останніми двома цифрами поштового індексу Парижа (наприклад, XIV округ має індекс 75014)."}
+{"id": "tn-ext-test-natural-008-022", "text": "Interbrand була першою компанією, яка отримала сертифікацію ISO 10668."}
+{"id": "tn-ext-test-natural-008-023", "text": "Перевірити чи є постраждалі, викликати швидку допомогу за номером 103."}
+{"id": "tn-ext-test-coverage-008-001", "text": "Адресу майстерні в заявці записано як вул. Садова, 47."}
+{"id": "tn-ext-test-coverage-008-002", "text": "У полі «Населений пункт» зазначено с. Калинове."}
+{"id": "tn-ext-test-coverage-008-003", "text": "Вікову групу учасників у формі позначено як 26+."}
+{"id": "tn-ext-test-coverage-008-004", "text": "Кількість місць у попередньому списку зазначено як ≥42."}
+{"id": "tn-ext-test-coverage-008-005", "text": "Окремий звіт охоплює I півріччя 2032."}
+{"id": "tn-ext-test-coverage-008-006", "text": "Перегляд календарного плану призначено на 42-й тиждень 2030."}
+{"id": "tn-ext-test-coverage-008-007", "text": "Скалярний допуск у завданні наведено як 8,5±0,4."}
+{"id": "tn-ext-test-coverage-008-008", "text": "У звіті десяткове наближення записали як ≈0,68."}
+{"id": "tn-ext-test-coverage-008-009", "text": "За журналом затримка становила ≥90 мс."}
+{"id": "tn-ext-test-coverage-008-010", "text": "Для обробки відведено відтинок 1 год 35 хв–2 год 10 хв."}
+{"id": "tn-ext-test-coverage-008-011", "text": "Для навчального листа вказано скриньку k6@example.org."}
+{"id": "tn-ext-test-coverage-008-012", "text": "У налаштуваннях приклад базової адреси має вигляд https://j.example.net."}
+{"id": "tn-ext-test-coverage-008-013", "text": "На макеті публікації гештеґ наведено як #Read7."}
+{"id": "tn-ext-test-coverage-008-014", "text": "У полі експорту вказано ім’я файлу cache.csv."}
+{"id": "tn-ext-test-coverage-008-015", "text": "Модель вимірювача в переліку позначено як MX 684."}
+{"id": "tn-ext-test-coverage-008-016", "text": "В історії змін версія пакета має вигляд v5.12.0."}
+{"id": "tn-ext-test-coverage-008-017", "text": "У списку стандартів для огляду наведено ISO 14644."}
+{"id": "tn-ext-test-coverage-008-018", "text": "На картці серіального видання зазначено ISSN 0378-5955."}
+{"id": "tn-ext-test-coverage-008-019", "text": "Послідовність грецьких літер на картці має вигляд ζλ."}
+{"id": "tn-ext-test-coverage-008-020", "text": "Для усного рахунку задано вираз 17÷6."}
+{"id": "tn-ext-test-coverage-008-021", "text": "У вправі степінь змінної записано як t⁴."}
+{"id": "tn-ext-test-coverage-008-022", "text": "Для читання математичного запису наведено √169."}
+{"id": "tn-ext-test-coverage-008-023", "text": "Обсяг виділеної пам’яті становить 17 MiB."}
+{"id": "tn-ext-test-coverage-008-024", "text": "Габарити контейнера вказано як 14×22 см."}
+{"id": "tn-ext-test-coverage-008-025", "text": "Для екрана вказано роздільну здатність 2400×1600."}
+{"id": "tn-ext-test-coverage-008-026", "text": "Формат тестового дисплея має співвідношення сторін 5:3."}
+{"id": "tn-ext-test-coverage-008-027", "text": "На кресленні розмір із допуском становить 36±0,8 мм."}
+{"id": "tn-ext-test-coverage-008-028", "text": "Масу тари обмежено значенням ≤23 кг."}
+{"id": "tn-ext-test-coverage-008-029", "text": "Діапазон довжини кріплення — 85 см–2 м."}
+{"id": "tn-ext-test-coverage-008-030", "text": "Витрату пального у таблиці подано як 13 л/100 км."}
+{"id": "tn-ext-test-coverage-008-031", "text": "Ціну напою за одиницю об’єму вказано як 73 грн/л."}
+{"id": "tn-ext-test-coverage-008-032", "text": "Попередній кошторис визначає суму як ≥520 грн."}
+{"id": "tn-ext-test-coverage-008-033", "text": "У довіднику єдиний номер екстреної допомоги записано як 112."}
+{"id": "tn-ext-test-coverage-008-034", "text": "Для зв’язку з лабораторією зазначено доб. 0048."}
+{"id": "tn-ext-test-coverage-008-035", "text": "У журналі сеанс позначено часом 07:54 UTC."}
+{"id": "tn-ext-test-coverage-008-036", "text": "Для позначки часу у форматі США наведено 16:08:03.250."}
+{"id": "tn-ext-test-coverage-008-037", "text": "Цілочисловий інтервал у завданні записано як −23–−11."}
+{"id": "tn-ext-test-coverage-008-038", "text": "Порядок величини для скаляра позначено як 3×10⁸."}
+{"id": "tn-ext-test-coverage-008-039", "text": "Порівняльний звіт містить фінансовий період FY2034."}
+{"id": "tn-ext-test-coverage-008-040", "text": "Коефіцієнт у науковій формі записано як 8,50×10²."}
+{"id": "tn-ext-test-coverage-008-041", "text": "У таблиці з десятковою крапкою наведено 2.60e-4."}
+{"id": "tn-ext-test-coverage-008-042", "text": "Межі десяткового інтервалу подано як −8,6–−3,4."}
+{"id": "tn-ext-test-coverage-008-043", "text": "Таймер відображає тривалість у форматі годин, хвилин і секунд як 01:03:07,50."}
+{"id": "tn-ext-test-coverage-008-044", "text": "У вправі дробовий інтервал позначено як −11/16–−5/16."}
+{"id": "tn-ext-test-coverage-008-045", "text": "Частку в умовному розрахунку записано як ≈5/12."}
+{"id": "tn-ext-test-coverage-008-046", "text": "З урахуванням дужок розгляньте вираз (5+8)×3."}
+{"id": "tn-ext-test-coverage-008-047", "text": "Межі цінового діапазону в різних валютах зазначено як 31 CAD–47 CHF."}
+{"id": "tn-ext-test-coverage-009-001", "text": "У макеті профілю користувачку позначено як @lena_27."}
+{"id": "tn-ext-test-coverage-009-002", "text": "Для тестового облікового запису задано нік @v2_k."}
+{"id": "tn-ext-test-coverage-009-003", "text": "На чернетці допису гештеґ має вигляд #Map8."}
+{"id": "tn-ext-test-coverage-009-004", "text": "У прикладі пошуку вказано гештеґ #r3d."}
+{"id": "tn-ext-test-coverage-009-005", "text": "Авторку в навчальному макеті позначено як @s7lab."}
+{"id": "tn-ext-test-coverage-009-006", "text": "У схемі документаційної мережі вузол має IPv4-адресу 192.0.2.103."}
+{"id": "tn-ext-test-coverage-009-007", "text": "Для прикладу конфігурації серверу задано адресу 198.51.100.62."}
+{"id": "tn-ext-test-coverage-009-008", "text": "У навчальній таблиці адреса шлюзу записана як 203.0.113.19."}
+{"id": "tn-ext-test-coverage-009-009", "text": "Тестовий запис містить IPv4-адресу 192.0.2.218."}
+{"id": "tn-ext-test-coverage-009-010", "text": "Поле адреси вузла в прикладі заповнено значенням 198.51.100.107."}
+{"id": "tn-ext-test-coverage-009-011", "text": "На перехіднику роз’єм позначено як DVI-A."}
+{"id": "tn-ext-test-coverage-009-012", "text": "У каталозі моніторів вхід промарковано DVI-D."}
+{"id": "tn-ext-test-coverage-009-013", "text": "У схемі панелі інтерфейс підписано DVI-I."}
+{"id": "tn-ext-test-coverage-009-014", "text": "На кресленні роз’єм дисплея має позначення HDMI-C."}
+{"id": "tn-ext-test-coverage-009-015", "text": "У переліку портів вказано інтерфейс HDMI-D."}
+{"id": "tn-ext-test-coverage-009-016", "text": "Для тренування обчислень задано вираз 24−9."}
+{"id": "tn-ext-test-coverage-009-017", "text": "У вправі на множення розгляньте запис 8×7."}
+{"id": "tn-ext-test-coverage-009-018", "text": "Для усного ділення подано вираз 45÷5."}
+{"id": "tn-ext-test-coverage-009-019", "text": "У завданні на додавання стоїть 19+26."}
+{"id": "tn-ext-test-coverage-009-020", "text": "Віднімання у вправі записано як 72−18."}
+{"id": "tn-ext-test-coverage-009-021", "text": "Для тари встановлено мінімальну масу ≥6 кг."}
+{"id": "tn-ext-test-coverage-009-022", "text": "Граничну ширину зразка позначено як ≤38 см."}
+{"id": "tn-ext-test-coverage-009-023", "text": "Орієнтовну довжину коридору зазначено як ≈12,4 м."}
+{"id": "tn-ext-test-coverage-009-024", "text": "Товщина шару має бути >15 мм."}
+{"id": "tn-ext-test-coverage-009-025", "text": "Об’єм наповнення оцінено як ≈0,7 л."}
+{"id": "tn-ext-test-coverage-009-026", "text": "Робоча довжина стрічки лежить у межах 60 см–2 м."}
+{"id": "tn-ext-test-coverage-009-027", "text": "Масу деталей задають діапазоном 250 г–1 кг."}
+{"id": "tn-ext-test-coverage-009-028", "text": "Для місткості колби наведено межі 750 мл–2 л."}
+{"id": "tn-ext-test-coverage-009-029", "text": "У кресленні товщину вказано в межах 12 мм–3 см."}
+{"id": "tn-ext-test-coverage-009-030", "text": "Протяжність ділянки становить 800 м–2 км."}
+{"id": "tn-ext-test-coverage-009-031", "text": "Попередню ціну квитка подано як ≈315 грн."}
+{"id": "tn-ext-test-coverage-009-032", "text": "Ліміт витрат на матеріали становить ≤840 грн."}
+{"id": "tn-ext-test-coverage-009-033", "text": "Нижню межу пропозиції вказано як ≥29 CAD."}
+{"id": "tn-ext-test-coverage-009-034", "text": "Для ціни без знижки встановлено умову >120 грн."}
+{"id": "tn-ext-test-coverage-009-035", "text": "У фільтрі покупок зазначено суму <50 EUR."}
+{"id": "tn-ext-test-coverage-009-036", "text": "У журналі британського пристрою мітку часу наведено як 07:43:12.08."}
+{"id": "tn-ext-test-coverage-009-037", "text": "У форматі американського сервера подію позначено часом 14:26:05.640."}
+{"id": "tn-ext-test-coverage-009-038", "text": "Для британського журналу час із часткою секунди має вигляд 21:18:30.004."}
+{"id": "tn-ext-test-coverage-009-039", "text": "У тестовому записі формату США наведено час 11:02:17.5."}
+{"id": "tn-ext-test-coverage-009-040", "text": "Британський формат журналу містить мітку часу 16:51:08.920."}
+{"id": "tn-ext-test-coverage-009-041", "text": "У формі реєстрації вікову групу позначено як 37+."}
+{"id": "tn-ext-test-coverage-009-042", "text": "Для категорії відвідувачів від відповідного віку вказано 52+."}
+{"id": "tn-ext-test-coverage-009-043", "text": "Позначка вікової групи в анкеті має вигляд 61+."}
+{"id": "tn-ext-test-coverage-009-044", "text": "У списку вікових категорій останню записано як 75+."}
+{"id": "tn-ext-test-coverage-009-045", "text": "Початок звітного періоду припадає на 2-й тиждень 2031."}
+{"id": "tn-ext-test-coverage-009-046", "text": "Перевірку графіка призначено на 14-й тиждень 2033."}
+{"id": "tn-ext-test-coverage-009-047", "text": "У календарному плані зазначено 36-й тиждень 2035."}
+{"id": "tn-ext-test-coverage-009-048", "text": "Останній тиждень року у звіті позначено як 53-й тиждень 2032."}
+{"id": "tn-ext-test-coverage-010-001", "text": "У науковому журналі з десятковою крапкою коефіцієнт записано як 8.20e+4."}
+{"id": "tn-ext-test-coverage-010-002", "text": "У таблиці наукових вимірювань формату Великої Британії наведено 6.40E-5."}
+{"id": "tn-ext-test-coverage-010-003", "text": "Науковий коефіцієнт у форматі США подано як 9.05e+2."}
+{"id": "tn-ext-test-coverage-010-004", "text": "Для десяткового скаляра у британському форматі використано запис 7.80E-6."}
+{"id": "tn-ext-test-coverage-010-005", "text": "Секундомір відобразив тривалість як 00:06:24,75."}
+{"id": "tn-ext-test-coverage-010-006", "text": "У журналі відтворення тривалість записано як 02:11:09,08."}
+{"id": "tn-ext-test-coverage-010-007", "text": "Тривалість короткого фрагмента на таймері — 00:00:37,5."}
+{"id": "tn-ext-test-coverage-010-008", "text": "Для запису тривалості сеансу використано формат 01:28:04,125."}
+{"id": "tn-ext-test-coverage-010-009", "text": "Тривалість обробки задано діапазоном 2 год 35 хв–3 год 50 хв."}
+{"id": "tn-ext-test-coverage-010-010", "text": "У розкладі на перевірку відведено 4 год 5 хв–5 год 15 хв."}
+{"id": "tn-ext-test-coverage-010-011", "text": "Орієнтовна тривалість сеансу лежить у межах 1 год 48 хв–2 год 12 хв."}
+{"id": "tn-ext-test-coverage-010-012", "text": "Час витримки задано інтервалом 6 год 20 хв–7 год 45 хв."}
+{"id": "tn-ext-test-coverage-010-013", "text": "У макеті довідки адресу запиту наведено як https://a.example.org/?id=6#top."}
+{"id": "tn-ext-test-coverage-010-014", "text": "Для тестового переходу задано адресу http://b.example.net/a?x=2."}
+{"id": "tn-ext-test-coverage-010-015", "text": "У прикладі посилання на розділ має вигляд https://c.example.net/p#s."}
+{"id": "tn-ext-test-coverage-010-016", "text": "У тестовому запиті використано повну адресу https://d.example.org/?n=7&k=4#end."}
+{"id": "tn-ext-test-coverage-010-017", "text": "Цифровий код заявки в журналі має вигляд 00048317."}
+{"id": "tn-ext-test-coverage-010-018", "text": "У полі реєстраційного коду зазначено 072651."}
+{"id": "tn-ext-test-coverage-010-019", "text": "Номер запису в умовному реєстрі подано як 00963042."}
+{"id": "tn-ext-test-coverage-010-020", "text": "Код звернення в картці записано як 0001758."}
+{"id": "tn-ext-test-coverage-010-021", "text": "У вправі квадрат змінної позначено як b²."}
+{"id": "tn-ext-test-coverage-010-022", "text": "Степінь змінної в математичному записі має вигляд c³."}
+{"id": "tn-ext-test-coverage-010-023", "text": "Для читання степеня змінної наведено вираз m⁵."}
+{"id": "tn-ext-test-coverage-010-024", "text": "У завданні четвертий степінь змінної записано як p⁴."}
+{"id": "tn-ext-test-coverage-010-025", "text": "Порядок дій у вправі перевіряють на виразі 16+5×3."}
+{"id": "tn-ext-test-coverage-010-026", "text": "Для читання послідовності операцій наведено 30÷5+4."}
+{"id": "tn-ext-test-coverage-010-027", "text": "У прикладі на порядок дій задано вираз 12−4×2+3."}
+{"id": "tn-ext-test-coverage-010-028", "text": "Послідовність множення й додавання записано як 6×3+11."}
+{"id": "tn-ext-test-coverage-010-029", "text": "Нічний температурний діапазон записано як −18–+7 °C."}
+{"id": "tn-ext-test-coverage-010-030", "text": "Для камери зберігання наведено інтервал температур −6–+11 °C."}
+{"id": "tn-ext-test-coverage-010-031", "text": "У таблиці погоди межі температури позначено як −23–+1 °C."}
+{"id": "tn-ext-test-coverage-010-032", "text": "Діапазон температур випробування становить −2–+16 °C."}
+{"id": "tn-ext-test-coverage-010-033", "text": "У кошторисі додаткова плата становить 43 CAD."}
+{"id": "tn-ext-test-coverage-010-034", "text": "У переліку витрат суму вказано як 91 CHF."}
+{"id": "tn-ext-test-coverage-010-035", "text": "Вартість доставки в умовній пропозиції — 16 CAD."}
+{"id": "tn-ext-test-coverage-010-036", "text": "У прикладі рахунка збір позначено як 58 CHF."}
+{"id": "tn-ext-test-coverage-010-037", "text": "Ціну за масу ягід у таблиці вказано як 125 грн/кг."}
+{"id": "tn-ext-test-coverage-010-038", "text": "Для соку ціну за об’єм подано як 39 грн/л."}
+{"id": "tn-ext-test-coverage-010-039", "text": "У прайсі ціну стрічки вказано як 22 грн/м."}
+{"id": "tn-ext-test-coverage-010-040", "text": "Ціну за грам у картці записано як 47 грн/г."}
+{"id": "tn-ext-test-coverage-011-001", "text": "Умовні межі ціни в різних валютах записано як 24 USD–39 CHF."}
+{"id": "tn-ext-test-coverage-011-002", "text": "Ціновий інтервал у двох валютах у звіті — 52 EUR–68 CAD."}
+{"id": "tn-ext-test-coverage-011-003", "text": "Для умовної пропозиції наведено діапазон цін 37 CHF–51 USD."}
+{"id": "tn-ext-test-coverage-011-004", "text": "У таблиці межі ціни в різних валютах подано як 19 CAD–34 EUR."}
+{"id": "tn-ext-test-coverage-011-005", "text": "Межі коригування балансу задано як −140–+35 грн."}
+{"id": "tn-ext-test-coverage-011-006", "text": "Зміна суми в умовному обліку лежить у межах −64–−12 грн."}
+{"id": "tn-ext-test-coverage-011-007", "text": "Для зміни залишку наведено діапазон −210–+90 грн."}
+{"id": "tn-ext-test-coverage-011-008", "text": "В обліковій таблиці інтервал зміни суми становить −38–−14 грн."}
+{"id": "tn-ext-test-coverage-011-009", "text": "Для офісу у США на макеті візитівки вказано (614) 555-0127."}
+{"id": "tn-ext-test-coverage-011-010", "text": "У зразку контактів філії США номер має вигляд (718) 555-0142."}
+{"id": "tn-ext-test-coverage-011-011", "text": "Макет американської контактної картки містить номер (410) 555-0189."}
+{"id": "tn-ext-test-coverage-011-012", "text": "У тестовому макеті офісу в США телефон записано як (503) 555-0167."}
+{"id": "tn-ext-test-coverage-011-013", "text": "Для з’єднання з архівом зазначено доб. 0031."}
+{"id": "tn-ext-test-coverage-011-014", "text": "У внутрішньому довіднику записано доб. 0815."}
+{"id": "tn-ext-test-coverage-011-015", "text": "Для зв’язку з черговим указано доб. 0704."}
+{"id": "tn-ext-test-coverage-011-016", "text": "Картка внутрішньої лінії містить позначення доб. 0009."}
+{"id": "tn-ext-test-coverage-011-017", "text": "Межі цілочислового показника в журналі становлять −42–−16."}
+{"id": "tn-ext-test-coverage-011-018", "text": "У вправі інтервал цілих значень задано як −5–+12."}
+{"id": "tn-ext-test-coverage-011-019", "text": "Цілочислові межі тестового показника позначено +8–+24."}
+{"id": "tn-ext-test-coverage-011-020", "text": "У науковій таблиці масштаб скаляра подано як 4×10²."}
+{"id": "tn-ext-test-coverage-011-021", "text": "Для масштабу скаляра в прикладі записано 2×10⁹."}
+{"id": "tn-ext-test-coverage-011-022", "text": "У завданні зі степенями науковий запис скаляра — 1×10¹."}
+{"id": "tn-ext-test-coverage-011-023", "text": "У кошторисі фінансовий рік позначено як FY2036."}
+{"id": "tn-ext-test-coverage-011-024", "text": "У таблиці витрат код фінансового року має вигляд FY2033."}
+{"id": "tn-ext-test-coverage-011-025", "text": "Для фінансового періоду у звіті використано позначення FY2035."}
+{"id": "tn-ext-test-coverage-011-026", "text": "Коефіцієнт у науковій нотації наведено як 3,20×10³."}
+{"id": "tn-ext-test-coverage-011-027", "text": "Для десяткового скаляра записано наукову форму 6,05×10⁴."}
+{"id": "tn-ext-test-coverage-011-028", "text": "У таблиці науковий запис коефіцієнта має вигляд 9,70×10⁶."}
+{"id": "tn-ext-test-coverage-011-029", "text": "Десяткові межі скаляра задано як −12,35–−8,45."}
+{"id": "tn-ext-test-coverage-011-030", "text": "Коефіцієнт у випробуванні змінюється в межах −2,6–+4,1."}
+{"id": "tn-ext-test-coverage-011-031", "text": "У завданні десятковий інтервал записано як +3,25–+7,8."}
+{"id": "tn-ext-test-coverage-011-032", "text": "Тривалість відтворення лежить у межах 20 с–3 хв."}
+{"id": "tn-ext-test-coverage-011-033", "text": "Час витримки у протоколі задано як 18 хв–2 год."}
+{"id": "tn-ext-test-coverage-011-034", "text": "Для очікування задано діапазон тривалості 45 с–2 год."}
+{"id": "tn-ext-test-coverage-012-001", "text": "За результатом заміру затримка становила ≈125 мс."}
+{"id": "tn-ext-test-coverage-012-002", "text": "У журналі зазначено нижню межу затримки ≥210 мс."}
+{"id": "tn-ext-test-coverage-012-003", "text": "Для відгуку системи задано затримку ≤75 мс."}
+{"id": "tn-ext-test-coverage-012-004", "text": "Межі дробового показника наведено як −4/9–−2/9."}
+{"id": "tn-ext-test-coverage-012-005", "text": "У вправі дробовий інтервал задано як −5/14–−2/14."}
+{"id": "tn-ext-test-coverage-012-006", "text": "Дробове значення в моделі змінюється в межах −7/18–−1/18."}
+{"id": "tn-ext-test-coverage-012-007", "text": "У таблиці частку оцінили як ≈11/15."}
+{"id": "tn-ext-test-coverage-012-008", "text": "Для дробової частки в умові вказано ≥5/11."}
+{"id": "tn-ext-test-coverage-012-009", "text": "Граничну частку в прикладі записано як ≤2/7."}
+{"id": "tn-ext-test-coverage-012-010", "text": "Для читання радикала в завданні наведено √58."}
+{"id": "tn-ext-test-coverage-012-011", "text": "Під знаком кореня у вправі стоїть число √225."}
+{"id": "tn-ext-test-coverage-012-012", "text": "У прикладі на читання вираз має вигляд √73."}
+{"id": "tn-ext-test-coverage-012-013", "text": "Номінал і допуск скаляра в протоколі записано як 3,45±0,06."}
+{"id": "tn-ext-test-coverage-012-014", "text": "Для коефіцієнта з допуском наведено запис 7,8±0,2."}
+{"id": "tn-ext-test-coverage-012-015", "text": "У таблиці номінальний скаляр із допуском — 0,45±0,07."}
+{"id": "tn-ext-test-coverage-012-016", "text": "У макеті української пам’ятки номер газової аварійної служби — 104."}
+{"id": "tn-ext-test-coverage-012-017", "text": "На навчальній картці служби порятунку в Україні вказано номер 101."}
+{"id": "tn-ext-test-coverage-012-018", "text": "Для української картки екстреного зв’язку обрано короткий номер 112."}
+{"id": "tn-ext-test-coverage-012-019", "text": "В умові задачі задано нерівність x≤−14."}
+{"id": "tn-ext-test-coverage-012-020", "text": "У вправі умову порівняння записано як a>=−2."}
+{"id": "tn-ext-test-coverage-012-021", "text": "У виразі 5×(9−2) дію в дужках виконують першою."}
+{"id": "tn-ext-test-coverage-012-022", "text": "Групування дій у вправі задано виразом (12+8)÷4."}
+{"id": "tn-ext-test-coverage-012-023", "text": "Для дисплея в макеті вказано роздільну здатність 2736×1824."}
+{"id": "tn-ext-test-coverage-012-024", "text": "У налаштуваннях екрана роздільна здатність становить 2160×1350."}
+{"id": "tn-ext-test-coverage-013-001", "text": "У макеті доставки поштовий індекс записано як 02096."}
+{"id": "tn-ext-test-coverage-013-002", "text": "У полі індексу на конверті зазначено 79024."}
+{"id": "tn-ext-test-coverage-013-003", "text": "У каталозі умовного стенда модель позначено як VX 842."}
+{"id": "tn-ext-test-coverage-013-004", "text": "Для навчального вимірювача вказано модель QF 593."}
+{"id": "tn-ext-test-coverage-013-005", "text": "На картці умовного журналу в полі ISSN записано ISSN 2681-5273."}
+{"id": "tn-ext-test-coverage-013-006", "text": "Для навчального запису наведено ідентифікатор DOI 10.5555/kr64."}
+{"id": "tn-ext-test-coverage-013-007", "text": "За умовою кількість заявок має бути <37."}
+{"id": "tn-ext-test-coverage-013-008", "text": "Плановий огляд припадає на IV квартал 2038."}
+{"id": "tn-ext-test-coverage-013-009", "text": "Верхню межу десяткового коефіцієнта задано як <2,37."}
+{"id": "tn-ext-test-coverage-013-010", "text": "Для буфера в двійкових одиницях виділено 26 KiB."}
+{"id": "tn-ext-test-coverage-013-011", "text": "Ширину деталі з допуском задано як 17±0,5 мм."}

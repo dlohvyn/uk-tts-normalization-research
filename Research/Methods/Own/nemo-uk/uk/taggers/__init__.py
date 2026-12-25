@@ -1,0 +1,1 @@
+"""Ukrainian text normalization MVP."""

@@ -1,0 +1,141 @@
+{
+  "UAH": {
+    "digits": 2,
+    "major": "UAH.major",
+    "minor": "UAH.minor",
+    "major_aliases": [
+      "UAH",
+      "₴",
+      "грн",
+      "hryvnia",
+      "hryvnias",
+      "гривня",
+      "гривні",
+      "гривню",
+      "гривнею",
+      "гривень",
+      "гривням",
+      "гривнями",
+      "гривнях"
+    ],
+    "minor_aliases": [
+      "коп.",
+      "копійка",
+      "копійки",
+      "копійок",
+      "kopiyka"
+    ]
+  },
+  "USD": {
+    "digits": 2,
+    "major": "USD.major",
+    "minor": "cent",
+    "major_aliases": [
+      "USD",
+      "US$",
+      "US dollar",
+      "US dollars",
+      "долар США",
+      "долари США",
+      "доларів США",
+      "долара США"
+    ],
+    "minor_aliases": [
+      "US cent",
+      "US cents"
+    ]
+  },
+  "EUR": {
+    "digits": 2,
+    "major": "EUR.major",
+    "minor": "cent",
+    "major_aliases": [
+      "EUR",
+      "€",
+      "євро",
+      "euro",
+      "euros"
+    ],
+    "minor_aliases": [
+      "євроцент",
+      "євроценти",
+      "євроцентів"
+    ]
+  },
+  "GBP": {
+    "digits": 2,
+    "major": "GBP.major",
+    "minor": "GBP.minor",
+    "major_aliases": [
+      "GBP",
+      "фунт стерлінгів",
+      "фунти стерлінгів",
+      "фунтів стерлінгів",
+      "фунта стерлінгів",
+      "pound sterling",
+      "pounds sterling"
+    ],
+    "minor_aliases": [
+      "пенні",
+      "penny",
+      "pence",
+      "p"
+    ]
+  },
+  "PLN": {
+    "digits": 2,
+    "major": "PLN.major",
+    "minor": "PLN.minor",
+    "major_aliases": [
+      "PLN",
+      "zł",
+      "злотий",
+      "злоті",
+      "злотих",
+      "злотого",
+      "zloty",
+      "zlotys"
+    ],
+    "minor_aliases": [
+      "грош",
+      "гроші",
+      "грошів",
+      "grosz",
+      "gr"
+    ]
+  },
+  "JPY": {
+    "digits": 0,
+    "major": "JPY.major",
+    "minor": null,
+    "major_aliases": [
+      "JPY",
+      "JP¥",
+      "єна",
+      "єни",
+      "єн",
+      "yen"
+    ],
+    "minor_aliases": []
+  },
+  "KWD": {
+    "digits": 3,
+    "major": "KWD.major",
+    "minor": "KWD.minor",
+    "major_aliases": [
+      "KWD",
+      "кувейтський динар",
+      "кувейтські динари",
+      "кувейтських динарів",
+      "кувейтського динара",
+      "Kuwaiti dinar",
+      "Kuwaiti dinars"
+    ],
+    "minor_aliases": [
+      "філс",
+      "філси",
+      "філсів",
+      "fils"
+    ]
+  }
+}

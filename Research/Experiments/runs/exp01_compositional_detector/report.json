@@ -1,0 +1,428 @@
+{
+  "core_text_only": {
+    "split": "core_text_only",
+    "records": 1100,
+    "positive_records": 836,
+    "negative_records": 264,
+    "gold_spans": 894,
+    "statuses": {
+      "SUCCESS": 1100
+    },
+    "all_candidates": {
+      "boundary": {
+        "tp": 748,
+        "fp": 1486,
+        "fn": 146,
+        "precision": 0.3348254252461952,
+        "recall": 0.8366890380313199,
+        "f1": 0.4782608695652174
+      },
+      "total_unique_intervals": 2234,
+      "avg_per_record": 2.0309090909090908,
+      "cand_to_gold_ratio": 2.498881431767338,
+      "total_derivations": 1655,
+      "avg_derivations_per_interval": 0.7408236347358997,
+      "multi_derivation_intervals": 552,
+      "nested_extra_intervals": 1314,
+      "neg_records_with_candidate": 3,
+      "neg_fp_record_rate": 0.011363636363636364
+    },
+    "root_only_maximal": {
+      "boundary": {
+        "tp": 715,
+        "fp": 205,
+        "fn": 179,
+        "precision": 0.7771739130434783,
+        "recall": 0.7997762863534675,
+        "f1": 0.7883131201764058
+      },
+      "total_unique_intervals": 920,
+      "avg_per_record": 0.8363636363636363,
+      "cand_to_gold_ratio": 1.029082774049217
+    },
+    "latency": {
+      "count": 1100,
+      "mean_ms": 15.02383143375813,
+      "median_ms": 12.609978501131991,
+      "p95_ms": 37.32589825049215,
+      "min_ms": 1.2286250057513826,
+      "max_ms": 120.01312500069616
+    },
+    "per_class": {
+      "ABBREVIATION": {
+        "gold": 53,
+        "all_recall": 0.6226415094339622,
+        "all_hits": 33,
+        "root_recall": 0.6037735849056604,
+        "root_hits": 32
+      },
+      "CARDINAL": {
+        "gold": 65,
+        "all_recall": 0.9692307692307692,
+        "all_hits": 63,
+        "root_recall": 0.7230769230769231,
+        "root_hits": 47
+      },
+      "DATE": {
+        "gold": 165,
+        "all_recall": 0.9393939393939394,
+        "all_hits": 155,
+        "root_recall": 0.9393939393939394,
+        "root_hits": 155
+      },
+      "DECIMAL": {
+        "gold": 53,
+        "all_recall": 0.9811320754716981,
+        "all_hits": 52,
+        "root_recall": 0.9622641509433962,
+        "root_hits": 51
+      },
+      "DIGIT": {
+        "gold": 56,
+        "all_recall": 0.8928571428571429,
+        "all_hits": 50,
+        "root_recall": 0.8928571428571429,
+        "root_hits": 50
+      },
+      "DURATION": {
+        "gold": 65,
+        "all_recall": 0.9692307692307692,
+        "all_hits": 63,
+        "root_recall": 0.7846153846153846,
+        "root_hits": 51
+      },
+      "FRACTION": {
+        "gold": 57,
+        "all_recall": 0.9649122807017544,
+        "all_hits": 55,
+        "root_recall": 0.9649122807017544,
+        "root_hits": 55
+      },
+      "LETTERS": {
+        "gold": 43,
+        "all_recall": 0.7209302325581395,
+        "all_hits": 31,
+        "root_recall": 0.7209302325581395,
+        "root_hits": 31
+      },
+      "MEASURE": {
+        "gold": 84,
+        "all_recall": 0.6666666666666666,
+        "all_hits": 56,
+        "root_recall": 0.6666666666666666,
+        "root_hits": 56
+      },
+      "MONEY": {
+        "gold": 57,
+        "all_recall": 0.8771929824561403,
+        "all_hits": 50,
+        "root_recall": 0.8771929824561403,
+        "root_hits": 50
+      },
+      "ORDINAL": {
+        "gold": 66,
+        "all_recall": 0.7878787878787878,
+        "all_hits": 52,
+        "root_recall": 0.7878787878787878,
+        "root_hits": 52
+      },
+      "SYMBOL": {
+        "gold": 66,
+        "all_recall": 0.6515151515151515,
+        "all_hits": 43,
+        "root_recall": 0.6515151515151515,
+        "root_hits": 43
+      },
+      "TIME": {
+        "gold": 64,
+        "all_recall": 0.703125,
+        "all_hits": 45,
+        "root_recall": 0.65625,
+        "root_hits": 42
+      }
+    },
+    "by_cohort": {
+      "negative_control": {
+        "records": 50,
+        "gold": 0,
+        "all_recall": null,
+        "root_recall": null,
+        "avg_cands": 0.0
+      },
+      "negative_natural": {
+        "records": 214,
+        "gold": 0,
+        "all_recall": null,
+        "root_recall": null,
+        "avg_cands": 0.028037383177570093
+      },
+      "positive_natural": {
+        "records": 360,
+        "gold": 414,
+        "all_recall": 0.9323671497584541,
+        "root_recall": 0.893719806763285,
+        "avg_cands": 2.4555555555555557
+      },
+      "positive_supplement": {
+        "records": 88,
+        "gold": 92,
+        "all_recall": 0.5434782608695652,
+        "root_recall": 0.5434782608695652,
+        "avg_cands": 2.6363636363636362
+      },
+      "positive_targeted": {
+        "records": 388,
+        "gold": 388,
+        "all_recall": 0.8041237113402062,
+        "root_recall": 0.7603092783505154,
+        "avg_cands": 2.865979381443299
+      }
+    },
+    "post_selection_baselines": {
+      "rule_based": {
+        "boundary": {
+          "tp": 658,
+          "fp": 46,
+          "fn": 236,
+          "precision": 0.9346590909090909,
+          "recall": 0.7360178970917226,
+          "f1": 0.8235294117647058
+        },
+        "avg_spans_per_record": 0.64,
+        "spans_to_gold_ratio": 0.7874720357941835
+      },
+      "lilnormalizer_uk_v10": {
+        "boundary": {
+          "tp": 586,
+          "fp": 366,
+          "fn": 308,
+          "precision": 0.615546218487395,
+          "recall": 0.6554809843400448,
+          "f1": 0.6348862405200434
+        },
+        "avg_spans_per_record": 0.8654545454545455,
+        "spans_to_gold_ratio": 1.0648769574944073
+      }
+    }
+  },
+  "extension_test": {
+    "split": "extension_test",
+    "records": 735,
+    "positive_records": 674,
+    "negative_records": 61,
+    "gold_spans": 837,
+    "statuses": {
+      "SUCCESS": 735
+    },
+    "all_candidates": {
+      "boundary": {
+        "tp": 523,
+        "fp": 2747,
+        "fn": 314,
+        "precision": 0.1599388379204893,
+        "recall": 0.6248506571087217,
+        "f1": 0.2546871195519844
+      },
+      "total_unique_intervals": 3270,
+      "avg_per_record": 4.448979591836735,
+      "cand_to_gold_ratio": 3.9068100358422937,
+      "total_derivations": 2466,
+      "avg_derivations_per_interval": 0.7541284403669725,
+      "multi_derivation_intervals": 576,
+      "nested_extra_intervals": 2336,
+      "neg_records_with_candidate": 1,
+      "neg_fp_record_rate": 0.01639344262295082
+    },
+    "root_only_maximal": {
+      "boundary": {
+        "tp": 489,
+        "fp": 445,
+        "fn": 348,
+        "precision": 0.5235546038543897,
+        "recall": 0.5842293906810035,
+        "f1": 0.5522303783173348
+      },
+      "total_unique_intervals": 934,
+      "avg_per_record": 1.2707482993197279,
+      "cand_to_gold_ratio": 1.1158900836320191
+    },
+    "latency": {
+      "count": 735,
+      "mean_ms": 33.89139489663153,
+      "median_ms": 24.130041005264502,
+      "p95_ms": 105.6808127039403,
+      "min_ms": 1.1992079962510616,
+      "max_ms": 269.46875000430737
+    },
+    "per_class": {
+      "ABBREVIATION": {
+        "gold": 1,
+        "all_recall": 1.0,
+        "all_hits": 1,
+        "root_recall": 1.0,
+        "root_hits": 1
+      },
+      "ADDRESS": {
+        "gold": 68,
+        "all_recall": 0.9411764705882353,
+        "all_hits": 64,
+        "root_recall": 0.7647058823529411,
+        "root_hits": 52
+      },
+      "CARDINAL": {
+        "gold": 54,
+        "all_recall": 0.5925925925925926,
+        "all_hits": 32,
+        "root_recall": 0.5925925925925926,
+        "root_hits": 32
+      },
+      "DATE": {
+        "gold": 44,
+        "all_recall": 0.5454545454545454,
+        "all_hits": 24,
+        "root_recall": 0.5454545454545454,
+        "root_hits": 24
+      },
+      "DECIMAL": {
+        "gold": 56,
+        "all_recall": 0.6071428571428571,
+        "all_hits": 34,
+        "root_recall": 0.6071428571428571,
+        "root_hits": 34
+      },
+      "DURATION": {
+        "gold": 48,
+        "all_recall": 0.5833333333333334,
+        "all_hits": 28,
+        "root_recall": 0.125,
+        "root_hits": 6
+      },
+      "ELECTRONIC": {
+        "gold": 72,
+        "all_recall": 0.7777777777777778,
+        "all_hits": 56,
+        "root_recall": 0.7777777777777778,
+        "root_hits": 56
+      },
+      "FRACTION": {
+        "gold": 22,
+        "all_recall": 0.5454545454545454,
+        "all_hits": 12,
+        "root_recall": 0.5454545454545454,
+        "root_hits": 12
+      },
+      "IDENTIFIER": {
+        "gold": 107,
+        "all_recall": 0.5514018691588785,
+        "all_hits": 59,
+        "root_recall": 0.5514018691588785,
+        "root_hits": 59
+      },
+      "LETTERS": {
+        "gold": 38,
+        "all_recall": 0.47368421052631576,
+        "all_hits": 18,
+        "root_recall": 0.47368421052631576,
+        "root_hits": 18
+      },
+      "MATH": {
+        "gold": 68,
+        "all_recall": 0.8235294117647058,
+        "all_hits": 56,
+        "root_recall": 0.8235294117647058,
+        "root_hits": 56
+      },
+      "MEASURE": {
+        "gold": 126,
+        "all_recall": 0.5396825396825397,
+        "all_hits": 68,
+        "root_recall": 0.5396825396825397,
+        "root_hits": 68
+      },
+      "MONEY": {
+        "gold": 65,
+        "all_recall": 0.36923076923076925,
+        "all_hits": 24,
+        "root_recall": 0.36923076923076925,
+        "root_hits": 24
+      },
+      "ORDINAL": {
+        "gold": 2,
+        "all_recall": 1.0,
+        "all_hits": 2,
+        "root_recall": 1.0,
+        "root_hits": 2
+      },
+      "SYMBOL": {
+        "gold": 1,
+        "all_recall": 1.0,
+        "all_hits": 1,
+        "root_recall": 1.0,
+        "root_hits": 1
+      },
+      "TELEPHONE": {
+        "gold": 30,
+        "all_recall": 0.6666666666666666,
+        "all_hits": 20,
+        "root_recall": 0.6666666666666666,
+        "root_hits": 20
+      },
+      "TIME": {
+        "gold": 35,
+        "all_recall": 0.6857142857142857,
+        "all_hits": 24,
+        "root_recall": 0.6857142857142857,
+        "root_hits": 24
+      }
+    },
+    "by_cohort": {
+      "natural": {
+        "records": 104,
+        "gold": 135,
+        "all_recall": 0.5555555555555556,
+        "root_recall": 0.5111111111111111,
+        "avg_cands": 3.6923076923076925
+      },
+      "negative": {
+        "records": 61,
+        "gold": 0,
+        "all_recall": null,
+        "root_recall": null,
+        "avg_cands": 0.01639344262295082
+      },
+      "targeted": {
+        "records": 570,
+        "gold": 702,
+        "all_recall": 0.6381766381766382,
+        "root_recall": 0.5982905982905983,
+        "avg_cands": 5.06140350877193
+      }
+    },
+    "post_selection_baselines": {
+      "rule_based": {
+        "boundary": {
+          "tp": 83,
+          "fp": 296,
+          "fn": 754,
+          "precision": 0.21899736147757257,
+          "recall": 0.0991636798088411,
+          "f1": 0.13651315789473684
+        },
+        "avg_spans_per_record": 0.5156462585034014,
+        "spans_to_gold_ratio": 0.45280764635603343
+      },
+      "lilnormalizer_uk_v10": {
+        "boundary": {
+          "tp": 716,
+          "fp": 236,
+          "fn": 121,
+          "precision": 0.7521008403361344,
+          "recall": 0.8554360812425329,
+          "f1": 0.8004471771939631
+        },
+        "avg_spans_per_record": 1.2952380952380953,
+        "spans_to_gold_ratio": 1.1373954599761051
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "tn-exposure-ledgers-1",
+  "missing": [
+    "canonical DEV and generated candidates",
+    "legacy development/validation and historical corpus inputs",
+    "NeMo generated and regression inputs",
+    "independent rule-based fixtures and experiments",
+    "neural training, validation, qualification and rejected candidates",
+    "later local exposures and provenance aliases"
+  ],
+  "ledgers": []
+}

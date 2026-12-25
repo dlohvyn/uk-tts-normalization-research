@@ -1,0 +1,254 @@
+{
+  "UAH.major": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "гривня",
+        "genitive": "гривні",
+        "dative": "гривні",
+        "accusative": "гривню",
+        "instrumental": "гривнею",
+        "locative": "гривні"
+      },
+      "plural": {
+        "nominative": "гривні",
+        "genitive": "гривень",
+        "dative": "гривням",
+        "accusative": "гривні",
+        "instrumental": "гривнями",
+        "locative": "гривнях"
+      }
+    }
+  },
+  "UAH.minor": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "копійка",
+        "genitive": "копійки",
+        "dative": "копійці",
+        "accusative": "копійку",
+        "instrumental": "копійкою",
+        "locative": "копійці"
+      },
+      "plural": {
+        "nominative": "копійки",
+        "genitive": "копійок",
+        "dative": "копійкам",
+        "accusative": "копійки",
+        "instrumental": "копійками",
+        "locative": "копійках"
+      }
+    }
+  },
+  "USD.major": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "долар",
+        "genitive": "долара",
+        "dative": "долару",
+        "accusative": "долар",
+        "instrumental": "доларом",
+        "locative": "доларі"
+      },
+      "plural": {
+        "nominative": "долари",
+        "genitive": "доларів",
+        "dative": "доларам",
+        "accusative": "долари",
+        "instrumental": "доларами",
+        "locative": "доларах"
+      }
+    }
+  },
+  "cent": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "цент",
+        "genitive": "цента",
+        "dative": "центу",
+        "accusative": "цент",
+        "instrumental": "центом",
+        "locative": "центі"
+      },
+      "plural": {
+        "nominative": "центи",
+        "genitive": "центів",
+        "dative": "центам",
+        "accusative": "центи",
+        "instrumental": "центами",
+        "locative": "центах"
+      }
+    }
+  },
+  "EUR.major": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "євро",
+        "genitive": "євро",
+        "dative": "євро",
+        "accusative": "євро",
+        "instrumental": "євро",
+        "locative": "євро"
+      },
+      "plural": {
+        "nominative": "євро",
+        "genitive": "євро",
+        "dative": "євро",
+        "accusative": "євро",
+        "instrumental": "євро",
+        "locative": "євро"
+      }
+    }
+  },
+  "year": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "рік",
+        "genitive": "року",
+        "dative": "року",
+        "accusative": "рік",
+        "instrumental": "роком",
+        "locative": "році"
+      },
+      "plural": {
+        "nominative": "роки",
+        "genitive": "років",
+        "dative": "рокам",
+        "accusative": "роки",
+        "instrumental": "роками",
+        "locative": "роках"
+      }
+    }
+  },
+  "month": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "місяць",
+        "genitive": "місяця",
+        "dative": "місяцю",
+        "accusative": "місяць",
+        "instrumental": "місяцем",
+        "locative": "місяці"
+      },
+      "plural": {
+        "nominative": "місяці",
+        "genitive": "місяців",
+        "dative": "місяцям",
+        "accusative": "місяці",
+        "instrumental": "місяцями",
+        "locative": "місяцях"
+      }
+    }
+  },
+  "week": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "тиждень",
+        "genitive": "тижня",
+        "dative": "тижню",
+        "accusative": "тиждень",
+        "instrumental": "тижнем",
+        "locative": "тижні"
+      },
+      "plural": {
+        "nominative": "тижні",
+        "genitive": "тижнів",
+        "dative": "тижням",
+        "accusative": "тижні",
+        "instrumental": "тижнями",
+        "locative": "тижнях"
+      }
+    }
+  },
+  "day": {
+    "gender": "m",
+    "paradigm": {
+      "singular": {
+        "nominative": "день",
+        "genitive": "дня",
+        "dative": "дню",
+        "accusative": "день",
+        "instrumental": "днем",
+        "locative": "дні"
+      },
+      "plural": {
+        "nominative": "дні",
+        "genitive": "днів",
+        "dative": "дням",
+        "accusative": "дні",
+        "instrumental": "днями",
+        "locative": "днях"
+      }
+    }
+  },
+  "hour": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "година",
+        "genitive": "години",
+        "dative": "годині",
+        "accusative": "годину",
+        "instrumental": "годиною",
+        "locative": "годині"
+      },
+      "plural": {
+        "nominative": "години",
+        "genitive": "годин",
+        "dative": "годинам",
+        "accusative": "години",
+        "instrumental": "годинами",
+        "locative": "годинах"
+      }
+    }
+  },
+  "minute": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "хвилина",
+        "genitive": "хвилини",
+        "dative": "хвилині",
+        "accusative": "хвилину",
+        "instrumental": "хвилиною",
+        "locative": "хвилині"
+      },
+      "plural": {
+        "nominative": "хвилини",
+        "genitive": "хвилин",
+        "dative": "хвилинам",
+        "accusative": "хвилини",
+        "instrumental": "хвилинами",
+        "locative": "хвилинах"
+      }
+    }
+  },
+  "millisecond": {
+    "gender": "f",
+    "paradigm": {
+      "singular": {
+        "nominative": "мілісекунда",
+        "genitive": "мілісекунди",
+        "dative": "мілісекунді",
+        "accusative": "мілісекунду",
+        "instrumental": "мілісекундою",
+        "locative": "мілісекунді"
+      },
+      "plural": {
+        "nominative": "мілісекунди",
+        "genitive": "мілісекунд",
+        "dative": "мілісекундам",
+        "accusative": "мілісекунди",
+        "instrumental": "мілісекундами",
+        "locative": "мілісекундах"
+      }
+    }
+  }
+}

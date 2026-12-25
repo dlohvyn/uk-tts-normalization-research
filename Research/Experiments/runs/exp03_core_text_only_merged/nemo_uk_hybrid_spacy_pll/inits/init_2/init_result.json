@@ -1,0 +1,86 @@
+{
+  "config_id": "nemo_uk_hybrid_spacy_pll",
+  "action": "init_only",
+  "init_seconds": 1.5634531249961583,
+  "init_peak_rss_mib": 27.71875,
+  "init_children_peak_rss_mib": 178.078125,
+  "engine_meta": {
+    "adapter": "tts_frontend.NemoUKAdapter",
+    "source_revision": "35b281b9d8c795b389e2de068a3be0b145125cfc",
+    "revision_source": "git_cli",
+    "runtime_config": {
+      "mode": "hybrid_spacy_pll",
+      "morphology_policy": "hard",
+      "optimization_profile": "h1",
+      "device": "cpu",
+      "local_files_only": true,
+      "cache_dir": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/regression",
+      "semantic_head_path": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/semantic-head-v2.json"
+    },
+    "worker_runtime": {
+      "python": "3.11.14",
+      "uk_tn_runtime": "0.1.0",
+      "nemo_uk_revision": "35b281b9d8c795b389e2de068a3be0b145125cfc",
+      "nemo_text_processing": "1.1.0",
+      "pynini": "2.1.7",
+      "grammar_fingerprint": "e877acb5de764d845364",
+      "grammar_profile": "strict",
+      "format_locale": null,
+      "config": {
+        "mode": "hybrid_spacy_pll",
+        "cache_dir": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/regression",
+        "device": "cpu",
+        "local_files_only": true,
+        "semantic_margin": 0.0,
+        "pll_margin": 0.0,
+        "provenance_cache_size": 128,
+        "semantic_head_path": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/semantic-head-v2.json",
+        "shared_backbone": true,
+        "morphology_policy": "hard",
+        "morphology_penalty": 0.0,
+        "max_candidates": 32,
+        "max_scored_spans": 16,
+        "structural_protection": false,
+        "integer_evidence": false,
+        "morphology_strategy": "dependency",
+        "temporal_realization": false,
+        "compound_composition": false,
+        "numeric_context": false,
+        "quantity_realization": false,
+        "lexical_context": false,
+        "optimization_profile": "h1",
+        "temporal_digit_context": false,
+        "compound_quantities": false,
+        "measure_realization": false,
+        "math_realization": false
+      }
+    }
+  },
+  "env": {
+    "python": "3.13.12",
+    "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "cpu_count_logical": 8,
+    "threads_requested": 1,
+    "device_requested": "cpu",
+    "offline_env": {
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    },
+    "thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": null
+    },
+    "packages": {
+      "regex": "2026.9.3",
+      "numpy": "2.5.5",
+      "onnxruntime": "1.32.0",
+      "llama-cpp-python": "0.3.38",
+      "torch": "2.15.0",
+      "tts-frontend-toolkit": "0.2.0"
+    }
+  }
+}

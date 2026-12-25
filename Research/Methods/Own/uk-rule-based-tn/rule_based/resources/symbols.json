@@ -1,0 +1,211 @@
+[
+  {
+    "symbol": "№",
+    "group": "reference",
+    "name": "номер",
+    "reference": true,
+    "forms": {
+      "genitive": "номера",
+      "dative": "номеру",
+      "instrumental": "номером",
+      "locative": "номері"
+    }
+  },
+  {
+    "symbol": "§",
+    "group": "reference",
+    "name": "параграф",
+    "reference": true,
+    "forms": {
+      "genitive": "параграфа",
+      "dative": "параграфу",
+      "instrumental": "параграфом",
+      "locative": "параграфі"
+    }
+  },
+  {
+    "symbol": "§§",
+    "group": "reference",
+    "name": "параграфи",
+    "reference": true,
+    "forms": {
+      "genitive": "параграфів",
+      "dative": "параграфам",
+      "instrumental": "параграфами",
+      "locative": "параграфах"
+    }
+  },
+  {
+    "symbol": "¶",
+    "group": "reference",
+    "name": "знак абзацу",
+    "reference": true
+  },
+  {
+    "symbol": "₴",
+    "group": "currency",
+    "name": "гривня",
+    "currency_code": "UAH"
+  },
+  {
+    "symbol": "$",
+    "group": "currency",
+    "name": "знак долара",
+    "currency_code": null
+  },
+  {
+    "symbol": "€",
+    "group": "currency",
+    "name": "євро",
+    "currency_code": "EUR"
+  },
+  {
+    "symbol": "£",
+    "group": "currency",
+    "name": "знак фунта",
+    "currency_code": null
+  },
+  {
+    "symbol": "¥",
+    "group": "currency",
+    "name": "знак єни або юаня",
+    "currency_code": null
+  },
+  {
+    "symbol": "%",
+    "group": "measurement",
+    "name": "відсоток"
+  },
+  {
+    "symbol": "‰",
+    "group": "measurement",
+    "name": "проміле"
+  },
+  {
+    "symbol": "°",
+    "group": "measurement",
+    "name": "градус"
+  },
+  {
+    "symbol": "+",
+    "group": "mathematical",
+    "name": "знак плюса"
+  },
+  {
+    "symbol": "−",
+    "group": "mathematical",
+    "name": "знак мінуса"
+  },
+  {
+    "symbol": "±",
+    "group": "mathematical",
+    "name": "плюс-мінус"
+  },
+  {
+    "symbol": "=",
+    "group": "mathematical",
+    "name": "знак рівності"
+  },
+  {
+    "symbol": "×",
+    "group": "mathematical",
+    "name": "знак множення"
+  },
+  {
+    "symbol": "÷",
+    "group": "mathematical",
+    "name": "знак ділення"
+  },
+  {
+    "symbol": "©",
+    "group": "legal",
+    "name": "авторське право",
+    "reference": true
+  },
+  {
+    "symbol": "®",
+    "group": "legal",
+    "name": "зареєстрована торговельна марка"
+  },
+  {
+    "symbol": "™",
+    "group": "legal",
+    "name": "торговельна марка"
+  },
+  {
+    "symbol": "@",
+    "group": "general",
+    "name": "комерційне ет"
+  },
+  {
+    "symbol": "#",
+    "group": "general",
+    "name": "символ решітки"
+  },
+  {
+    "symbol": "&",
+    "group": "general",
+    "name": "амперсанд",
+    "conjunction": "і"
+  },
+  {
+    "symbol": "*",
+    "group": "general",
+    "name": "зірочка",
+    "explicit_only": true
+  },
+  {
+    "symbol": "/",
+    "group": "general",
+    "name": "коса риска",
+    "explicit_only": true
+  },
+  {
+    "symbol": ".",
+    "group": "punctuation",
+    "name": "крапка",
+    "explicit_only": true
+  },
+  {
+    "symbol": "?",
+    "group": "punctuation",
+    "name": "знак питання",
+    "explicit_only": true
+  },
+  {
+    "symbol": "—",
+    "group": "punctuation",
+    "name": "тире",
+    "explicit_only": true
+  },
+  {
+    "symbol": "-",
+    "group": "punctuation",
+    "name": "дефіс",
+    "explicit_only": true
+  },
+  {
+    "symbol": ",",
+    "group": "punctuation",
+    "name": "кома",
+    "explicit_only": true
+  },
+  {
+    "symbol": ":",
+    "group": "punctuation",
+    "name": "двокрапка",
+    "explicit_only": true
+  },
+  {
+    "symbol": ";",
+    "group": "punctuation",
+    "name": "крапка з комою",
+    "explicit_only": true
+  },
+  {
+    "symbol": "!",
+    "group": "punctuation",
+    "name": "знак оклику",
+    "explicit_only": true
+  }
+]

@@ -1,0 +1,1460 @@
+{
+  "specification_version": "1.0",
+  "dataset": "TN-Standard-Extension-DEV-v1.0",
+  "classes": [
+    "ABBREVIATION",
+    "ADDRESS",
+    "CARDINAL",
+    "DATE",
+    "DECIMAL",
+    "DIGIT",
+    "DURATION",
+    "ELECTRONIC",
+    "FRACTION",
+    "IDENTIFIER",
+    "LETTERS",
+    "MATH",
+    "MEASURE",
+    "MONEY",
+    "ORDINAL",
+    "SYMBOL",
+    "TELEPHONE",
+    "TIME"
+  ],
+  "scenarios": {
+    "EXT-ADDRESS-001": {
+      "class": "ADDRESS",
+      "scenario": "Street and building",
+      "locales": [
+        "uk-UA"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Abbreviation",
+        "Lexical",
+        "Alphabet",
+        "Symbol"
+      ],
+      "scope_bound": "Street cue and building number form one component; preserve names, suffix, punctuation function; no address lookup.",
+      "dev_coverage": {
+        "positive": 12,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-ADDRESS-002": {
+      "class": "ADDRESS",
+      "scenario": "Postal code",
+      "locales": [
+        "uk-UA"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Explicit postal/address context and locale layout; retain zeros.",
+      "dev_coverage": {
+        "positive": 12,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-ADDRESS-003": {
+      "class": "ADDRESS",
+      "scenario": "City or settlement marker and name",
+      "locales": [
+        "uk-UA"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Abbreviation",
+        "Lexical"
+      ],
+      "scope_bound": "Marker and name form complete address component; no inference or translation.",
+      "dev_coverage": {
+        "positive": 9,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-ADDRESS-004": {
+      "class": "ADDRESS",
+      "scenario": "Building subcomponent / flat",
+      "locales": [
+        "uk-UA"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Abbreviation",
+        "Alphabet",
+        "Symbol"
+      ],
+      "scope_bound": "Label binds its value; preserve letter suffix/corpus; independent address components separate.",
+      "dev_coverage": {
+        "positive": 9,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-CARDINAL-001": {
+      "class": "CARDINAL",
+      "scenario": "One-sided inclusive lower bound",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Require context establishing an inclusive lower bound. Read a postfix plus as part of the bound and preserve inclusivity.",
+      "dev_coverage": {
+        "positive": 14,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-CARDINAL-002": {
+      "class": "CARDINAL",
+      "scenario": "Approximation and explicit bound",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Resolve comparison/approximation as quantity qualifier, not standalone operator. Preserve direction and strictness.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-CARDINAL-003": {
+      "class": "CARDINAL",
+      "scenario": "Compact signed integer range",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Both signed bounds explicit; ascending in resolved context; distinguish minus from separator.",
+      "dev_coverage": {
+        "positive": 9,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-CARDINAL-005": {
+      "class": "CARDINAL",
+      "scenario": "Scientific notation with integer mantissa",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Positive single-digit integer mantissa (1–9), ×10 and one positive superscript exponent 1–9; explicit scientific scalar cue; no evaluation. Other notations/signs require separate coverage. Candidate freeze covers only documented active fixture shapes and contexts; no full grammar, alias or locale coverage claim.",
+      "dev_coverage": {
+        "positive": 10,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DATE-001": {
+      "class": "DATE",
+      "scenario": "Quarter or half-year period",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Calendar"
+      ],
+      "scope_bound": "Quarter 1–4 / half-year 1–2; explicit marker; no inferred year or dates.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DATE-002": {
+      "class": "DATE",
+      "scenario": "Week of calendar year",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Calendar"
+      ],
+      "scope_bound": "Require a calendar-week cue with an ordinal week number. Interpret week bounds using the declared convention and preserve the stated week.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DATE-003": {
+      "class": "DATE",
+      "scenario": "Explicit fiscal period notation",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Calendar",
+        "Abbreviation"
+      ],
+      "scope_bound": "Fiscal cue required; no inference of start/end dates; preserve identifier if context indicates code instead.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DECIMAL-001": {
+      "class": "DECIMAL",
+      "scenario": "Scientific notation with decimal mantissa",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Resolve as scalar scientific notation; retain mantissa precision and exponent; no evaluation. Typed exponent is a NUM leaf.",
+      "dev_coverage": {
+        "positive": 13,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-DECIMAL-002": {
+      "class": "DECIMAL",
+      "scenario": "Scientific E notation",
+      "locales": [
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Explicit scientific context; format en-GB/en-US for decimal point; preserve trailing zero and exponent sign; not software code.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DECIMAL-003": {
+      "class": "DECIMAL",
+      "scenario": "Scalar tolerance",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Context establishes nominal scalar and nonnegative tolerance; no inferred uncertainty model.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DECIMAL-004": {
+      "class": "DECIMAL",
+      "scenario": "Decimal quantity bound or approximation",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Preserve inclusive/strict and direction; no implicit operand.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DECIMAL-005": {
+      "class": "DECIMAL",
+      "scenario": "Signed decimal range beyond Core",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Signed decimal bounds with context; preserve sign and precision; no arithmetic interpretation.",
+      "dev_coverage": {
+        "positive": 10,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DURATION-001": {
+      "class": "DURATION",
+      "scenario": "Different-unit duration range",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "Explicit duration range, compatible units; no conversion.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DURATION-002": {
+      "class": "DURATION",
+      "scenario": "Qualified duration",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "Milliseconds already Core; qualifier is the delta. Elapsed latency is DURATION; frequency is MEASURE.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DURATION-003": {
+      "class": "DURATION",
+      "scenario": "Fractional positional seconds",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit"
+      ],
+      "scope_bound": "Duration cue determines HMS; preserve explicit components/precision; no clock-time reading.",
+      "dev_coverage": {
+        "positive": 6,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-DURATION-004": {
+      "class": "DURATION",
+      "scenario": "Range of compound durations",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "Both complete bounds, explicit compact range; no conversion or carry; compatible time units.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-ELECTRONIC-001": {
+      "class": "ELECTRONIC",
+      "scenario": "Email mailbox",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Alphabet",
+        "Symbol",
+        "Lexical"
+      ],
+      "scope_bound": "Use the covered ASCII email shapes. Preserve the local part, case and significant separators.",
+      "dev_coverage": {
+        "positive": 13,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-ELECTRONIC-002": {
+      "class": "ELECTRONIC",
+      "scenario": "Domain or basic HTTP(S) URL",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Alphabet",
+        "Symbol",
+        "Lexical"
+      ],
+      "scope_bound": "Explicit scheme or domain context; exclude prose punctuation; no navigation or decoding.",
+      "dev_coverage": {
+        "positive": 14,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-ELECTRONIC-003": {
+      "class": "ELECTRONIC",
+      "scenario": "URL query and fragment",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Alphabet",
+        "Symbol",
+        "Lexical"
+      ],
+      "scope_bound": "At least query or fragment for this scenario; preserve delimiter and ordering; never rewrite partial URL.",
+      "dev_coverage": {
+        "positive": 9,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-ELECTRONIC-004": {
+      "class": "ELECTRONIC",
+      "scenario": "Handle or hashtag",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Alphabet",
+        "Symbol",
+        "Lexical"
+      ],
+      "scope_bound": "Explicit electronic handle or hashtag use; do not translate or strip meaningful underscore.",
+      "dev_coverage": {
+        "positive": 10,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-ELECTRONIC-005": {
+      "class": "ELECTRONIC",
+      "scenario": "IPv4 address",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Each octet 0–255, unambiguous IPv4 context; no leading-zero reinterpretation; no IPv6.",
+      "dev_coverage": {
+        "positive": 9,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-ELECTRONIC-006": {
+      "class": "ELECTRONIC",
+      "scenario": "Filename or path",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Alphabet",
+        "Symbol",
+        "Lexical"
+      ],
+      "scope_bound": "Filename/path cue; preserve case-sensitive characters; do not execute; exclude terminal commands.",
+      "dev_coverage": {
+        "positive": 7,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-FRACTION-001": {
+      "class": "FRACTION",
+      "scenario": "Compact signed fractional range",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Both fractions have nonzero denominator; no reduction; distinguish range delimiter and sign.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-FRACTION-002": {
+      "class": "FRACTION",
+      "scenario": "Fraction bound or approximation",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Context establishes approximate fractional amount; no conversion.",
+      "dev_coverage": {
+        "positive": 6,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-IDENTIFIER-001": {
+      "class": "IDENTIFIER",
+      "scenario": "Explicit reference or order code",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Alphabet",
+        "Symbol",
+        "Lexical"
+      ],
+      "scope_bound": "Reference/model/registration cue or registered grammar; keep significant separators and leading zeros.",
+      "dev_coverage": {
+        "positive": 12,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-IDENTIFIER-002": {
+      "class": "IDENTIFIER",
+      "scenario": "Product/model identifier",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Alphabet",
+        "Lexical"
+      ],
+      "scope_bound": "Registered model grammar/context; retain all identifier parts, not external brand; candidate letter reading to validate.",
+      "dev_coverage": {
+        "positive": 12,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-IDENTIFIER-003": {
+      "class": "IDENTIFIER",
+      "scenario": "Software version",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Alphabet",
+        "Symbol",
+        "Lexical"
+      ],
+      "scope_bound": "Version cue or conventional registered prefix; numeric segments not decimal; retain dots and zeros.",
+      "dev_coverage": {
+        "positive": 13,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-IDENTIFIER-004": {
+      "class": "IDENTIFIER",
+      "scenario": "Standards, registration, publication identifiers",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Alphabet",
+        "Symbol",
+        "Lexical"
+      ],
+      "scope_bound": "Registry/semantic cue establishes identity; label included when integral; no lookup or checksum repair.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-IDENTIFIER-005": {
+      "class": "IDENTIFIER",
+      "scenario": "ISBN/ISSN/DOI identifiers",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Alphabet",
+        "Symbol",
+        "Lexical"
+      ],
+      "scope_bound": "Require an explicit ISBN, ISSN or DOI identifier cue and preserve the identifier exactly. A full DOI URL is an ELECTRONIC span.",
+      "dev_coverage": {
+        "positive": 10,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-IDENTIFIER-006": {
+      "class": "IDENTIFIER",
+      "scenario": "Letter-symbol model suffix",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Alphabet",
+        "Symbol",
+        "Lexical"
+      ],
+      "scope_bound": "Explicit interface/model designation; ordinary Core letter-symbol names retain LETTERS.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-IDENTIFIER-007": {
+      "class": "IDENTIFIER",
+      "scenario": "Explicit numeric identity code",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Lexical"
+      ],
+      "scope_bound": "Explicit order/reference/registration context; no conversion to quantity; preserve all digits.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-LETTERS-001": {
+      "class": "LETTERS",
+      "scenario": "Greek standalone letter or sequence",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Alphabet",
+        "Lexical"
+      ],
+      "scope_bound": "Recognize a standalone Greek letter or sequence in a letter-reading context. Classify an equation or measurement containing the letter as a specialized span.",
+      "dev_coverage": {
+        "positive": 12,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-MATH-001": {
+      "class": "MATH",
+      "scenario": "Basic binary arithmetic",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol",
+        "Alphabet"
+      ],
+      "scope_bound": "Arithmetic cue and well-formed operands; ASCII aliases contextual; no evaluation.",
+      "dev_coverage": {
+        "positive": 18,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-MATH-002": {
+      "class": "MATH",
+      "scenario": "Equality and comparisons",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol",
+        "Alphabet"
+      ],
+      "scope_bound": "Preserve relation direction and strictness; alias >= recognized only as operator.",
+      "dev_coverage": {
+        "positive": 12,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-MATH-003": {
+      "class": "MATH",
+      "scenario": "Powers and simple variables",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol",
+        "Alphabet"
+      ],
+      "scope_bound": "Exponent belongs to mathematical expression, not measurement unit or scalar notation.",
+      "dev_coverage": {
+        "positive": 9,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MATH-004": {
+      "class": "MATH",
+      "scenario": "Simple root",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Require an explicit simple root with an identifiable operand. Preserve the scope of the root.",
+      "dev_coverage": {
+        "positive": 9,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MATH-005": {
+      "class": "MATH",
+      "scenario": "Parenthesized expression and precedence",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol",
+        "Alphabet"
+      ],
+      "scope_bound": "Balanced grouping; verbalization must preserve grouping/precedence; no simplification.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MATH-006": {
+      "class": "MATH",
+      "scenario": "Multi-operation arithmetic with precedence",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol",
+        "Alphabet"
+      ],
+      "scope_bound": "At least two operators; no evaluation; use grouping-aware reading if necessary to preserve meaning.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MEASURE-001": {
+      "class": "MEASURE",
+      "scenario": "Decimal/binary digital units",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit"
+      ],
+      "scope_bound": "Positive integral amount plus exact case-sensitive KiB, MiB or GiB; explicit storage/binary-unit context; no conversion. No MB (Core) or unverified aliases. Candidate freeze covers only documented active fixture shapes and contexts; no full grammar, alias or locale coverage claim.",
+      "dev_coverage": {
+        "positive": 14,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-MEASURE-004": {
+      "class": "MEASURE",
+      "scenario": "Dimensions with shared unit",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "Explicit dimensional reading; preserve order and unit scope; do not multiply.",
+      "dev_coverage": {
+        "positive": 12,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-MEASURE-005": {
+      "class": "MEASURE",
+      "scenario": "Contextual display resolution",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "Display/resolution cue required without explicit unit; do not insert pixels if not present.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MEASURE-006": {
+      "class": "MEASURE",
+      "scenario": "Technical aspect ratio",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Symbol"
+      ],
+      "scope_bound": "Explicit technical ratio context; no ratio reduction; sports scores excluded.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MEASURE-007": {
+      "class": "MEASURE",
+      "scenario": "Quantity tolerance",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "Tolerance nonnegative; unit applies to both components unless explicitly separate; preserve precision.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MEASURE-008": {
+      "class": "MEASURE",
+      "scenario": "Quantity bound/approximation",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "Qualifier modifies quantity; preserve inequality strictness.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MEASURE-009": {
+      "class": "MEASURE",
+      "scenario": "Signed compact temperature range",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "Temperature range cue, shared unit; preserve explicit signs, no conversion.",
+      "dev_coverage": {
+        "positive": 12,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-MEASURE-010": {
+      "class": "MEASURE",
+      "scenario": "Different-unit range",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "Compatible dimensions, explicit range; no conversion in output; not independent items.",
+      "dev_coverage": {
+        "positive": 6,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MEASURE-011": {
+      "class": "MEASURE",
+      "scenario": "New compound rates and concentration",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "Registered basis (including explicit denominator value); keep numerator and denominator quantities; no calculation.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MONEY-001": {
+      "class": "MONEY",
+      "scenario": "Additional currency codes",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Currency"
+      ],
+      "scope_bound": "Positive integral amount plus explicit CAD or CHF code in Ukrainian context; no symbol inference, minor units, currency conversion or general registry expansion. Candidate freeze covers only documented active fixture shapes and contexts; no full grammar, alias or locale coverage claim.",
+      "dev_coverage": {
+        "positive": 14,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-MONEY-002": {
+      "class": "MONEY",
+      "scenario": "Price per unit",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Currency",
+        "Unit",
+        "Symbol"
+      ],
+      "scope_bound": "One span; denominator is registered unit, not currency exchange; preserve price basis.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MONEY-003": {
+      "class": "MONEY",
+      "scenario": "Money approximation or bound",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Currency",
+        "Symbol"
+      ],
+      "scope_bound": "Do not drop qualifier or resolve ambiguous currency without evidence.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MONEY-004": {
+      "class": "MONEY",
+      "scenario": "Cross-currency range",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Currency",
+        "Symbol"
+      ],
+      "scope_bound": "Require explicit contextual evidence of a range. Preserve both amounts, their order and both currency identities without conversion.",
+      "dev_coverage": {
+        "positive": 6,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-MONEY-005": {
+      "class": "MONEY",
+      "scenario": "Signed monetary range",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Currency",
+        "Symbol"
+      ],
+      "scope_bound": "Contextually valid signed amounts; currency shared; preserve both signs.",
+      "dev_coverage": {
+        "positive": 10,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-TELEPHONE-003": {
+      "class": "TELEPHONE",
+      "scenario": "Foreign national / parenthesized number",
+      "locales": [
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Telephone",
+        "Symbol"
+      ],
+      "scope_bound": "Paired parentheses required when used; en-US/en-GB country context and registered national layout; preserve area code.",
+      "dev_coverage": {
+        "positive": 9,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-TELEPHONE-005": {
+      "class": "TELEPHONE",
+      "scenario": "Short service / toll-free number",
+      "locales": [
+        "uk-UA"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Telephone",
+        "Symbol"
+      ],
+      "scope_bound": "Require explicit service-number context and a covered layout. Preserve the number and its digit grouping.",
+      "dev_coverage": {
+        "positive": 10,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-TELEPHONE-007": {
+      "class": "TELEPHONE",
+      "scenario": "Labelled internal extension without public number",
+      "locales": [
+        "uk-UA"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Telephone",
+        "Abbreviation"
+      ],
+      "scope_bound": "Explicit internal telephone extension cue; retain leading zero; not a public number.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    },
+    "EXT-TIME-001": {
+      "class": "TIME",
+      "scenario": "Time with named zone or explicit UTC offset",
+      "locales": [
+        "uk-UA",
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Timezone",
+        "Alphabet",
+        "Symbol"
+      ],
+      "scope_bound": "Require a time of day with a recognized time-zone label or explicit UTC offset. Preserve the label or offset without time conversion or daylight-saving inference.",
+      "dev_coverage": {
+        "positive": 12,
+        "contrast": 3,
+        "negative": 1
+      }
+    },
+    "EXT-TIME-002": {
+      "class": "TIME",
+      "scenario": "Time with fractional seconds",
+      "locales": [
+        "en-GB",
+        "en-US"
+      ],
+      "profiles": [
+        "NATURAL_READING",
+        "EXACT_READING"
+      ],
+      "registries": [
+        "Locale",
+        "Calendar"
+      ],
+      "scope_bound": "Clock format and locale establish decimal separator; retain fractional precision, no rounding.",
+      "dev_coverage": {
+        "positive": 8,
+        "contrast": 2,
+        "negative": 1
+      }
+    }
+  }
+}

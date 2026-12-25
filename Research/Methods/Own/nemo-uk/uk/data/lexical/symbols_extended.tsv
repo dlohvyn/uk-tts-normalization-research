@@ -1,0 +1,2 @@
+surface	spoken	mode	priority	source
+¥	знак єни або юаня	READ_SYMBOL	0	SYM-02; ambiguous symbol name, not currency resolution

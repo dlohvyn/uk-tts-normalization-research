@@ -1,0 +1,1758 @@
+{
+  "protocol_id": "pre-test-protocol-v1.0",
+  "dataset_revision": "4dcd65523d6ea935f8c4a0bbfa88809ec5f4790c",
+  "run_dir": "Research/Experiments/runs/exp02_extension_test_merged",
+  "split": "extension_test",
+  "evaluated_records": 735,
+  "bootstrap": {
+    "resamples": 10000,
+    "ci": 0.95,
+    "seed": 42
+  },
+  "configs": {
+    "gemma_3_270m_uk_verbalizer": {
+      "quality": {
+        "config_id": "gemma_3_270m_uk_verbalizer",
+        "records": 735,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "partial_count": 0,
+        "partial_rate": 0.0,
+        "em": 0.26666666666666666,
+        "em_hits": 196,
+        "em_norm": 0.26666666666666666,
+        "em_norm_hits": 196,
+        "em_alt": 0.2717241379310345,
+        "em_alt_hits": 197,
+        "em_alt_den": 725,
+        "em_alt_skipped_ge2_multi": 10,
+        "wer": 0.21521760780798727,
+        "wer_edits": 2161,
+        "wer_len": 10041,
+        "cer": 0.12212177810982443,
+        "cer_edits": 8173,
+        "cer_len": 66925,
+        "fpr_clean": 0.29508196721311475,
+        "neg_total": 61,
+        "neg_evaluated": 61,
+        "neg_changed": 18,
+        "cohorts": {
+          "natural": {
+            "n": 104,
+            "em": 0.3173076923076923,
+            "em_norm": 0.3173076923076923,
+            "failures": 0,
+            "partial": 0
+          },
+          "negative": {
+            "n": 61,
+            "em": 0.7049180327868853,
+            "em_norm": 0.7049180327868853,
+            "failures": 0,
+            "partial": 0
+          },
+          "targeted": {
+            "n": 570,
+            "em": 0.21052631578947367,
+            "em_norm": 0.21052631578947367,
+            "failures": 0,
+            "partial": 0
+          }
+        },
+        "by_annotation_status": {
+          "assisted_unreviewed": {
+            "n": 735,
+            "em": 0.26666666666666666,
+            "failures": 0
+          }
+        }
+      },
+      "performance": {
+        "init_runs": 1,
+        "init_seconds_mean": 0.975069332998828,
+        "init_seconds_all": [
+          0.975069332998828
+        ],
+        "init_peak_rss_mib_max": 414.734375,
+        "run_peak_rss_mib": 466.71875,
+        "children_peak_rss_mib": null,
+        "effective_peak_rss_mib": 466.71875,
+        "warmup_passes": 0,
+        "measured_passes": 1,
+        "latency": {
+          "count": 735,
+          "mean_ms": 525.1331625753961,
+          "median_ms": 493.3264999999665,
+          "p95_ms": 789.9170918011804,
+          "min_ms": 225.61558300367324,
+          "max_ms": 2118.060125001648
+        },
+        "q_rec_per_s_mean": 1.9042217275779745,
+        "q_char_per_s_mean": 109.78162106719604
+      },
+      "engine_meta": {
+        "adapter": "tts_frontend.GemmaUKAdapter",
+        "source_revision": "6771e190c394f4d83080650a1c4497be53264b97",
+        "revision_source": "git_cli",
+        "model_path": "/Volumes/External/research/dissertation/Code/tts_frontend/.models/gemma-3-270m-uk-verbalizer/gguf/model-f16.gguf",
+        "device": "cpu",
+        "threads": 1,
+        "max_new_tokens": 192,
+        "init_metadata": {
+          "model_id": "skypro1111/gemma-3-270m-uk-verbalizer",
+          "revision": "6771e190c394f4d83080650a1c4497be53264b97",
+          "sha256": "069adb9b5c04ffdd8ace64b810f68e5a05b1ec1e165933a2b240d5eef4c4f370",
+          "preprocessing_hashes": {
+            "digit_router.py": "33b770926294ad491d8a6e524de5c9cd801ffc406d8f373b56e078cc50993553",
+            "bignum_spacing.py": "c2257d5e3a4557196a2641e4f86c929f16198a968ab9a113e9be36c56c8728a1"
+          },
+          "device": "cpu",
+          "threads": 1,
+          "decoding": {
+            "greedy": true,
+            "digit_bias": -100,
+            "max_new_tokens": 192
+          },
+          "preprocessing": {
+            "digit_router": false,
+            "preprocessed_text": "Привіт."
+          },
+          "runtime": {
+            "llama_cpp_python": "0.3.38",
+            "gpu_offload_requested": false
+          },
+          "prompt_tokens": 12,
+          "completion_tokens": 3
+        }
+      },
+      "env": {
+        "python": "3.13.12",
+        "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "cpu_count_logical": 8,
+        "threads_requested": 1,
+        "device_requested": "cpu",
+        "offline_env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1"
+        },
+        "thread_env": {
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": null
+        },
+        "packages": {
+          "regex": "2026.9.3",
+          "numpy": "2.5.5",
+          "onnxruntime": "1.32.0",
+          "llama-cpp-python": "0.3.38",
+          "torch": "2.15.0",
+          "tts-frontend-toolkit": "0.2.0"
+        }
+      },
+      "predictions_sha256": "b245aa78b359130ec6c02e2bdceb72280d737a36dde97706962869032220dc51"
+    },
+    "identity": {
+      "quality": {
+        "config_id": "identity",
+        "records": 735,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "partial_count": 0,
+        "partial_rate": 0.0,
+        "em": 0.08299319727891157,
+        "em_hits": 61,
+        "em_norm": 0.08299319727891157,
+        "em_norm_hits": 61,
+        "em_alt": 0.08413793103448276,
+        "em_alt_hits": 61,
+        "em_alt_den": 725,
+        "em_alt_skipped_ge2_multi": 10,
+        "wer": 0.5008465292301564,
+        "wer_edits": 5029,
+        "wer_len": 10041,
+        "cer": 0.4456331714605902,
+        "cer_edits": 29824,
+        "cer_len": 66925,
+        "fpr_clean": 0.0,
+        "neg_total": 61,
+        "neg_evaluated": 61,
+        "neg_changed": 0,
+        "cohorts": {
+          "natural": {
+            "n": 104,
+            "em": 0.0,
+            "em_norm": 0.0,
+            "failures": 0,
+            "partial": 0
+          },
+          "negative": {
+            "n": 61,
+            "em": 1.0,
+            "em_norm": 1.0,
+            "failures": 0,
+            "partial": 0
+          },
+          "targeted": {
+            "n": 570,
+            "em": 0.0,
+            "em_norm": 0.0,
+            "failures": 0,
+            "partial": 0
+          }
+        },
+        "by_annotation_status": {
+          "assisted_unreviewed": {
+            "n": 735,
+            "em": 0.08299319727891157,
+            "failures": 0
+          }
+        }
+      },
+      "performance": {
+        "init_runs": 1,
+        "init_seconds_mean": 7.133300096029416e-05,
+        "init_seconds_all": [
+          7.133300096029416e-05
+        ],
+        "init_peak_rss_mib_max": 25.90625,
+        "run_peak_rss_mib": 26.9375,
+        "children_peak_rss_mib": null,
+        "effective_peak_rss_mib": 26.9375,
+        "warmup_passes": 0,
+        "measured_passes": 1,
+        "latency": {
+          "count": 735,
+          "mean_ms": 0.0004022286770877992,
+          "median_ms": 0.00033300602808594704,
+          "p95_ms": 0.0004160028765909374,
+          "min_ms": 0.00029199873097240925,
+          "max_ms": 0.018375001673121005
+        },
+        "q_rec_per_s_mean": 387266.6722113575,
+        "q_char_per_s_mean": 22326582.269774236
+      },
+      "engine_meta": {
+        "adapter": "identity_verbatim",
+        "source_revision": null,
+        "revision_source": "builtin"
+      },
+      "env": {
+        "python": "3.13.12",
+        "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "cpu_count_logical": 8,
+        "threads_requested": 1,
+        "device_requested": "cpu",
+        "offline_env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1"
+        },
+        "thread_env": {
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": null
+        },
+        "packages": {
+          "regex": "2026.9.3",
+          "numpy": "2.5.5",
+          "onnxruntime": "1.32.0",
+          "llama-cpp-python": "0.3.38",
+          "torch": "2.15.0",
+          "tts-frontend-toolkit": "0.2.0"
+        }
+      },
+      "predictions_sha256": "6c884b8a46e00a3b82581f08097ac858fb00ae5974c4cd9306500e727cfdfcec"
+    },
+    "lilnormalizer_uk_v10": {
+      "quality": {
+        "config_id": "lilnormalizer_uk_v10",
+        "records": 735,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "partial_count": 11,
+        "partial_rate": 0.014965986394557823,
+        "em": 0.2829931972789116,
+        "em_hits": 208,
+        "em_norm": 0.2829931972789116,
+        "em_norm_hits": 208,
+        "em_alt": 0.2868965517241379,
+        "em_alt_hits": 208,
+        "em_alt_den": 725,
+        "em_alt_skipped_ge2_multi": 10,
+        "wer": 0.20954088238223284,
+        "wer_edits": 2104,
+        "wer_len": 10041,
+        "cer": 0.11248412401942473,
+        "cer_edits": 7528,
+        "cer_len": 66925,
+        "fpr_clean": 0.29508196721311475,
+        "neg_total": 61,
+        "neg_evaluated": 61,
+        "neg_changed": 18,
+        "cohorts": {
+          "natural": {
+            "n": 104,
+            "em": 0.33653846153846156,
+            "em_norm": 0.33653846153846156,
+            "failures": 0,
+            "partial": 4
+          },
+          "negative": {
+            "n": 61,
+            "em": 0.7049180327868853,
+            "em_norm": 0.7049180327868853,
+            "failures": 0,
+            "partial": 0
+          },
+          "targeted": {
+            "n": 570,
+            "em": 0.22807017543859648,
+            "em_norm": 0.22807017543859648,
+            "failures": 0,
+            "partial": 7
+          }
+        },
+        "by_annotation_status": {
+          "assisted_unreviewed": {
+            "n": 735,
+            "em": 0.2829931972789116,
+            "failures": 0
+          }
+        },
+        "span_metrics": {
+          "boundary": {
+            "tp": 716,
+            "fp": 236,
+            "fn": 121,
+            "precision": 0.7521008403361344,
+            "recall": 0.8554360812425329,
+            "f1": 0.8004471771939631
+          },
+          "acc_class_on_matched": 0.5068762278978389,
+          "acc_class_den": 509,
+          "acc_span_on_matched": 0.28631284916201116,
+          "acc_span_den": 716,
+          "class_macro_f1": 0.20830474048373732,
+          "class_macro_classes": [
+            "ABBREVIATION",
+            "ADDRESS",
+            "CARDINAL",
+            "DATE",
+            "DECIMAL",
+            "DIGIT",
+            "DURATION",
+            "ELECTRONIC",
+            "EMOJI",
+            "FRACTION",
+            "IDENTIFIER",
+            "LATIN",
+            "LETTERS",
+            "MATH",
+            "MEASURE",
+            "MONEY",
+            "ORDINAL",
+            "PUNCT",
+            "RANGE",
+            "ROMAN",
+            "SYMBOL",
+            "TELEPHONE",
+            "TIME"
+          ],
+          "per_class": {
+            "ABBREVIATION": {
+              "tp": 1,
+              "fp": 58,
+              "fn": 0,
+              "precision": 0.01694915254237288,
+              "recall": 1.0,
+              "f1": 0.03333333333333333
+            },
+            "ADDRESS": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 68,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "CARDINAL": {
+              "tp": 15,
+              "fp": 37,
+              "fn": 39,
+              "precision": 0.28846153846153844,
+              "recall": 0.2777777777777778,
+              "f1": 0.2830188679245283
+            },
+            "DATE": {
+              "tp": 9,
+              "fp": 11,
+              "fn": 25,
+              "precision": 0.45,
+              "recall": 0.2647058823529412,
+              "f1": 0.3333333333333333
+            },
+            "DECIMAL": {
+              "tp": 6,
+              "fp": 1,
+              "fn": 43,
+              "precision": 0.8571428571428571,
+              "recall": 0.12244897959183673,
+              "f1": 0.21428571428571427
+            },
+            "DIGIT": {
+              "tp": 0,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0
+            },
+            "DURATION": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 47,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "ELECTRONIC": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "EMOJI": {
+              "tp": 0,
+              "fp": 5,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0
+            },
+            "FRACTION": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 16,
+              "precision": 1.0,
+              "recall": 0.2727272727272727,
+              "f1": 0.42857142857142855
+            },
+            "IDENTIFIER": {
+              "tp": 0,
+              "fp": 10,
+              "fn": 24,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "LATIN": {
+              "tp": 0,
+              "fp": 8,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0
+            },
+            "LETTERS": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 32,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "MATH": {
+              "tp": 36,
+              "fp": 12,
+              "fn": 16,
+              "precision": 0.75,
+              "recall": 0.6923076923076923,
+              "f1": 0.72
+            },
+            "MEASURE": {
+              "tp": 92,
+              "fp": 2,
+              "fn": 21,
+              "precision": 0.9787234042553191,
+              "recall": 0.8141592920353983,
+              "f1": 0.8888888888888888
+            },
+            "MONEY": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 5,
+              "precision": 1.0,
+              "recall": 0.9230769230769231,
+              "f1": 0.96
+            },
+            "ORDINAL": {
+              "tp": 0,
+              "fp": 10,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0
+            },
+            "PUNCT": {
+              "tp": 0,
+              "fp": 49,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0
+            },
+            "RANGE": {
+              "tp": 0,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0
+            },
+            "ROMAN": {
+              "tp": 0,
+              "fp": 10,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0
+            },
+            "SYMBOL": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0
+            },
+            "TELEPHONE": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "TIME": {
+              "tp": 33,
+              "fp": 3,
+              "fn": 2,
+              "precision": 0.9166666666666666,
+              "recall": 0.9428571428571428,
+              "f1": 0.9295774647887324
+            }
+          }
+        }
+      },
+      "performance": {
+        "init_runs": 3,
+        "init_seconds_mean": 0.3412865276647305,
+        "init_seconds_all": [
+          0.495213624999451,
+          0.26521404099912615,
+          0.2634319169956143
+        ],
+        "init_peak_rss_mib_max": 149.703125,
+        "run_peak_rss_mib": 305.921875,
+        "children_peak_rss_mib": null,
+        "effective_peak_rss_mib": 305.921875,
+        "warmup_passes": 1,
+        "measured_passes": 5,
+        "latency": {
+          "count": 3675,
+          "mean_ms": 56.08494972437739,
+          "median_ms": 49.11254200123949,
+          "p95_ms": 115.69801259756785,
+          "min_ms": 6.580749999557156,
+          "max_ms": 268.32937500148546
+        },
+        "q_rec_per_s_mean": 17.8493155300235,
+        "q_char_per_s_mean": 1029.0433962846475
+      },
+      "engine_meta": {
+        "adapter": "tts_frontend.LilNormalizerAdapter",
+        "source_revision": "f3a087391779db9773f5b2e8683123e28dd6ab01",
+        "revision_source": "git_cli",
+        "model_dir": "/Volumes/External/research/dissertation/Code/tts_frontend/.models/lilnormalizer-uk/onnx",
+        "threads": 1,
+        "provider": "CPUExecutionProvider",
+        "init_metadata": {
+          "model_id": "skypro1111/lilnormalizer-uk",
+          "revision": "fa5345a614b4890d93d2b7f4baccee70e0c00fa0",
+          "source_revision": "f3a087391779db9773f5b2e8683123e28dd6ab01",
+          "model_hashes": {
+            "config.json": "8bca21bebd766f279b5edb1691bc248bb3a0ef31bf1b3f1ad99cd8155efa7f37",
+            "encoder.onnx": "ce64438b278cc0bb745a3e7294ddb5daf6236dbc891527edfc6a0e325e173225",
+            "spans.onnx": "447a027a4ffcc0cc4ba1e1eb218550be28d2ebab964037d6a6fba1082d6f31d3",
+            "decoder_step.onnx": "5c4f856b6ab6d6bb4f9ee4df46366349b077bbdbc254fb11fd18a910dd7658ea"
+          },
+          "threads": 1,
+          "provider": "CPUExecutionProvider",
+          "decoding": {
+            "beam_size": 1
+          },
+          "runtime": {
+            "onnxruntime": "1.32.0",
+            "lilnormalizer": "1.0.0"
+          }
+        }
+      },
+      "env": {
+        "python": "3.13.12",
+        "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "cpu_count_logical": 8,
+        "threads_requested": 1,
+        "device_requested": "cpu",
+        "offline_env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1"
+        },
+        "thread_env": {
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": null
+        },
+        "packages": {
+          "regex": "2026.9.3",
+          "numpy": "2.5.5",
+          "onnxruntime": "1.32.0",
+          "llama-cpp-python": "0.3.38",
+          "torch": "2.15.0",
+          "tts-frontend-toolkit": "0.2.0"
+        }
+      },
+      "predictions_sha256": "6a77ce9225a645aa47cf6fb1ad4d74d34e57272b16d94885d550ec5f7fee903d"
+    },
+    "nemo_uk_deterministic_routed": {
+      "quality": {
+        "config_id": "nemo_uk_deterministic_routed",
+        "records": 735,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "partial_count": 0,
+        "partial_rate": 0.0,
+        "em": 0.14965986394557823,
+        "em_hits": 110,
+        "em_norm": 0.14965986394557823,
+        "em_norm_hits": 110,
+        "em_alt": 0.15172413793103448,
+        "em_alt_hits": 110,
+        "em_alt_den": 725,
+        "em_alt_skipped_ge2_multi": 10,
+        "wer": 0.4263519569763968,
+        "wer_edits": 4281,
+        "wer_len": 10041,
+        "cer": 0.35595069107209565,
+        "cer_edits": 23822,
+        "cer_len": 66925,
+        "fpr_clean": 0.0,
+        "neg_total": 61,
+        "neg_evaluated": 61,
+        "neg_changed": 0,
+        "cohorts": {
+          "natural": {
+            "n": 104,
+            "em": 0.028846153846153848,
+            "em_norm": 0.028846153846153848,
+            "failures": 0,
+            "partial": 0
+          },
+          "negative": {
+            "n": 61,
+            "em": 1.0,
+            "em_norm": 1.0,
+            "failures": 0,
+            "partial": 0
+          },
+          "targeted": {
+            "n": 570,
+            "em": 0.08070175438596491,
+            "em_norm": 0.08070175438596491,
+            "failures": 0,
+            "partial": 0
+          }
+        },
+        "by_annotation_status": {
+          "assisted_unreviewed": {
+            "n": 735,
+            "em": 0.14965986394557823,
+            "failures": 0
+          }
+        }
+      },
+      "performance": {
+        "init_runs": 1,
+        "init_seconds_mean": 2.3386424999989686,
+        "init_seconds_all": [
+          2.3386424999989686
+        ],
+        "init_peak_rss_mib_max": 27.84375,
+        "run_peak_rss_mib": 29.125,
+        "children_peak_rss_mib": 618.046875,
+        "effective_peak_rss_mib": 618.046875,
+        "warmup_passes": 0,
+        "measured_passes": 1,
+        "latency": {
+          "count": 735,
+          "mean_ms": 3.721476715665111,
+          "median_ms": 1.865500002168119,
+          "p95_ms": 4.6205916987673845,
+          "min_ms": 0.9883329985314049,
+          "max_ms": 475.3059169961489
+        },
+        "q_rec_per_s_mean": 267.15428883937483,
+        "q_char_per_s_mean": 15401.899095618597
+      },
+      "engine_meta": {
+        "adapter": "tts_frontend.NemoUKAdapter",
+        "source_revision": "35b281b9d8c795b389e2de068a3be0b145125cfc",
+        "revision_source": "git_cli",
+        "runtime_config": {
+          "mode": "deterministic_routed",
+          "optimization_profile": "h1",
+          "device": "cpu",
+          "local_files_only": true,
+          "cache_dir": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/regression"
+        },
+        "worker_runtime": {
+          "python": "3.11.14",
+          "uk_tn_runtime": "0.1.0",
+          "nemo_uk_revision": "35b281b9d8c795b389e2de068a3be0b145125cfc",
+          "nemo_text_processing": "1.1.0",
+          "pynini": "2.1.7",
+          "grammar_fingerprint": "e877acb5de764d845364",
+          "grammar_profile": "strict",
+          "format_locale": null,
+          "config": {
+            "mode": "deterministic_routed",
+            "cache_dir": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/regression",
+            "device": "cpu",
+            "local_files_only": true,
+            "semantic_margin": 0.0,
+            "pll_margin": 0.0,
+            "provenance_cache_size": 128,
+            "semantic_head_path": null,
+            "shared_backbone": true,
+            "morphology_policy": null,
+            "morphology_penalty": 0.0,
+            "max_candidates": 32,
+            "max_scored_spans": 16,
+            "structural_protection": false,
+            "integer_evidence": false,
+            "morphology_strategy": "dependency",
+            "temporal_realization": false,
+            "compound_composition": false,
+            "numeric_context": false,
+            "quantity_realization": false,
+            "lexical_context": false,
+            "optimization_profile": "h1",
+            "temporal_digit_context": false,
+            "compound_quantities": false,
+            "measure_realization": false,
+            "math_realization": false
+          }
+        }
+      },
+      "env": {
+        "python": "3.13.12",
+        "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "cpu_count_logical": 8,
+        "threads_requested": 1,
+        "device_requested": "cpu",
+        "offline_env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1"
+        },
+        "thread_env": {
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": null
+        },
+        "packages": {
+          "regex": "2026.9.3",
+          "numpy": "2.5.5",
+          "onnxruntime": "1.32.0",
+          "llama-cpp-python": "0.3.38",
+          "torch": "2.15.0",
+          "tts-frontend-toolkit": "0.2.0"
+        }
+      },
+      "predictions_sha256": "4bc9297f6df5bd3c96eae0a7ebad41851f9b0026f7c086871c48bcb953025e6c"
+    },
+    "nemo_uk_hybrid_pll": {
+      "quality": {
+        "config_id": "nemo_uk_hybrid_pll",
+        "records": 735,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "partial_count": 93,
+        "partial_rate": 0.12653061224489795,
+        "em": 0.13333333333333333,
+        "em_hits": 98,
+        "em_norm": 0.13333333333333333,
+        "em_norm_hits": 98,
+        "em_alt": 0.13517241379310344,
+        "em_alt_hits": 98,
+        "em_alt_den": 725,
+        "em_alt_skipped_ge2_multi": 10,
+        "wer": 0.4490588586794144,
+        "wer_edits": 4509,
+        "wer_len": 10041,
+        "cer": 0.3807994023160254,
+        "cer_edits": 25485,
+        "cer_len": 66925,
+        "fpr_clean": 0.0,
+        "neg_total": 61,
+        "neg_evaluated": 61,
+        "neg_changed": 0,
+        "cohorts": {
+          "natural": {
+            "n": 104,
+            "em": 0.019230769230769232,
+            "em_norm": 0.019230769230769232,
+            "failures": 0,
+            "partial": 23
+          },
+          "negative": {
+            "n": 61,
+            "em": 1.0,
+            "em_norm": 1.0,
+            "failures": 0,
+            "partial": 0
+          },
+          "targeted": {
+            "n": 570,
+            "em": 0.06140350877192982,
+            "em_norm": 0.06140350877192982,
+            "failures": 0,
+            "partial": 70
+          }
+        },
+        "by_annotation_status": {
+          "assisted_unreviewed": {
+            "n": 735,
+            "em": 0.13333333333333333,
+            "failures": 0
+          }
+        }
+      },
+      "performance": {
+        "init_runs": 3,
+        "init_seconds_mean": 1.564602958331913,
+        "init_seconds_all": [
+          1.573018499999307,
+          1.5527523749988177,
+          1.568037999997614
+        ],
+        "init_peak_rss_mib_max": 27.65625,
+        "run_peak_rss_mib": 28.8125,
+        "children_peak_rss_mib": 1742.25,
+        "effective_peak_rss_mib": 1742.25,
+        "warmup_passes": 1,
+        "measured_passes": 5,
+        "latency": {
+          "count": 3675,
+          "mean_ms": 188.36016257823925,
+          "median_ms": 3.82670800172491,
+          "p95_ms": 911.3057373026091,
+          "min_ms": 1.7061670005205087,
+          "max_ms": 16020.976583000447
+        },
+        "q_rec_per_s_mean": 5.335927630238667,
+        "q_char_per_s_mean": 307.62530259011334
+      },
+      "engine_meta": {
+        "adapter": "tts_frontend.NemoUKAdapter",
+        "source_revision": "35b281b9d8c795b389e2de068a3be0b145125cfc",
+        "revision_source": "git_cli",
+        "runtime_config": {
+          "mode": "hybrid_pll",
+          "morphology_policy": "none",
+          "optimization_profile": "h1",
+          "device": "cpu",
+          "local_files_only": true,
+          "cache_dir": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/regression",
+          "semantic_head_path": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/semantic-head-v2.json"
+        },
+        "worker_runtime": {
+          "python": "3.11.14",
+          "uk_tn_runtime": "0.1.0",
+          "nemo_uk_revision": "35b281b9d8c795b389e2de068a3be0b145125cfc",
+          "nemo_text_processing": "1.1.0",
+          "pynini": "2.1.7",
+          "grammar_fingerprint": "e877acb5de764d845364",
+          "grammar_profile": "strict",
+          "format_locale": null,
+          "config": {
+            "mode": "hybrid_pll",
+            "cache_dir": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/regression",
+            "device": "cpu",
+            "local_files_only": true,
+            "semantic_margin": 0.0,
+            "pll_margin": 0.0,
+            "provenance_cache_size": 128,
+            "semantic_head_path": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/semantic-head-v2.json",
+            "shared_backbone": true,
+            "morphology_policy": "none",
+            "morphology_penalty": 0.0,
+            "max_candidates": 32,
+            "max_scored_spans": 16,
+            "structural_protection": false,
+            "integer_evidence": false,
+            "morphology_strategy": "dependency",
+            "temporal_realization": false,
+            "compound_composition": false,
+            "numeric_context": false,
+            "quantity_realization": false,
+            "lexical_context": false,
+            "optimization_profile": "h1",
+            "temporal_digit_context": false,
+            "compound_quantities": false,
+            "measure_realization": false,
+            "math_realization": false
+          }
+        }
+      },
+      "env": {
+        "python": "3.13.12",
+        "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "cpu_count_logical": 8,
+        "threads_requested": 1,
+        "device_requested": "cpu",
+        "offline_env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1"
+        },
+        "thread_env": {
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": null
+        },
+        "packages": {
+          "regex": "2026.9.3",
+          "numpy": "2.5.5",
+          "onnxruntime": "1.32.0",
+          "llama-cpp-python": "0.3.38",
+          "torch": "2.15.0",
+          "tts-frontend-toolkit": "0.2.0"
+        }
+      },
+      "predictions_sha256": "1693f3663e70b320e59af06db699c7266db13e2f52cdb2b00a61699d36635926"
+    },
+    "nemo_uk_hybrid_spacy_pll": {
+      "quality": {
+        "config_id": "nemo_uk_hybrid_spacy_pll",
+        "records": 735,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "partial_count": 93,
+        "partial_rate": 0.12653061224489795,
+        "em": 0.1346938775510204,
+        "em_hits": 99,
+        "em_norm": 0.1346938775510204,
+        "em_norm_hits": 99,
+        "em_alt": 0.13655172413793104,
+        "em_alt_hits": 99,
+        "em_alt_den": 725,
+        "em_alt_skipped_ge2_multi": 10,
+        "wer": 0.44656906682601333,
+        "wer_edits": 4484,
+        "wer_len": 10041,
+        "cer": 0.3800821815465073,
+        "cer_edits": 25437,
+        "cer_len": 66925,
+        "fpr_clean": 0.0,
+        "neg_total": 61,
+        "neg_evaluated": 61,
+        "neg_changed": 0,
+        "cohorts": {
+          "natural": {
+            "n": 104,
+            "em": 0.028846153846153848,
+            "em_norm": 0.028846153846153848,
+            "failures": 0,
+            "partial": 23
+          },
+          "negative": {
+            "n": 61,
+            "em": 1.0,
+            "em_norm": 1.0,
+            "failures": 0,
+            "partial": 0
+          },
+          "targeted": {
+            "n": 570,
+            "em": 0.06140350877192982,
+            "em_norm": 0.06140350877192982,
+            "failures": 0,
+            "partial": 70
+          }
+        },
+        "by_annotation_status": {
+          "assisted_unreviewed": {
+            "n": 735,
+            "em": 0.1346938775510204,
+            "failures": 0
+          }
+        }
+      },
+      "performance": {
+        "init_runs": 1,
+        "init_seconds_mean": 2.5064264169996022,
+        "init_seconds_all": [
+          2.5064264169996022
+        ],
+        "init_peak_rss_mib_max": 27.84375,
+        "run_peak_rss_mib": 28.890625,
+        "children_peak_rss_mib": 1525.96875,
+        "effective_peak_rss_mib": 1525.96875,
+        "warmup_passes": 0,
+        "measured_passes": 1,
+        "latency": {
+          "count": 735,
+          "mean_ms": 56.07230345719355,
+          "median_ms": 3.675375002785586,
+          "p95_ms": 56.057266296556875,
+          "min_ms": 1.8217500037280843,
+          "max_ms": 11322.379042001558
+        },
+        "q_rec_per_s_mean": 17.802188296393513,
+        "q_char_per_s_mean": 1026.3264311175221
+      },
+      "engine_meta": {
+        "adapter": "tts_frontend.NemoUKAdapter",
+        "source_revision": "35b281b9d8c795b389e2de068a3be0b145125cfc",
+        "revision_source": "git_cli",
+        "runtime_config": {
+          "mode": "hybrid_spacy_pll",
+          "morphology_policy": "hard",
+          "optimization_profile": "h1",
+          "device": "cpu",
+          "local_files_only": true,
+          "cache_dir": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/regression",
+          "semantic_head_path": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/semantic-head-v2.json"
+        },
+        "worker_runtime": {
+          "python": "3.11.14",
+          "uk_tn_runtime": "0.1.0",
+          "nemo_uk_revision": "35b281b9d8c795b389e2de068a3be0b145125cfc",
+          "nemo_text_processing": "1.1.0",
+          "pynini": "2.1.7",
+          "grammar_fingerprint": "e877acb5de764d845364",
+          "grammar_profile": "strict",
+          "format_locale": null,
+          "config": {
+            "mode": "hybrid_spacy_pll",
+            "cache_dir": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/regression",
+            "device": "cpu",
+            "local_files_only": true,
+            "semantic_margin": 0.0,
+            "pll_margin": 0.0,
+            "provenance_cache_size": 128,
+            "semantic_head_path": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/semantic-head-v2.json",
+            "shared_backbone": true,
+            "morphology_policy": "hard",
+            "morphology_penalty": 0.0,
+            "max_candidates": 32,
+            "max_scored_spans": 16,
+            "structural_protection": false,
+            "integer_evidence": false,
+            "morphology_strategy": "dependency",
+            "temporal_realization": false,
+            "compound_composition": false,
+            "numeric_context": false,
+            "quantity_realization": false,
+            "lexical_context": false,
+            "optimization_profile": "h1",
+            "temporal_digit_context": false,
+            "compound_quantities": false,
+            "measure_realization": false,
+            "math_realization": false
+          }
+        }
+      },
+      "env": {
+        "python": "3.13.12",
+        "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "cpu_count_logical": 8,
+        "threads_requested": 1,
+        "device_requested": "cpu",
+        "offline_env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1"
+        },
+        "thread_env": {
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": null
+        },
+        "packages": {
+          "regex": "2026.9.3",
+          "numpy": "2.5.5",
+          "onnxruntime": "1.32.0",
+          "llama-cpp-python": "0.3.38",
+          "torch": "2.15.0",
+          "tts-frontend-toolkit": "0.2.0"
+        }
+      },
+      "predictions_sha256": "aa72d5fdea1ab52b1905c9fe72c78a89448ca4cbe3127980e25f98b2d22c5139"
+    },
+    "nemo_uk_rules": {
+      "quality": {
+        "config_id": "nemo_uk_rules",
+        "records": 735,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "partial_count": 192,
+        "partial_rate": 0.2612244897959184,
+        "em": 0.12244897959183673,
+        "em_hits": 90,
+        "em_norm": 0.12244897959183673,
+        "em_norm_hits": 90,
+        "em_alt": 0.12413793103448276,
+        "em_alt_hits": 90,
+        "em_alt_den": 725,
+        "em_alt_skipped_ge2_multi": 10,
+        "wer": 0.46260332636191615,
+        "wer_edits": 4645,
+        "wer_len": 10041,
+        "cer": 0.4021367202091894,
+        "cer_edits": 26913,
+        "cer_len": 66925,
+        "fpr_clean": 0.0,
+        "neg_total": 61,
+        "neg_evaluated": 61,
+        "neg_changed": 0,
+        "cohorts": {
+          "natural": {
+            "n": 104,
+            "em": 0.0,
+            "em_norm": 0.0,
+            "failures": 0,
+            "partial": 49
+          },
+          "negative": {
+            "n": 61,
+            "em": 1.0,
+            "em_norm": 1.0,
+            "failures": 0,
+            "partial": 0
+          },
+          "targeted": {
+            "n": 570,
+            "em": 0.05087719298245614,
+            "em_norm": 0.05087719298245614,
+            "failures": 0,
+            "partial": 143
+          }
+        },
+        "by_annotation_status": {
+          "assisted_unreviewed": {
+            "n": 735,
+            "em": 0.12244897959183673,
+            "failures": 0
+          }
+        }
+      },
+      "performance": {
+        "init_runs": 3,
+        "init_seconds_mean": 1.552151847332425,
+        "init_seconds_all": [
+          1.5630193329998292,
+          1.5445762919989647,
+          1.548859916998481
+        ],
+        "init_peak_rss_mib_max": 27.8125,
+        "run_peak_rss_mib": 30.171875,
+        "children_peak_rss_mib": 626.5625,
+        "effective_peak_rss_mib": 626.5625,
+        "warmup_passes": 1,
+        "measured_passes": 5,
+        "latency": {
+          "count": 3675,
+          "mean_ms": 5.020556837547219,
+          "median_ms": 2.1819169996888377,
+          "p95_ms": 8.276253799704133,
+          "min_ms": 1.1479589957161807,
+          "max_ms": 135.39183400280308
+        },
+        "q_rec_per_s_mean": 197.7351461555395,
+        "q_char_per_s_mean": 11399.767460129022
+      },
+      "engine_meta": {
+        "adapter": "tts_frontend.NemoUKAdapter",
+        "source_revision": "35b281b9d8c795b389e2de068a3be0b145125cfc",
+        "revision_source": "git_cli",
+        "runtime_config": {
+          "mode": "rules",
+          "optimization_profile": "h1",
+          "device": "cpu",
+          "local_files_only": true,
+          "cache_dir": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/regression"
+        },
+        "worker_runtime": {
+          "python": "3.11.14",
+          "uk_tn_runtime": "0.1.0",
+          "nemo_uk_revision": "35b281b9d8c795b389e2de068a3be0b145125cfc",
+          "nemo_text_processing": "1.1.0",
+          "pynini": "2.1.7",
+          "grammar_fingerprint": "e877acb5de764d845364",
+          "grammar_profile": "strict",
+          "format_locale": null,
+          "config": {
+            "mode": "rules",
+            "cache_dir": "/Volumes/External/research/dissertation/Research/Methods/Own/nemo-uk/.cache/regression",
+            "device": "cpu",
+            "local_files_only": true,
+            "semantic_margin": 0.0,
+            "pll_margin": 0.0,
+            "provenance_cache_size": 128,
+            "semantic_head_path": null,
+            "shared_backbone": true,
+            "morphology_policy": null,
+            "morphology_penalty": 0.0,
+            "max_candidates": 32,
+            "max_scored_spans": 16,
+            "structural_protection": false,
+            "integer_evidence": false,
+            "morphology_strategy": "dependency",
+            "temporal_realization": false,
+            "compound_composition": false,
+            "numeric_context": false,
+            "quantity_realization": false,
+            "lexical_context": false,
+            "optimization_profile": "h1",
+            "temporal_digit_context": false,
+            "compound_quantities": false,
+            "measure_realization": false,
+            "math_realization": false
+          }
+        }
+      },
+      "env": {
+        "python": "3.13.12",
+        "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "cpu_count_logical": 8,
+        "threads_requested": 1,
+        "device_requested": "cpu",
+        "offline_env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1"
+        },
+        "thread_env": {
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": null
+        },
+        "packages": {
+          "regex": "2026.9.3",
+          "numpy": "2.5.5",
+          "onnxruntime": "1.32.0",
+          "llama-cpp-python": "0.3.38",
+          "torch": "2.15.0",
+          "tts-frontend-toolkit": "0.2.0"
+        }
+      },
+      "predictions_sha256": "dfb4fac7715b786ce65db3146c96fbc79f5c37d8eeffef782e5ec042973d97e0"
+    },
+    "rule_based": {
+      "quality": {
+        "config_id": "rule_based",
+        "records": 735,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "partial_count": 412,
+        "partial_rate": 0.5605442176870749,
+        "em": 0.1510204081632653,
+        "em_hits": 111,
+        "em_norm": 0.1510204081632653,
+        "em_norm_hits": 111,
+        "em_alt": 0.15310344827586206,
+        "em_alt_hits": 111,
+        "em_alt_den": 725,
+        "em_alt_skipped_ge2_multi": 10,
+        "wer": 0.4261527736281247,
+        "wer_edits": 4279,
+        "wer_len": 10041,
+        "cer": 0.3517370190511767,
+        "cer_edits": 23540,
+        "cer_len": 66925,
+        "fpr_clean": 0.0,
+        "neg_total": 61,
+        "neg_evaluated": 61,
+        "neg_changed": 0,
+        "cohorts": {
+          "natural": {
+            "n": 104,
+            "em": 0.125,
+            "em_norm": 0.125,
+            "failures": 0,
+            "partial": 56
+          },
+          "negative": {
+            "n": 61,
+            "em": 1.0,
+            "em_norm": 1.0,
+            "failures": 0,
+            "partial": 0
+          },
+          "targeted": {
+            "n": 570,
+            "em": 0.06491228070175438,
+            "em_norm": 0.06491228070175438,
+            "failures": 0,
+            "partial": 356
+          }
+        },
+        "by_annotation_status": {
+          "assisted_unreviewed": {
+            "n": 735,
+            "em": 0.1510204081632653,
+            "failures": 0
+          }
+        },
+        "span_metrics": {
+          "boundary": {
+            "tp": 83,
+            "fp": 296,
+            "fn": 754,
+            "precision": 0.21899736147757257,
+            "recall": 0.0991636798088411,
+            "f1": 0.13651315789473684
+          },
+          "acc_class_on_matched": 0.8313253012048193,
+          "acc_class_den": 83,
+          "acc_span_on_matched": 0.9036144578313253,
+          "acc_span_den": 83,
+          "class_macro_f1": 0.11118690092056722,
+          "class_macro_classes": [
+            "ABBREVIATION",
+            "ADDRESS",
+            "CARDINAL",
+            "DATE",
+            "DECIMAL",
+            "DURATION",
+            "ELECTRONIC",
+            "FRACTION",
+            "IDENTIFIER",
+            "LETTERS",
+            "MATH",
+            "MEASURE",
+            "MONEY",
+            "ORDINAL",
+            "SYMBOL",
+            "TELEPHONE",
+            "TIME"
+          ],
+          "per_class": {
+            "ABBREVIATION": {
+              "tp": 1,
+              "fp": 38,
+              "fn": 0,
+              "precision": 0.02564102564102564,
+              "recall": 1.0,
+              "f1": 0.05
+            },
+            "ADDRESS": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 68,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "CARDINAL": {
+              "tp": 9,
+              "fp": 169,
+              "fn": 45,
+              "precision": 0.05056179775280899,
+              "recall": 0.16666666666666666,
+              "f1": 0.07758620689655173
+            },
+            "DATE": {
+              "tp": 14,
+              "fp": 2,
+              "fn": 30,
+              "precision": 0.875,
+              "recall": 0.3181818181818182,
+              "f1": 0.4666666666666667
+            },
+            "DECIMAL": {
+              "tp": 2,
+              "fp": 32,
+              "fn": 54,
+              "precision": 0.058823529411764705,
+              "recall": 0.03571428571428571,
+              "f1": 0.044444444444444446
+            },
+            "DURATION": {
+              "tp": 3,
+              "fp": 13,
+              "fn": 45,
+              "precision": 0.1875,
+              "recall": 0.0625,
+              "f1": 0.09375
+            },
+            "ELECTRONIC": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 72,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "FRACTION": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 20,
+              "precision": 1.0,
+              "recall": 0.09090909090909091,
+              "f1": 0.16666666666666666
+            },
+            "IDENTIFIER": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 107,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "LETTERS": {
+              "tp": 2,
+              "fp": 7,
+              "fn": 36,
+              "precision": 0.2222222222222222,
+              "recall": 0.05263157894736842,
+              "f1": 0.0851063829787234
+            },
+            "MATH": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 68,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "MEASURE": {
+              "tp": 12,
+              "fp": 15,
+              "fn": 114,
+              "precision": 0.4444444444444444,
+              "recall": 0.09523809523809523,
+              "f1": 0.1568627450980392
+            },
+            "MONEY": {
+              "tp": 13,
+              "fp": 18,
+              "fn": 52,
+              "precision": 0.41935483870967744,
+              "recall": 0.2,
+              "f1": 0.2708333333333333
+            },
+            "ORDINAL": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "SYMBOL": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "TELEPHONE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "TIME": {
+              "tp": 11,
+              "fp": 0,
+              "fn": 24,
+              "precision": 1.0,
+              "recall": 0.3142857142857143,
+              "f1": 0.4782608695652174
+            }
+          }
+        }
+      },
+      "performance": {
+        "init_runs": 1,
+        "init_seconds_mean": 0.04761412499647122,
+        "init_seconds_all": [
+          0.04761412499647122
+        ],
+        "init_peak_rss_mib_max": 27.796875,
+        "run_peak_rss_mib": 35.65625,
+        "children_peak_rss_mib": null,
+        "effective_peak_rss_mib": 35.65625,
+        "warmup_passes": 0,
+        "measured_passes": 1,
+        "latency": {
+          "count": 735,
+          "mean_ms": 1.6939085686985613,
+          "median_ms": 1.1359589989297092,
+          "p95_ms": 2.1851417965081037,
+          "min_ms": 0.6209159982972778,
+          "max_ms": 262.83104100002674
+        },
+        "q_rec_per_s_mean": 588.6427979370973,
+        "q_char_per_s_mean": 33936.258394267425
+      },
+      "engine_meta": {
+        "adapter": "tts_frontend.RuleBasedAdapter",
+        "source_revision": "7991a515497782f7ddf88102d67c65a2287f1686",
+        "revision_source": "git_cli"
+      },
+      "env": {
+        "python": "3.13.12",
+        "python_executable": "/Volumes/External/research/dissertation/Code/tts_frontend/.venv/bin/python",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "cpu_count_logical": 8,
+        "threads_requested": 1,
+        "device_requested": "cpu",
+        "offline_env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1"
+        },
+        "thread_env": {
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": null
+        },
+        "packages": {
+          "regex": "2026.9.3",
+          "numpy": "2.5.5",
+          "onnxruntime": "1.32.0",
+          "llama-cpp-python": "0.3.38",
+          "torch": "2.15.0",
+          "tts-frontend-toolkit": "0.2.0"
+        }
+      },
+      "predictions_sha256": "e65f1154f9afed7e537a8b8eda3ce9a40de3032572c48072cb528568525a271e"
+    }
+  },
+  "paired_comparisons": [
+    {
+      "base": "identity",
+      "candidate": "rule_based",
+      "em_bootstrap": {
+        "point_diff": 0.06802721088435375,
+        "ci_low": 0.050340136054421766,
+        "ci_high": 0.08707482993197278,
+        "n_records": 735,
+        "n_groups": 735,
+        "valid_resamples": 10000,
+        "skipped_resamples": 0,
+        "confidence_level": 0.95,
+        "seed": 42
+      },
+      "output_equivalence": {
+        "comparable": true,
+        "records": 735,
+        "output_mismatches": 277,
+        "decision_pairs": 0,
+        "decision_mismatches": 0,
+        "exact_output_equivalence": false
+      },
+      "speedup": {
+        "speedup": null,
+        "latency_reduction_pct": null
+      }
+    },
+    {
+      "base": "identity",
+      "candidate": "nemo_uk_deterministic_routed",
+      "em_bootstrap": {
+        "point_diff": 0.06666666666666667,
+        "ci_low": 0.0489795918367347,
+        "ci_high": 0.0857142857142857,
+        "n_records": 735,
+        "n_groups": 735,
+        "valid_resamples": 10000,
+        "skipped_resamples": 0,
+        "confidence_level": 0.95,
+        "seed": 42
+      },
+      "output_equivalence": {
+        "comparable": true,
+        "records": 735,
+        "output_mismatches": 294,
+        "decision_pairs": 735,
+        "decision_mismatches": 735,
+        "exact_output_equivalence": false
+      },
+      "speedup": {
+        "speedup": null,
+        "latency_reduction_pct": null
+      }
+    },
+    {
+      "base": "identity",
+      "candidate": "nemo_uk_rules",
+      "em_bootstrap": {
+        "point_diff": 0.03945578231292517,
+        "ci_low": 0.02585034013605443,
+        "ci_high": 0.054421768707483,
+        "n_records": 735,
+        "n_groups": 735,
+        "valid_resamples": 10000,
+        "skipped_resamples": 0,
+        "confidence_level": 0.95,
+        "seed": 42
+      },
+      "output_equivalence": {
+        "comparable": true,
+        "records": 735,
+        "output_mismatches": 163,
+        "decision_pairs": 735,
+        "decision_mismatches": 735,
+        "exact_output_equivalence": false
+      },
+      "speedup": {
+        "speedup": null,
+        "latency_reduction_pct": null
+      }
+    },
+    {
+      "base": "nemo_uk_deterministic_routed",
+      "candidate": "nemo_uk_rules",
+      "em_bootstrap": {
+        "point_diff": -0.0272108843537415,
+        "ci_low": -0.03945578231292518,
+        "ci_high": -0.0163265306122449,
+        "n_records": 735,
+        "n_groups": 735,
+        "valid_resamples": 10000,
+        "skipped_resamples": 0,
+        "confidence_level": 0.95,
+        "seed": 42
+      },
+      "output_equivalence": {
+        "comparable": true,
+        "records": 735,
+        "output_mismatches": 192,
+        "decision_pairs": 735,
+        "decision_mismatches": 735,
+        "exact_output_equivalence": false
+      },
+      "speedup": {
+        "speedup": 0.7412478010075133,
+        "latency_reduction_pct": -34.907651481837455
+      }
+    },
+    {
+      "base": "nemo_uk_rules",
+      "candidate": "nemo_uk_hybrid_pll",
+      "em_bootstrap": {
+        "point_diff": 0.0108843537414966,
+        "ci_low": 0.004081632653061218,
+        "ci_high": 0.01904761904761905,
+        "n_records": 735,
+        "n_groups": 735,
+        "valid_resamples": 10000,
+        "skipped_resamples": 0,
+        "confidence_level": 0.95,
+        "seed": 42
+      },
+      "output_equivalence": {
+        "comparable": true,
+        "records": 735,
+        "output_mismatches": 100,
+        "decision_pairs": 735,
+        "decision_mismatches": 735,
+        "exact_output_equivalence": false
+      },
+      "speedup": {
+        "speedup": 0.026654026885657565,
+        "latency_reduction_pct": -3651.778312109741
+      }
+    },
+    {
+      "base": "nemo_uk_hybrid_spacy_pll",
+      "candidate": "lilnormalizer_uk_v10",
+      "em_bootstrap": {
+        "point_diff": 0.14829931972789118,
+        "ci_low": 0.1142857142857143,
+        "ci_high": 0.18231292517006806,
+        "n_records": 735,
+        "n_groups": 735,
+        "valid_resamples": 10000,
+        "skipped_resamples": 0,
+        "confidence_level": 0.95,
+        "seed": 42
+      },
+      "output_equivalence": {
+        "comparable": true,
+        "records": 735,
+        "output_mismatches": 672,
+        "decision_pairs": 735,
+        "decision_mismatches": 735,
+        "exact_output_equivalence": false
+      },
+      "speedup": {
+        "speedup": 0.9997745158505804,
+        "latency_reduction_pct": -0.022553500398809205
+      }
+    },
+    {
+      "base": "nemo_uk_hybrid_spacy_pll",
+      "candidate": "gemma_3_270m_uk_verbalizer",
+      "em_bootstrap": {
+        "point_diff": 0.13197278911564625,
+        "ci_low": 0.09931972789115645,
+        "ci_high": 0.16598639455782313,
+        "n_records": 735,
+        "n_groups": 735,
+        "valid_resamples": 10000,
+        "skipped_resamples": 0,
+        "confidence_level": 0.95,
+        "seed": 42
+      },
+      "output_equivalence": {
+        "comparable": true,
+        "records": 735,
+        "output_mismatches": 671,
+        "decision_pairs": 735,
+        "decision_mismatches": 735,
+        "exact_output_equivalence": false
+      },
+      "speedup": {
+        "speedup": 0.10677730422165627,
+        "latency_reduction_pct": -836.5286071692966
+      }
+    }
+  ]
+}

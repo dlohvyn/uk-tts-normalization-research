@@ -1,0 +1,49 @@
+# Python virtual environments & bytecode caches
+.venv/
+*.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Cloned third-party external repositories (fetched via scripts/fetch_external.sh)
+# Note: documentation cards (*.md) and models.lock.json in Research/Methods/External/ remain tracked.
+Research/Methods/External/fasttext/
+Research/Methods/External/gemma-3-270m-uk-verbalizer/
+Research/Methods/External/lilnormalizer-uk/
+Research/Methods/External/lilnormalizer-uk-model/
+Research/Methods/External/lilstressor-uk/
+Research/Methods/External/lilstressor-uk-model/
+Research/Methods/External/lingua-py/
+Research/Methods/External/m2m100-ukr-verbalization/
+Research/Methods/External/phonemizer/
+Research/Methods/External/stanza/
+Research/Methods/External/ukrainian-tts-preprocessing/
+Research/Methods/External/ukrainian-word-stress/
+
+# Downloaded pretrained neural model weights
+Code/tts_frontend/.models/
+
+# Compiled WFST grammars, NeMo checkout, and local runtime caches
+Research/Methods/Own/nemo-uk/.cache/
+Research/Methods/Own/nemo-uk/NeMo-text-processing/
+Research/Methods/Own/nemo-uk/outputs/
+*.far
+*.fst
+
+# Bulk generated audio waveforms (showcase clips in exp07_tts_signals/samples/ stay tracked)
+Research/Experiments/runs/*/wav_holos/
+Research/Experiments/runs/*/wav_piper/
+Research/Experiments/runs/*/wav_mms/
+
+# OS & editor metadata
+.DS_Store
+*.swp
+*.swo
+.env
+.env.*
+!.env.example
